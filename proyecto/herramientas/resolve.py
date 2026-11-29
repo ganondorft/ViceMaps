@@ -48,7 +48,7 @@ def zone_anchor(name):
 
 placed = {}          # id -> (x, y, prec) across files
 missing = set()
-ORDER = ("escondites.json", "cajas.json", "armas.json", "misiones.json", "ultimate.json")
+ORDER = ("escondites.json", "cajas.json", "armas.json", "vehiculos.json", "misiones.json", "ultimate.json")
 for fname in ORDER:
     path = os.path.join(src, fname)
     if not os.path.exists(path):
@@ -56,10 +56,10 @@ for fname in ORDER:
     items = json.load(open(path))
     shared = defaultdict(list)
     beside = defaultdict(list)
+    deferred = [it for it in items if it.get("junto")]
     for it in items:
         pos, prec = None, None
-        if it.get("junto") and it["junto"] in placed:
-            beside[it["junto"]].append(it)
+        if it.get("junto"):
             continue
         if it.get("lugar") and it["lugar"] in landmarks and landmarks[it["lugar"]][1]:
             pos, prec = landmarks[it["lugar"]][1], "edificio"
@@ -83,6 +83,15 @@ for fname in ORDER:
             a = 2 * math.pi * i / len(group)
             it["x"] = round(x + r * math.cos(a), 1)
             it["y"] = round(y + r * math.sin(a), 1)
+    for it in items:
+        if it.get("x") is not None:
+            placed[it["id"]] = (it["x"], it["y"], it["prec"])
+    for it in deferred:
+        if it["junto"] in placed:
+            beside[it["junto"]].append(it)
+        else:
+            missing.add((fname, it["id"] + " (junto " + it["junto"] + ")"))
+            it["prec"] = None
     for target, group in beside.items():
         tx, ty, tprec = placed[target]
         r = 28 + 6 * len(group)

@@ -86,5 +86,25 @@
 "gta6maps": {
 "n": "GTA6Maps",
 "u": "https://gta6maps.io/gta-6/map-data"
+},
+"pushsquare": {
+"n": "Push Square (Wyman)",
+"u": "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations"
+},
+"zero1": {
+"n": "Zero1 (Wyman)",
+"u": "https://zero1.gg/guides/gta-6-wyman-classic-car-collection-wreck-locations"
+},
+"leonidanotes": {
+"n": "Leonida Notes (Wyman)",
+"u": "https://leonidanotes.com/guides/gta-6-wyman-classic-cars-locations"
+},
+"gamerant": {
+"n": "GameRant (Wyman)",
+"u": "https://gamerant.com/gta-6-find-cars-wyman-classic-car-locations/"
+},
+"gta6life": {
+"n": "GTA6 LIFE (Wyman)",
+"u": "https://gta6-life.com/en/guides/gta-6-wyman-classic-cars/"
 }
 }

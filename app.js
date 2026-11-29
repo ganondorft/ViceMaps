@@ -41,10 +41,12 @@
     puerta: { label: "Puertas y garajes con código", one: "Puerta o garaje con código", color: "#0f8c8c", glyph: "door", file: null },
     arma: { label: "Armas únicas", one: "Arma única", color: "#b91c1c", glyph: "gun", file: "data/armas.json" },
     ultimate: { label: "Ultimate y bonus de reserva", one: "Contenido de edición", color: "#c08a00", glyph: "star", file: "data/ultimate.json" },
+    vehiculo: { label: "Vehículos especiales", one: "Vehículo especial", color: "#0369a1", glyph: "car", file: "data/vehiculos.json" },
     escondite: { label: "Escondites de bandas", one: "Escondite de banda", color: "#9a3412", glyph: "skull", file: "data/escondites.json" },
     mision: { label: "Misiones (con lugar conocido)", one: "Misión", color: "#4338ca", glyph: "flag", file: "data/misiones.json" },
   };
   GLYPH.skull = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M12 3.5c-4.4 0-7.5 3-7.5 7 0 2.3 1 4 2.5 5V19h2.2v-2h1.6v2h2.4v-2h1.6v2H17v-3.5c1.5-1 2.5-2.7 2.5-5 0-4-3.1-7-7.5-7zM7.6 11a1.9 1.9 0 1 0 3.8 0a1.9 1.9 0 1 0-3.8 0zM12.6 11a1.9 1.9 0 1 0 3.8 0a1.9 1.9 0 1 0-3.8 0z"/></svg>';
+  GLYPH.car = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M5 11l1.6-4.2A2 2 0 0 1 8.5 5.5h7a2 2 0 0 1 1.9 1.3L19 11h.5a1.5 1.5 0 0 1 1.5 1.5V16h-2v1.5a1.5 1.5 0 0 1-3 0V16H8v1.5a1.5 1.5 0 0 1-3 0V16H3v-3.5A1.5 1.5 0 0 1 4.5 11zm2.2 0h9.6l-1.1-3H8.3zM5.5 13.2a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0-2.4 0zM16.1 13.2a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0-2.4 0z"/></svg>';
   GLYPH.flag = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M7 4.5h11l-2.5 4 2.5 4H7z" fill="currentColor"/></svg>';
   // Building icons: 24×24 glyphs, white on the category colour (canvas on the map, SVG in the panel).
   const ICON = {
@@ -86,6 +88,7 @@
   const OBT = {
     recogida: "Recogida en el mundo", escondite: "Botín de escondite de banda", compra: "Compra en tienda",
     mision: "Misión", caja: "Dentro de una caja fuerte", encuentro: "Encuentro o evento", ultimate: "Edición Ultimate",
+    robo: "Aparcado: se puede robar", regalo: "Regalo o recompensa", encargo: "Encargo de un contacto", restos: "Restos para restaurar (Wyman)",
   };
   const EDITION = { ultimate: "Edición Ultimate", reserva: "Bonus de reserva" };
   const REGIONS = {
@@ -274,7 +277,7 @@
     }
     const bits = [it.sub || t.one];
     if (it.codigo) bits.push(it.codigo);
-    if (it.base && it.tipo === "arma") bits.push(it.base);
+    if (it.base && (it.tipo === "arma" || it.tipo === "vehiculo")) bits.push(it.base);
     if (it.precio) bits.push(fmt(it.precio) + " $");
     if (it.edicion) bits.push(EDITION[it.edicion]);
     const where = itemWhere(it);
@@ -434,6 +437,7 @@
   const query = () => norm($("q").value.trim());
   function placeMatches() {
     const q = query();
+    if (listType !== "todo" && listType !== "lugares") return [];
     return places.filter((p) => {
       if (!enabled.has(p.c)) return false;
       if (region && p.r !== region) return false;
@@ -445,9 +449,28 @@
     return norm([it.nombre, it.zona, it.codigo, it.pista, it.contenido, it.acceso, it.base, it.como, it.sub,
       TYPES[it.tipo].one, it.edicion ? EDITION[it.edicion] : ""].join(" "));
   }
+  let listType = "todo";
+  const LIST_TYPES = [["todo", "Todo"], ["vehiculo", "Vehículos"], ["arma", "Armas"], ["escondite", "Escondites"],
+    ["caja", "Cajas y puertas"], ["mision", "Misiones"], ["ultimate", "Ultimate"], ["lugares", "Lugares"]];
+  function buildListFilters() {
+    const box = $("listFilters");
+    LIST_TYPES.forEach(([k, label]) => {
+      const b = document.createElement("button");
+      b.className = "chip"; b.textContent = label; b.setAttribute("aria-pressed", String(k === listType));
+      b.addEventListener("click", () => {
+        listType = k; shown = PAGE;
+        box.querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", String(c === b)));
+        renderList();
+      });
+      box.appendChild(b);
+    });
+  }
   function itemMatches() {
     const q = query();
-    return items.filter((it) => enabled.has(it.tipo) && editionOK(it) && (!region || it.r === region) && (!q || itemText(it).includes(q)))
+    if (listType === "lugares") return [];
+    const typeOK = (it) => listType === "todo" ? enabled.has(it.tipo)
+      : listType === "caja" ? (it.tipo === "caja" || it.tipo === "puerta") : it.tipo === listType;
+    return items.filter((it) => typeOK(it) && editionOK(it) && (!region || it.r === region) && (!q || itemText(it).includes(q)))
       .sort((a, b) => Object.keys(TYPES).indexOf(a.tipo) - Object.keys(TYPES).indexOf(b.tipo) || a.nombre.localeCompare(b.nombre, "es"));
   }
   function resultButton(mark, title, meta, onClick) {
@@ -471,10 +494,11 @@
       CATS[p.c].label + " · " + placeWhere(p) + (p.e ? " · con interior" : ""), () => selectPlace(p, true))));
     const total = its.length + pls.length;
     $("listInfo").textContent = fmt(total) + (total === 1 ? " resultado" : " resultados") +
-      (region ? " en " + REGIONS[region] : "") + " con las capas activas.";
+      (region ? " en " + REGIONS[region] : "") + (listType === "todo" ? " con las capas activas." : ".");
     $("more").hidden = pls.length <= shown;
   }
   $("more").addEventListener("click", () => { shown += PAGE; renderList(); });
+  buildListFilters();
   $("q").addEventListener("input", () => {
     shown = PAGE;
     if (currentTab === "capas") showTab("lista");
@@ -659,6 +683,8 @@
       ["Escondites de bandas", items.filter((it) => it.tipo === "escondite")],
       ["Cajas fuertes y puertas", items.filter((it) => it.tipo === "caja" || it.tipo === "puerta")],
       ["Armas únicas", items.filter((it) => it.tipo === "arma" && editionOK(it))],
+      ["Vehículos especiales", items.filter((it) => it.tipo === "vehiculo" && it.obt !== "restos" && editionOK(it))],
+      ["Restos de coches para Wyman (Ultimate)", items.filter((it) => it.tipo === "vehiculo" && it.obt === "restos" && it.id !== "veh-wyman-taller" && editionOK(it))],
     ];
     sum.innerHTML = rows.filter(([, l]) => l.length).map(([label, l]) => {
       const n = l.filter((it) => done.has(it.id)).length;
@@ -973,13 +999,16 @@
       ${code}
       <div class="badges"><span class="trust trust-${trust[1]}">${esc(trust[0])}</span>${it.edicion ? `<span class="badge ue">${esc(EDITION[it.edicion])}</span>` : ""}${it.capitulo ? `<span class="badge">Capítulo ${it.capitulo}</span>` : ""}${it.perdible ? '<span class="badge warn">Perdible</span>' : ""}</div>
       ${it.pista ? `<h4>Dónde está la pista</h4><p class="para">${esc(it.pista)}</p>` : ""}
-      ${it.como && !hiddenName(it) ? `<h4>${it.tipo === "arma" ? "Cómo conseguirla" : it.tipo === "mision" ? "Notas" : "Qué es y dónde"}</h4><p class="para">${esc(it.como)}</p>` : ""}
+      ${it.como && !hiddenName(it) ? `<h4>${it.tipo === "arma" ? "Cómo conseguirla" : it.tipo === "vehiculo" ? "Dónde está y cómo conseguirlo" : it.tipo === "mision" ? "Notas" : "Qué es y dónde"}</h4><p class="para">${esc(it.como)}</p>` : ""}
       ${it.aviso ? `<p class="para warnbox">${esc(it.aviso)}</p>` : ""}
       ${it.conflicto ? `<p class="para warnbox">${esc(it.conflicto)}</p>` : ""}
       ${dl([
-        ["Tipo", it.base && it.tipo === "arma" ? esc(it.base) : ""],
+        ["Tipo", it.base && (it.tipo === "arma" || it.tipo === "vehiculo") ? esc(it.base) : ""],
         ["Se obtiene", it.obt ? esc(OBT[it.obt] || it.obt) : ""],
         ["Precio", it.precio ? `<span class="mono">${fmt(it.precio)} $</span>` : ""],
+        ["Registro", it.registro ? `<span class="mono">${fmt(it.registro)} $</span>` : ""],
+        ["Localizador", it.tipo === "vehiculo" && it.localizador != null ? (it.localizador ? "Sí: la policía lo puede rastrear" : "No lleva") : ""],
+        ["Requisito", it.requisito ? esc(it.requisito) : ""],
         ["Contenido", it.contenido ? esc(it.contenido) : ""],
         ["Personaje", it.personaje ? esc(it.personaje) : ""],
         ["Contacto", it.contacto ? esc(it.contacto) : ""],
