@@ -1,0 +1,100 @@
+# Mapa interactivo de GTA 6 — plan (29-11-2026)
+
+Investigación de base: carpeta `investigacion/` (cajas fuertes, Ultimate, misiones, armas, mapas y categorías).
+
+## Objetivo
+Una página web en español con:
+- Mapa de Leonida con capas activables: misiones, armas únicas, cajas fuertes/códigos, lugares de interés,
+  tiendas, escondites de bandas, pisos francos/garajes.
+- Interruptor global "Contenido Ultimate" (y "Bonus de reserva") que muestra u oculta todo lo exclusivo.
+- Tabla de códigos: código, dónde está la pista en el juego, contenido, fiabilidad (≥2 fuentes / 1 fuente / en
+  conflicto) y, si no hay código publicado, dónde estaría la pista según las guías.
+- Listas filtrables (misiones por capítulo/personaje, armas por tipo/forma de obtención) y búsqueda global.
+- Fuentes enlazadas en cada ficha.
+
+## Decisiones técnicas
+- Página estática: HTML + CSS + JS sin compilación. Leaflet 1.9.4 (cdnjs) en modo `CRS.Simple`
+  (plano, coordenadas propias 0-1000) + Leaflet.markercluster para agrupar pines.
+- Mapa base ORIGINAL dibujado por nosotros (polígonos vectoriales: costa, regiones, lagos, cayos, rótulos), con la
+  disposición real de Leonida (inspirada en Florida). No se usan imágenes del mapa de Rockstar ni de otras webs.
+  Opción extra: el usuario puede cargar SU propia captura del mapa del juego como fondo y calibrarla con 2 puntos
+  (se queda en su navegador).
+- Posiciones: gazetteer propio (`data/lugares.json`, ~150 lugares con coordenadas aproximadas). Cada elemento apunta
+  a un lugar y puede llevar un ajuste fino. Precisión de nivel "lugar", marcada como aproximada.
+  Modo edición: arrastrar marcadores, exportar JSON con las correcciones y reincorporarlas a los datos.
+- Datos en JSON separados por tipo; textos propios en español (sin copiar párrafos de las guías), nombres del juego
+  en inglés como aparecen.
+- Progreso (marcar como hecho), filtros recordados: en el navegador de cada persona.
+- Publicación: Artifact privado de claude.ai (enlace compartible cuando quieras). Alternativa: GitHub Pages en un repo
+  que crees tú.
+- Tema claro/oscuro, móvil primero (panel inferior deslizable en móvil, lateral en escritorio).
+
+## Modelo de datos (borrador)
+```json
+{
+  "id": "safe-kingpin-bowling",
+  "tipo": "caja_fuerte",            // mision | arma | caja_fuerte | puerta | poi | tienda | escondite | ultimate
+  "nombre": "Kingpin Bowling — oficina",
+  "region": "port-gellhorn",
+  "lugar": "kingpin-bowling",       // id en lugares.json
+  "ajuste": [0, 0],                 // desplazamiento opcional
+  "edicion": "base",                // base | ultimate | reserva
+  "capitulo": 2,
+  "personaje": null,                // jason | lucia | ambos
+  "codigo": "0300",
+  "pista": "Mapa de pared en el piso de arriba de Brooks Boatworks",
+  "contenido": "Gutterball Moreland 850",
+  "aleatorio": false,
+  "perdible": false,
+  "fiabilidad": "confirmado",       // confirmado (≥2 fuentes) | una_fuente | conflicto
+  "conflicto": null,
+  "fuentes": ["raiddex", "space4games", "thebestmods", "dexerto"],
+  "relacionados": ["weapon-gutterball-moreland-850"]
+}
+```
+
+## Partes de la ejecución
+0. Investigación ✅ — notas en `investigacion/`.
+1. Esqueleto y mapa base — estructura de archivos, mapa vectorial original de Leonida, gazetteer de lugares,
+   Leaflet, tema, móvil. Primera publicación.
+2. Cajas fuertes y códigos — 33 cajas con código, 11 puertas/garajes, cajas sin código con "dónde estaría la pista",
+   reglas de los atracos aleatorios. Capa + tabla + conflictos.
+3. Armas únicas — ~109 variantes (recogida, escondite, compra, misión, perdible), tiendas de armas.
+4. Edición Ultimate y bonus de reserva — 19 elementos, interruptor global e insignias en todas las capas.
+5. Misiones — 91 de historia + opcionales + cadenas secundarias + 2 Ultimate; capítulo, personaje, contacto, golpes,
+   perdibles; modo anti-spoilers.
+6. Lugares de interés — escondites de bandas, pisos francos y garajes, tiendas, actividades, monumentos.
+7. Extras — progreso, búsqueda global, editor de posiciones, fondo propio calibrable, página de fuentes y aviso legal.
+8. Verificación y publicación final — revisión cruzada, capturas en móvil/escritorio, enlace definitivo.
+
+## Límites conocidos
+- Posiciones aproximadas (no hay coordenadas públicas fiables con licencia que permita usarlas).
+- Muchas armas y algunos códigos tienen una sola fuente; se marcan como tal.
+- Coleccionables masivos (480 cartas, 125 flamencos, 130 saltos…) sin posiciones: en principio solo como lista de
+  control con recuentos.
+- Misiones: las guías casi no dan su punto de inicio; se colocan en la zona del contacto/capítulo.
+
+## Estado (29-11-2026, primera publicación)
+- Cambio respecto al plan inicial: el mapa base es el Yanis GTA VI Community Map v18 (reconstrucción comunitaria,
+  CC BY 4.0, vía gtadb.org) en teselas propias de 2048 px, sin la leyenda (que traía capturas de los tráilers).
+  No se usa el mapa oficial de Rockstar (gtadb también lo tiene como «day»).
+- Lugares: 1.853 edificios y negocios de gtadb (CC BY 4.0) en 16 categorías; 285 con interior.
+- Hecho: partes 1 a 5 y el visor de interiores de la parte 6 (18 esquemas propios + capturas propias por edificio).
+- Pendiente: más esquemas de interiores, anclas de Bonanza y Frogswater, progreso sincronizado entre dispositivos,
+  coleccionables (lista de control), revisión cruzada final.
+- Reconstruir: `python3 -I herramientas/build_places.py landmarks.json data/lugares.json`,
+  `python3 -I herramientas/resolve.py landmarks.json fuentes-datos data`, teselas con build_tiles.py + merge_tiles.py.
+
+## Estado (29-11-2026, segunda publicación)
+- Corregido: al ocultar una capa, el panel se desplazaba y el pie subía (casillas ocultas posicionadas fuera de su fila).
+- Escondites de bandas: los 39, con banda, código, botín y distribución; pestaña «Bandas» y capa propia. Sus cajas y
+  armas se colocan junto a ellos («junto» en fuentes-datos).
+- Interiores: 33 esquemas propios (15 nuevos de escondites); un plano se abre desde el escondite, su caja o su arma.
+- Edificios con iconos en el mapa (canvas) y en el panel en lugar de puntos de color.
+- Progreso: contadores de coleccionables y del 100 %, resumen de lo marcado; se sincroniza con la cuenta de claude.ai
+  (capacidad db, documento privado data/users/<id>/progreso) y las capturas de interiores van al almacén de la página
+  (capacidad assets). Sin conexión, todo queda en el navegador.
+- Diseño adaptable: hoja inferior en móvil y tablet vertical; panel lateral en tablet horizontal y PC; objetivos táctiles
+  más grandes en pantallas táctiles.
+- Pendiente: coleccionables con posición (no hay fuente abierta), Vespucci Island sin localizar, revisión de posiciones
+  aproximadas en el juego.

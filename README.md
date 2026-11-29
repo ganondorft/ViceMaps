@@ -1,0 +1,43 @@
+# ViceMaps · Atlas de Leonida
+
+Mapa interactivo de fans de **GTA VI** sobre un mapa comunitario de Leonida.
+
+- **Códigos:** 48 cajas fuertes y puertas, con dónde está la pista de cada una y si las guías no coinciden.
+- **Armas y bandas:** 104 armas únicas, los 39 escondites de bandas y 33 planos esquemáticos de interiores.
+- **Misiones:** 91 de historia más opcionales y contactos, con modo anti-spoilers.
+- **Edición Ultimate:** interruptor para mostrar u ocultar su contenido y los bonus de reserva.
+- **Negocios y edificios:** 1.853, con iconos (gasolineras, Pay 'n' Spray, armerías, tiendas…).
+- **Progreso:** se guarda en el dispositivo; la web se puede instalar como app y funciona sin conexión.
+- **Copias de seguridad:** exportar e importar el progreso.
+
+Es una página estática, sin compilación: `index.html`, `app.js`, `data/` y `tiles/`.
+
+## Créditos y licencias
+
+Proyecto de fans sin ánimo de lucro. No está afiliado a Rockstar Games ni a Take-Two
+Interactive; *Grand Theft Auto*, *GTA VI* y los nombres del juego pertenecen a sus dueños.
+
+- **Mapa base:** *Yanis GTA VI Community Map v18*, distribuido por [gtadb.org](https://gtadb.org)
+  ([repositorio](https://github.com/rolux/gtadb.org)), CC BY 4.0. Reconstrucción comunitaria aproximada;
+  aquí está recortada (sin leyenda ni capturas) y cortada en teselas propias.
+- **Edificios y negocios:** datos de lugares de gtadb.org y colaboradores (CC BY 4.0), reclasificados.
+- **Misiones, armas, cajas fuertes, escondites y edición Ultimate:** resumidos con texto propio a partir
+  de guías públicas; cada ficha enlaza sus fuentes (RaidDex, Space4Games, ScreenRant, Dexerto,
+  TheBestMods, GTABites, KeenGamer, PowerPyx, Codex, Output Lag, games.gg y otras).
+- **Planos de interiores e iconos:** dibujos propios, aproximados.
+- **Leaflet 1.9.4:** BSD 2-Clause (ver `vendor/LEAFLET-LICENSE.txt`).
+
+## Reconstruir
+
+Las fuentes del proyecto están en `proyecto/`. Los datos de gtadb y las teselas salen de su repositorio
+(`map/data/6/landmarks.json`, `maps/tiles/6/yanis,18/5`).
+
+```sh
+python3 -I proyecto/herramientas/build_places.py landmarks.json data/lugares.json
+python3 -I proyecto/herramientas/resolve.py landmarks.json proyecto/fuentes-datos data
+python3 -I proyecto/herramientas/build_tiles.py "maps/tiles/6/yanis,18/5" tiles1024
+python3 -I proyecto/herramientas/merge_tiles.py tiles1024 tiles
+```
+
+`proyecto/herramientas/build_site.py` genera la web completa a partir de la versión de claude.ai
+(`proyecto/index.fragment.html`).
