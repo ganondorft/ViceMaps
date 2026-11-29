@@ -115,7 +115,7 @@ Una página web en español con:
 - Notas: `investigacion/09-coleccionables.md`.
 
 ## Estado (29-11-2026, fotos de vehículos)
-- 135 vehículos con foto (123 de la variante exacta, 12 del mismo modelo), enlazadas desde GTA6 GPS:
-  `data/fotos-vehiculos.json` guarda id → dirección de la imagen, página y tipo (exacta/modelo). No se copian imágenes.
-- En GitHub se ven en la ficha y en la Lista; en claude.ai el visor solo admite imágenes propias
-  (img-src 'self' data: blob:), así que allí sale un enlace «Ver la foto en GTA6 GPS».
+- 234 vehículos con foto (151 de la variante exacta, 83 del mismo modelo). Capturas de GTA6 GPS descargadas en
+  `img/vehiculos/` con crédito (`img/vehiculos/CREDITOS.md`); `herramientas/build_vehicle_photos.py` hace el
+  emparejamiento y la descarga. Sin foto: restos de Wyman, Deviant, tanque y caza, y unos pocos sin nombre seguro.
+- Solo se publica la versión de GitHub (ViceMaps).

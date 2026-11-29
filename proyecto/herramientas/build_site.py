@@ -14,9 +14,9 @@ import time
 proj, out = sys.argv[1], sys.argv[2]
 version = "atlas-" + time.strftime("%Y%m%d%H%M%S")
 
-for d in ("data", "tiles", "vendor", "icons", "proyecto"):
+for d in ("data", "tiles", "vendor", "icons", "img", "proyecto"):
     shutil.rmtree(os.path.join(out, d), ignore_errors=True)
-for d in ("data", "tiles", "vendor", "icons"):
+for d in ("data", "tiles", "vendor", "icons", "img"):
     shutil.copytree(os.path.join(proj, d), os.path.join(out, d))
 shutil.copy(os.path.join(proj, "app.js"), os.path.join(out, "app.js"))
 
