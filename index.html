@@ -170,6 +170,11 @@ button, input, select { font: inherit; color: inherit; }
 .z-lo .pin.pin-col svg { width: 9px; height: 9px; }
 .pin-ue::before { content: "★"; position: absolute; top: -7px; left: -7px; width: 15px; height: 15px; border-radius: 50%; background: #c08a00; color: #fff; font-size: 10px; line-height: 15px; text-align: center; border: 1.5px solid #fff; }
 
+.results .rhead { margin: 12px 6px 2px; font-family: var(--f-sign); font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.results .rhead:first-child { margin-top: 2px; }
+#weaponFilters { margin-top: -4px; }
+.ccount { font-family: var(--f-mono); font-size: 11px; color: var(--muted); margin-left: 2px; }
+.chip[aria-pressed="true"] .ccount { color: inherit; opacity: .8; }
 /* ---------- weapon stats ---------- */
 .wscale { font-weight: 400; text-transform: none; letter-spacing: 0; color: var(--muted); font-size: 12px; margin-left: 4px; }
 .wstats { display: grid; gap: 7px; margin: 6px 0 4px; }
@@ -518,6 +523,7 @@ label.chip { display: inline-flex; align-items: center; }
     </section>
     <section class="pane" id="pane-lista" role="tabpanel" aria-labelledby="tab-lista" hidden>
       <div class="chips" id="listFilters"></div>
+      <div class="chips" id="weaponFilters" role="group" aria-label="Tipo de arma" hidden></div>
       <p class="note" id="listInfo"></p>
       <ul class="results" id="results"></ul>
       <button class="more" id="more" hidden>Mostrar más</button>
@@ -542,7 +548,7 @@ label.chip { display: inline-flex; align-items: center; }
     <li><strong>Edificios y negocios:</strong> datos de lugares de gtadb.org y sus colaboradores (CC BY 4.0), reclasificados en categorías en español.</li>
     <li><strong>Investigación de misiones, armas, cajas fuertes y edición Ultimate:</strong> guías de RaidDex, Space4Games, ScreenRant, Dexerto, TheBestMods, GTABites, KeenGamer, PowerPyx, games.gg y otras, resumidas con texto propio. Se citan en cada ficha.</li>
     <li><strong>Coleccionables:</strong> posiciones de <a href="https://gta6gps.com/map/game" target="_blank" rel="noopener">GTA6 GPS</a> (mapa comunitario con datos del mapa del juego) para flamencos, cartas, meteoritos, revistas, estilos, cajas amarillas, arte callejero y otros; las fichas están escritas aquí. Listas y pistas de PowerPyx, gtadb.net, games.gg, GTA6 Bugs, GTASix, Tech4Gamers, U7BUY, RaidDex, Output Lag y GTA6 Heists. Los saltos, descubrimientos submarinos y tesoros de Kenton sin posición publicada van en un sitio aproximado.</li>
-    <li><strong>Estadísticas de armas:</strong> valores de 0 a 10 de la tienda del juego (daño, precisión, manejo y alcance) de <a href="https://playday.one/2026/11/18/all-weapons-in-gta-6/" target="_blank" rel="noopener">playday.one</a> para los modelos base y de <a href="https://space4games.com/en/games-en/gta-6-unique-weapons-locations-stats/" target="_blank" rel="noopener">Space4Games</a> para algunas armas únicas.</li>
+    <li><strong>Armas (fotos y estadísticas):</strong> imágenes y valores de cada arma de <a href="https://www.gtabase.com/gta-6/weapons/" target="_blank" rel="noopener">GTABase</a>, valores leídos del juego por <a href="https://space4games.com/en/games-en/gta-6-unique-weapons-locations-stats/" target="_blank" rel="noopener">Space4Games</a> y datos de los modelos base (cargador, calibre, media de cada clase) de <a href="https://playday.one/2026/11/18/all-weapons-in-gta-6/" target="_blank" rel="noopener">playday.one</a>. Los derechos de las imágenes son de GTABase y de Rockstar Games.</li>
     <li><strong>Fotos de vehículos:</strong> capturas del juego publicadas por <a href="https://gta6gps.com/vehicles" target="_blank" rel="noopener">GTA6 GPS</a>, <a href="https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations" target="_blank" rel="noopener">Push Square</a> (restos de los clásicos de Wyman) y <a href="https://www.gtabase.com/vehicles/gta-6/" target="_blank" rel="noopener">GTABase</a>, reproducidas aquí con su crédito; cada foto enlaza a su página. Los derechos de las imágenes son de sus autores y de Rockstar Games.</li>
     <li><strong>Motor del mapa:</strong> Leaflet 1.9.4 (BSD-2).</li>
   </ul>

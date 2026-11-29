@@ -1,0 +1,1002 @@
+{
+"arma-ammu-moneymaker": {
+"slug": "moneymaker-w-10",
+"img": "https://www.gtabase.com/images/gta-6/weapons/moneymaker-w-10.jpg",
+"stats": [
+4.2,
+3.2,
+6.5,
+3.9
+]
+},
+"arma-ammu-neon-sunset": {
+"slug": "neon-sunset-type-9",
+"img": "https://www.gtabase.com/images/gta-6/weapons/neon-sunset-type-9.jpg",
+"stats": [
+4.2,
+4.3,
+6.6,
+3.9
+]
+},
+"arma-ammu-sandstorm": {
+"slug": "sand-storm-es9",
+"img": "https://www.gtabase.com/images/gta-6/weapons/sand-storm-es9.jpg",
+"stats": [
+4.2,
+5.2,
+8.4,
+4.4
+]
+},
+"arma-ammu-spangled-vatra": {
+"slug": "spangled-vatra",
+"img": "https://www.gtabase.com/images/gta-6/weapons/spangled-vatra.jpg",
+"stats": [
+4.2,
+4.0,
+6.3,
+4.0
+]
+},
+"arma-assassin-nipper": {
+"slug": "assassin-nipper-38",
+"img": "https://www.gtabase.com/images/gta-6/weapons/assassin-nipper-38-2.jpg",
+"stats": [
+2.8,
+3.5,
+8.7,
+2.7
+]
+},
+"arma-backdoor-hobo": {
+"slug": "backdoor-hobo",
+"img": "https://www.gtabase.com/images/gta-6/weapons/backdoor-hobo-2.jpg",
+"stats": [
+8.0,
+3.6,
+6.4,
+2.0
+]
+},
+"arma-baeluxe-bat": {
+"slug": "bae-luxes-bat",
+"img": "https://www.gtabase.com/images/gta-6/weapons/bae-luxes-bat.jpg",
+"stats": null
+},
+"arma-black-eagle-kalinga": {
+"slug": "black-eagle-import-kalinga",
+"img": "https://www.gtabase.com/images/gta-6/weapons/black-eagle-import-kalinga-50.jpg",
+"stats": [
+7.0,
+4.2,
+7.6,
+5.0
+]
+},
+"arma-black-eagle-m306": {
+"slug": "black-eagle-import-m306-tmr",
+"img": "https://www.gtabase.com/images/gta-6/weapons/black-eagle-import-m306-tmr.jpg",
+"stats": [
+6.2,
+9.5,
+4.1,
+7.5
+]
+},
+"arma-brontasaurus-bat": {
+"slug": "brontasaurus-bat",
+"img": "https://www.gtabase.com/images/gta-6/weapons/buntosaurus-bat.jpg",
+"stats": null
+},
+"arma-bruiser": {
+"slug": "bruiser-super400",
+"img": "https://www.gtabase.com/images/gta-6/weapons/bruiser-super400.jpg",
+"stats": [
+7.4,
+4.2,
+5.3,
+2.5
+]
+},
+"arma-cargo-38": {
+"slug": "cargo-h-l-38",
+"img": "https://www.gtabase.com/images/gta-6/weapons/cargo-h-l-38.jpg",
+"stats": [
+2.5,
+5.0,
+8.6,
+4.5
+]
+},
+"arma-chromium-w10": {
+"slug": "chromium-w-10",
+"img": "https://www.gtabase.com/images/gta-6/weapons/chromium-w-10.jpg",
+"stats": [
+4.2,
+3.1,
+6.9,
+3.2
+]
+},
+"arma-chronic-vatra": {
+"slug": "chronic-vatra",
+"img": "https://www.gtabase.com/images/gta-6/weapons/chronic-vatra.jpg",
+"stats": [
+4.2,
+5.5,
+4.6,
+3.6
+]
+},
+"arma-clunker-556": {
+"slug": "clunker-556",
+"img": "https://www.gtabase.com/images/gta-6/weapons/clunker-556.jpg",
+"stats": [
+5.0,
+5.8,
+6.8,
+5.8
+]
+},
+"arma-cockroach-556": {
+"slug": "cockroach-xtreme-556",
+"img": "https://www.gtabase.com/images/gta-6/weapons/cockroach-xtreme-556.jpg",
+"stats": [
+5.0,
+6.1,
+6.1,
+5.5
+]
+},
+"arma-cold-war-556": {
+"slug": "cold-war-556",
+"img": "https://www.gtabase.com/images/gta-6/weapons/cold-war-556.jpg",
+"stats": [
+5.0,
+7.5,
+4.0,
+7.3
+]
+},
+"arma-conspiracist-type9": {
+"slug": "conspiracist-type-9",
+"img": "https://www.gtabase.com/images/gta-6/weapons/conspiracist-type-9.jpg",
+"stats": [
+4.2,
+5.0,
+5.8,
+3.9
+]
+},
+"arma-couch-potato": {
+"slug": "couch-potato-mustang-357",
+"img": "https://www.gtabase.com/images/gta-6/weapons/couch-potato-mustang-357.jpg",
+"stats": [
+5.7,
+4.5,
+8.4,
+5.1
+]
+},
+"arma-crabshack-vf5": {
+"slug": "crabshack-vf5",
+"img": "https://www.gtabase.com/images/gta-6/weapons/crabshack-vf5.jpg",
+"stats": [
+4.2,
+4.2,
+7.1,
+4.5
+]
+},
+"arma-cruel-huntsman": {
+"slug": "cruel-huntsmans-sm-69",
+"img": "https://www.gtabase.com/images/gta-6/weapons/cruel-huntsmans-sm-69.jpg",
+"stats": [
+6.8,
+9.2,
+2.3,
+9.2
+]
+},
+"arma-darknite-drifter": {
+"slug": "darknite-drifter",
+"img": "https://www.gtabase.com/images/gta-6/weapons/darknite-drifter.jpg",
+"stats": [
+8.0,
+4.7,
+4.7,
+2.5
+]
+},
+"arma-dazzler": {
+"slug": "dazzler-dw-9",
+"img": "https://www.gtabase.com/images/gta-6/weapons/dazzler-dw-9-2.jpg",
+"stats": [
+4.2,
+6.3,
+4.6,
+4.2
+]
+},
+"arma-deadringer-1992": {
+"slug": "deadringer-1992",
+"img": "https://www.gtabase.com/images/gta-6/weapons/deadringer-1922.jpg",
+"stats": [
+5.5,
+4.8,
+8.0,
+4.6
+]
+},
+"arma-dirty-drifter": {
+"slug": "dirty-drifter",
+"img": "https://www.gtabase.com/images/gta-6/weapons/dirty-drifter.jpg",
+"stats": [
+8.0,
+4.3,
+4.8,
+2.5
+]
+},
+"arma-donnie-38": {
+"slug": "donnies-h-l-38",
+"img": "https://www.gtabase.com/images/gta-6/weapons/donnies-h-l-38.jpg",
+"stats": [
+2.5,
+5.0,
+9.0,
+4.1
+]
+},
+"arma-double-cross-vatra": {
+"slug": "double-cross-vatra",
+"img": "https://www.gtabase.com/images/gta-6/weapons/double-cross-vatra.jpg",
+"stats": [
+4.2,
+3.8,
+6.5,
+3.6
+]
+},
+"arma-drug-mule-kz59": {
+"slug": "drug-mule-kz-59",
+"img": "https://www.gtabase.com/images/gta-6/weapons/drug-mule-kz-59.jpg",
+"stats": [
+5.4,
+4.5,
+5.9,
+6.5
+]
+},
+"arma-duval-es9": {
+"slug": "duval-signature-es9",
+"img": "https://www.gtabase.com/images/gta-6/weapons/duval-signature-es9-2.jpg",
+"stats": [
+4.2,
+5.5,
+8.2,
+4.7
+]
+},
+"arma-eris-fresh-dsg": {
+"slug": "eris-fresh-dsg",
+"img": "https://www.gtabase.com/images/gta-6/weapons/eris-fresh-dsg.jpg",
+"stats": [
+4.2,
+3.8,
+7.3,
+4.0
+]
+},
+"arma-explorer-knife": {
+"slug": "explorers-knife",
+"img": "https://www.gtabase.com/images/gta-6/weapons/explorers-knife.jpg",
+"stats": null
+},
+"arma-fib-sm69": {
+"slug": "fib-sm-69",
+"img": "https://www.gtabase.com/images/gta-6/weapons/fib-sm-69.jpg",
+"stats": [
+6.8,
+8.6,
+2.2,
+8.8
+]
+},
+"arma-final-chapter-shortstraw": {
+"slug": "final-chapter-shortstraw",
+"img": "https://www.gtabase.com/images/gta-6/weapons/final-chapter-shortstraw.jpg",
+"stats": [
+8.0,
+3.6,
+6.0,
+2.4
+]
+},
+"arma-fincredible-laird": {
+"slug": "fincredible-laird-350",
+"img": "https://www.gtabase.com/images/gta-6/weapons/fincredible-laird-350.jpg",
+"stats": [
+6.5,
+9.2,
+3.1,
+9.4
+]
+},
+"arma-firebreak-sm69": {
+"slug": "firebreak-sm-69",
+"img": "https://www.gtabase.com/images/gta-6/weapons/firebreak-sm-69.jpg",
+"stats": [
+6.8,
+9.2,
+1.7,
+9.8
+]
+},
+"arma-francisco-lmg6": {
+"slug": "franciscos-lmg-6",
+"img": "https://www.gtabase.com/images/gta-6/weapons/franciscos-lmg-6.jpg",
+"stats": [
+6.8,
+3.9,
+2.0,
+6.5
+]
+},
+"arma-furry-dw9": {
+"slug": "furry-dw-9",
+"img": "https://www.gtabase.com/images/gta-6/weapons/furry-dw-9.jpg",
+"stats": [
+4.2,
+4.2,
+7.1,
+4.0
+]
+},
+"arma-gils-kalinga": {
+"slug": "gils-kalinga-50",
+"img": "https://www.gtabase.com/images/gta-6/weapons/gils-kalinga-50.jpg",
+"stats": [
+7.0,
+4.3,
+7.9,
+5.0
+]
+},
+"arma-grx-556": {
+"slug": "grx-556",
+"img": "https://www.gtabase.com/images/gta-6/weapons/grx-556.jpg",
+"stats": [
+5.0,
+6.3,
+5.9,
+5.8
+]
+},
+"arma-guardia-fra": {
+"slug": "guardia-brothers-fra",
+"img": "https://www.gtabase.com/images/gta-6/weapons/guardia-brothers-fra.jpg",
+"stats": [
+5.8,
+4.6,
+6.0,
+6.5
+]
+},
+"arma-guardia-vf5": {
+"slug": "guardia-brothers-vf5",
+"img": "https://www.gtabase.com/images/gta-6/weapons/guardia-brothers-vf5.jpg",
+"stats": [
+4.2,
+6.7,
+4.5,
+4.2
+]
+},
+"arma-guardian-es18": {
+"slug": "the-guardian-es18",
+"img": "https://www.gtabase.com/images/gta-6/weapons/the-guardian-es18.jpg",
+"stats": [
+4.2,
+4.6,
+7.7,
+4.8
+]
+},
+"arma-gutterball": {
+"slug": "gutterball-moreland-850",
+"img": "https://www.gtabase.com/images/gta-6/weapons/gutterball-moreland-850.jpg",
+"stats": [
+7.5,
+5.7,
+3.6,
+2.9
+]
+},
+"arma-hellspawn-comshot": {
+"slug": "hellspawn-comshot-12",
+"img": "https://www.gtabase.com/images/gta-6/weapons/hellspawn-comshot-12.jpg",
+"stats": [
+7.7,
+4.2,
+4.0,
+2.5
+]
+},
+"arma-honky-tonk": {
+"slug": "honky-tonk-mustang-357",
+"img": "https://www.gtabase.com/images/gta-6/weapons/honky-tonk-mustang-357.jpg",
+"stats": [
+5.7,
+5.0,
+7.2,
+5.9
+]
+},
+"arma-hostile-super400": {
+"slug": "hostile-super400",
+"img": "https://www.gtabase.com/images/gta-6/weapons/hostile-super400.jpg",
+"stats": [
+7.4,
+4.3,
+5.3,
+3.3
+]
+},
+"arma-hunter-laird": {
+"slug": "hunters-laird-350",
+"img": "https://www.gtabase.com/images/gta-6/weapons/hunters-laird-350.jpg",
+"stats": [
+6.5,
+9.6,
+3.1,
+8.9
+]
+},
+"arma-iaa-sms01": {
+"slug": "iaa-sms-01",
+"img": "https://www.gtabase.com/images/gta-6/weapons/iaa-sms-01.jpg",
+"stats": [
+6.8,
+8.8,
+2.8,
+8.0
+]
+},
+"arma-internal-affairs": {
+"slug": "internal-affairs-ff-sr",
+"img": "https://www.gtabase.com/images/gta-6/weapons/internal-affairs-ff-sr.jpg",
+"stats": [
+8.0,
+9.3,
+2.0,
+8.7
+]
+},
+"arma-iron-oak-wcr1": {
+"slug": "iron-oak-wcr-1",
+"img": "https://www.gtabase.com/images/gta-6/weapons/iron-oak-wcr1.jpg",
+"stats": [
+2.2,
+4.1,
+8.8,
+4.7
+]
+},
+"arma-jack-sheep": {
+"slug": "jack-sheepe-h-l-38",
+"img": "https://www.gtabase.com/images/gta-6/weapons/jack-sheepe-h-l-38.jpg",
+"stats": [
+2.5,
+5.2,
+8.0,
+4.9
+]
+},
+"arma-killtelligence-sm69": {
+"slug": "killtelligence-sm-69",
+"img": "https://www.gtabase.com/images/gta-6/weapons/killtelligence-sm-69.jpg",
+"stats": [
+6.8,
+9.2,
+1.8,
+9.3
+]
+},
+"arma-kingfishers-akulus": {
+"slug": "kingfishers-akulus",
+"img": "https://www.gtabase.com/images/gta-6/weapons/kingfishers-akulus.jpg",
+"stats": [
+7.0,
+5.3,
+7.2,
+6.4
+]
+},
+"arma-kingfishers-laird": {
+"slug": "kingfishers-laird-350",
+"img": "https://www.gtabase.com/images/gta-6/weapons/kingfishers-laird-350.jpg",
+"stats": [
+6.5,
+8.6,
+3.9,
+8.4
+]
+},
+"arma-kingfishers-w22": {
+"slug": "kingfishers-w-22",
+"img": "https://www.gtabase.com/images/gta-6/weapons/kingfishers-w-22.jpg",
+"stats": [
+1.5,
+8.4,
+5.4,
+6.7
+]
+},
+"arma-kingpin-heathen": {
+"slug": "kingpin-heathen",
+"img": "https://www.gtabase.com/images/gta-6/weapons/kingpin-heathen.jpg",
+"stats": [
+5.0,
+6.9,
+5.1,
+6.6
+]
+},
+"arma-klose-k17-lucia": {
+"slug": "caminos-signature-k17",
+"img": "https://www.gtabase.com/images/gta-6/weapons/caminos-signature-k17.jpg",
+"stats": [
+4.0,
+4.2,
+8.5,
+3.8
+]
+},
+"arma-kolt-556": {
+"slug": "kolt-associates-556",
+"img": "https://www.gtabase.com/images/gta-6/weapons/kolt-associates-556.jpg",
+"stats": [
+5.0,
+7.5,
+5.2,
+6.1
+]
+},
+"arma-kvga12-final": {
+"slug": "final-chapter-kvga-12",
+"img": "https://www.gtabase.com/images/gta-6/weapons/final-chapter-kvga-12.jpg",
+"stats": [
+7.2,
+5.5,
+4.5,
+2.1
+]
+},
+"arma-little-cuba-hind": {
+"slug": "little-cuba-hind",
+"img": "https://www.gtabase.com/images/gta-6/weapons/little-cuba-hind-3.jpg",
+"stats": [
+5.4,
+2.5,
+7.8,
+4.5
+]
+},
+"arma-little-friend-w10": {
+"slug": "little-friend-w-10",
+"img": "https://www.gtabase.com/images/gta-6/weapons/little-friend-w-10.jpg",
+"stats": [
+4.2,
+3.4,
+6.6,
+3.2
+]
+},
+"arma-lyle-38": {
+"slug": "lyles-h-l-38",
+"img": "https://www.gtabase.com/images/gta-6/weapons/lyles-h-l-38.jpg",
+"stats": [
+2.5,
+5.0,
+9.0,
+4.1
+]
+},
+"arma-marabunta-hobo": {
+"slug": "marabunta-grande-hobo",
+"img": "https://www.gtabase.com/images/gta-6/weapons/marabunta-grande-hobo.jpg",
+"stats": [
+8.0,
+3.6,
+6.4,
+2.0
+]
+},
+"arma-marabunta-kz59": {
+"slug": "marabunta-grande-kz-59",
+"img": "https://www.gtabase.com/images/gta-6/weapons/marabunta-grande-kz-59.jpg",
+"stats": [
+5.4,
+4.5,
+6.0,
+6.5
+]
+},
+"arma-marabunta-type9": {
+"slug": "marabunta-grande-type-9",
+"img": "https://www.gtabase.com/images/gta-6/weapons/marabunta-grande-type-9.jpg",
+"stats": [
+4.2,
+4.5,
+6.7,
+3.5
+]
+},
+"arma-martha-1992": {
+"slug": "marthas-1992",
+"img": "https://www.gtabase.com/images/gta-6/weapons/marthas-1922.jpg",
+"stats": [
+5.5,
+4.8,
+8.0,
+4.6
+]
+},
+"arma-mercenary-lmg6": {
+"slug": "mercenary-lmg-6",
+"img": "https://www.gtabase.com/images/gta-6/weapons/mercenary-lmg-6.jpg",
+"stats": [
+6.8,
+3.6,
+2.3,
+6.5
+]
+},
+"arma-money-bag-1992": {
+"slug": "money-bag-1992",
+"img": "https://www.gtabase.com/images/gta-6/weapons/money-bag-1922.jpg",
+"stats": [
+5.5,
+4.8,
+8.0,
+4.6
+]
+},
+"arma-mossy-mediator": {
+"slug": "mossy-mediator",
+"img": "https://www.gtabase.com/images/gta-6/weapons/mossy-mediator.jpg",
+"stats": [
+4.8,
+8.1,
+5.1,
+7.0
+]
+},
+"arma-nipper-mahi": {
+"slug": "mahi-nipper-38",
+"img": "https://www.gtabase.com/images/gta-6/weapons/mahi-nipper-38-2.jpg",
+"stats": [
+2.8,
+3.0,
+9.0,
+3.0
+]
+},
+"arma-nite-raptor": {
+"slug": "nite-raptor-k17",
+"img": "https://www.gtabase.com/images/gta-6/weapons/nite-raptor-k17.jpg",
+"stats": [
+4.0,
+4.9,
+8.0,
+4.1
+]
+},
+"arma-nitepower": {
+"slug": "nitepower-az1200",
+"img": "https://www.gtabase.com/images/gta-6/weapons/nitepower-az1200.jpg",
+"stats": [
+7.4,
+5.1,
+5.8,
+2.1
+]
+},
+"arma-patriarch-drx": {
+"slug": "the-patriarch-drx",
+"img": "https://www.gtabase.com/images/gta-6/weapons/the-patriarch-drx.jpg",
+"stats": [
+4.0,
+4.9,
+7.2,
+4.2
+]
+},
+"arma-pete-kz59": {
+"slug": "petes-kz-59",
+"img": "https://www.gtabase.com/images/gta-6/weapons/petes-kz-59.jpg",
+"stats": [
+5.4,
+5.5,
+5.7,
+6.1
+]
+},
+"arma-polilla-kz59": {
+"slug": "la-polilla-negra-kz-59",
+"img": "https://www.gtabase.com/images/gta-6/weapons/la-polilla-negra-kz-59.jpg",
+"stats": [
+5.4,
+5.2,
+5.2,
+6.5
+]
+},
+"arma-polilla-vfg1": {
+"slug": "la-polilla-negra-vf-g1",
+"img": "https://www.gtabase.com/images/gta-6/weapons/la-polilla-negra-vf-g1.jpg",
+"stats": [
+5.0,
+6.2,
+6.2,
+5.6
+]
+},
+"arma-ptt-k17": {
+"slug": "ptt-youngin-k17",
+"img": "https://www.gtabase.com/images/gta-6/weapons/ptt-youngin-k17.jpg",
+"stats": [
+4.0,
+4.5,
+7.9,
+4.1
+]
+},
+"arma-quarter-mile-es9": {
+"slug": "quarter-mile-es9",
+"img": "https://www.gtabase.com/images/gta-6/weapons/quarter-mile-es9.jpg",
+"stats": [
+4.2,
+5.6,
+8.3,
+4.2
+]
+},
+"arma-redneck-w22": {
+"slug": "redneck-w-22",
+"img": "https://www.gtabase.com/images/gta-6/weapons/redneck-w-22.jpg",
+"stats": [
+1.5,
+8.3,
+5.6,
+7.0
+]
+},
+"arma-ride-free": {
+"slug": "ride-free-h-l-38",
+"img": "https://www.gtabase.com/images/gta-6/weapons/ride-free-h-l-38.jpg",
+"stats": [
+2.5,
+5.3,
+8.2,
+4.9
+]
+},
+"arma-rogue-alpha": {
+"slug": "rogue-alpha-drx",
+"img": "https://www.gtabase.com/images/gta-6/weapons/rogue-alpha-drx.jpg",
+"stats": [
+4.0,
+4.4,
+8.0,
+4.2
+]
+},
+"arma-russo-1922": {
+"slug": "russos-1992",
+"img": "https://www.gtabase.com/images/gta-6/weapons/russos-1922.jpg",
+"stats": [
+5.5,
+4.8,
+8.0,
+4.6
+]
+},
+"arma-san4san-gorse": {
+"slug": "san4san-gorse-425",
+"img": "https://www.gtabase.com/images/gta-6/weapons/san4san-gorse-425.jpg",
+"stats": [
+7.5,
+3.6,
+6.7,
+2.0
+]
+},
+"arma-san4san-k17": {
+"slug": "san4san-k17",
+"img": "https://www.gtabase.com/images/gta-6/weapons/san4san-k17.jpg",
+"stats": [
+4.0,
+4.6,
+7.8,
+3.8
+]
+},
+"arma-san4san-kz59": {
+"slug": "san4san-kz-59",
+"img": "https://www.gtabase.com/images/gta-6/weapons/san4san-kz-59.jpg",
+"stats": [
+5.4,
+5.3,
+5.5,
+6.5
+]
+},
+"arma-scrapper-vf5c": {
+"slug": "scrapper-vf5c",
+"img": "https://www.gtabase.com/images/gta-6/weapons/scrapper-vf5c.jpg",
+"stats": [
+4.2,
+3.5,
+8.2,
+3.7
+]
+},
+"arma-shark-knife": {
+"slug": "shark-knife",
+"img": "https://www.gtabase.com/images/gta-6/weapons/shark-knife.jpg",
+"stats": null
+},
+"arma-silver-1992": {
+"slug": "the-silver-1922",
+"img": "https://www.gtabase.com/images/gta-6/weapons/the-silver-1922.jpg",
+"stats": [
+5.5,
+5.1,
+8.1,
+4.6
+]
+},
+"arma-smuggler-gorse": {
+"slug": "smuggler-gorse-425",
+"img": "https://www.gtabase.com/images/gta-6/weapons/smuggler-gorse-425.jpg",
+"stats": [
+7.5,
+3.8,
+6.2,
+2.0
+]
+},
+"arma-soldier-knife": {
+"slug": "soldiers-combat-knife",
+"img": "https://www.gtabase.com/images/gta-6/weapons/soldiers-combat-knife.jpg",
+"stats": null
+},
+"arma-star-spangled-556": {
+"slug": "star-spangled-556",
+"img": "https://www.gtabase.com/images/gta-6/weapons/star-spangled-556.jpg",
+"stats": [
+5.0,
+6.6,
+5.3,
+6.2
+]
+},
+"arma-stoner-k17": {
+"slug": "stoner-k17-mcd",
+"img": "https://www.gtabase.com/images/gta-6/weapons/stoner-k17-mcd.jpg",
+"stats": [
+4.0,
+3.2,
+7.3,
+4.2
+]
+},
+"arma-swamp-bait-akulus": {
+"slug": "swamp-bait-akulus",
+"img": "https://www.gtabase.com/images/gta-6/weapons/swamp-bait-akulus.jpg",
+"stats": [
+7.0,
+4.2,
+7.2,
+6.4
+]
+},
+"arma-tallaloko-knife": {
+"slug": "tallaloko-knife",
+"img": "https://www.gtabase.com/images/gta-6/weapons/tallaloko-knife.jpg",
+"stats": null
+},
+"arma-throttler-vero": {
+"slug": "throttler-verro",
+"img": "https://www.gtabase.com/images/gta-6/weapons/throttler-verro.jpg",
+"stats": [
+7.4,
+4.2,
+6.6,
+2.0
+]
+},
+"arma-turnt-nipper": {
+"slug": "turnt-nipper-38",
+"img": "https://www.gtabase.com/images/gta-6/weapons/turnt-nipper-38.jpg",
+"stats": [
+2.8,
+3.2,
+8.8,
+3.0
+]
+},
+"arma-twin-laird": {
+"slug": "twins-laird-350",
+"img": "https://www.gtabase.com/images/gta-6/weapons/twins-laird-350.jpg",
+"stats": [
+6.5,
+9.1,
+3.7,
+8.0
+]
+},
+"arma-unpacked-comshot": {
+"slug": "unpacked-comshot-12",
+"img": "https://www.gtabase.com/images/gta-6/weapons/unpacked-comshot-12.jpg",
+"stats": [
+7.7,
+4.5,
+3.7,
+2.5
+]
+},
+"arma-vatra-kolt": {
+"slug": "kolt-associates-vatra",
+"img": "https://www.gtabase.com/images/gta-6/weapons/kolt-associates-vatra.jpg",
+"stats": [
+4.2,
+4.8,
+5.3,
+3.6
+]
+},
+"arma-vc-heathen": {
+"slug": "vice-city-heathen",
+"img": "https://www.gtabase.com/images/gta-6/weapons/vice-city-heathen.jpg",
+"stats": [
+5.0,
+7.4,
+5.1,
+6.2
+]
+},
+"arma-watcher-pro": {
+"slug": "watcher-pro-moreland-850",
+"img": "https://www.gtabase.com/images/gta-6/weapons/watcher-pro-moreland-850.jpg",
+"stats": [
+7.5,
+4.4,
+5.0,
+2.5
+]
+},
+"arma-woodhatch-longshot": {
+"slug": "woodhatch-longshot",
+"img": "https://www.gtabase.com/images/gta-6/weapons/woodhatch-longshot.jpg",
+"stats": [
+8.0,
+4.4,
+5.0,
+2.5
+]
+},
+"arma-zodiac-nipper": {
+"slug": "zodiac-nipper-38",
+"img": "https://www.gtabase.com/images/gta-6/weapons/zodiac-nipper-38.jpg",
+"stats": [
+2.8,
+3.5,
+8.8,
+3.0
+]
+}
+}

@@ -177,13 +177,17 @@
   let counters = Object.assign({}, prefs.cnt || {});
   let cloudShots = {};   // interior key -> [asset ids], kept in the viewer's claude.ai data
   const saveLocal = () => store.set({ on: [...enabled], known: allKeys, ed: editions, done: [...done], cap: spoilerCap,
-    cnt: counters, chap: missionChap, sheet: $("panel").dataset.sheet });
+    cnt: counters, chap: missionChap, wcls: weaponCls, sheet: $("panel").dataset.sheet });
   const save = () => { saveLocal(); scheduleCloudSave(); };
   const hiddenName = (it) => it.tipo === "mision" && spoilerCap && it.capitulo && it.capitulo > spoilerCap;
   const itemName = (it) => hiddenName(it) ? `Misión del capítulo ${it.capitulo} (oculta)` : it.nombre;
   const editionOK = (it) => !it.edicion || editions[it.edicion] !== false;
   let missionChap = Number(prefs.chap) || 0;   // 0 = every chapter
-  const itemVisible = (it) => editionOK(it) && (it.tipo !== "mision" || !missionChap || it.capitulo === missionChap);
+  let weaponCls = prefs.wcls || "";             // "" = every weapon type
+  let weaponStats = null;                        // data/armas-stats.json
+  const weaponClass = (it) => (weaponStats && weaponStats.armas[it.id] && weaponStats.armas[it.id].c) || "Otras";
+  const itemVisible = (it) => editionOK(it) && (it.tipo !== "mision" || !missionChap || it.capitulo === missionChap) &&
+    (it.tipo !== "arma" || !weaponCls || weaponClass(it) === weaponCls);
 
   // ---------- map ----------
   const map = L.map("map", {
@@ -336,7 +340,8 @@
   Promise.all([
     fetch("data/lugares.json").then((r) => r.json()),
     fetch("data/fuentes.json").then((r) => r.json()).catch(() => ({})),
-    fetch("data/fotos-vehiculos.json").then((r) => r.json()).catch(() => ({})),
+    Promise.all(["data/fotos-vehiculos.json", "data/fotos-armas.json"].map((u) => fetch(u).then((r) => r.json()).catch(() => ({}))))
+      .then((maps) => Object.assign({}, ...maps)),
     fetch("data/armas-stats.json").then((r) => r.json()).catch(() => null),
     ...Object.values(TYPES).filter((t) => t.file).map((t) => fetch(t.file).then((r) => r.json()).catch(() => [])),
   ]).then(([rows, src, photos, wstats, ...lists]) => {
@@ -537,18 +542,58 @@
     li.appendChild(b);
     return li;
   }
+  // Weapon types, in the order the in-game shop lists them.
+  const WCLASSES = [["Pistolas", "Pistolas"], ["Subfusiles", "Subfusiles"], ["Escopetas", "Escopetas"],
+    ["Fusiles de asalto", "Fusiles de asalto"], ["Fusiles tácticos y de francotirador", "Francotirador y tácticos"],
+    ["Ametralladoras ligeras", "Ametralladoras"], ["Cuerpo a cuerpo", "Cuerpo a cuerpo"], ["Otras", "Otras"]];
+  function renderWeaponFilters() {
+    const box = $("weaponFilters");
+    box.hidden = listType !== "arma";
+    if (box.hidden) return;
+    const arms = items.filter((it) => it.tipo === "arma" && editionOK(it));
+    const count = (k) => arms.filter((it) => weaponClass(it) === k).length;
+    box.innerHTML = "";
+    [["", "Todas", arms.length], ...WCLASSES.map(([k, label]) => [k, label, count(k)]).filter((c) => c[2])].forEach(([k, label, n]) => {
+      const b = document.createElement("button");
+      b.className = "chip"; b.setAttribute("aria-pressed", String(k === weaponCls));
+      b.innerHTML = `${esc(label)} <span class="ccount">${n}</span>`;
+      b.addEventListener("click", () => {
+        weaponCls = k;
+        save(); applyEditions(); renderWeaponFilters(); renderList();
+        if (k && !enabled.has("arma")) setLayer("arma", true);
+      });
+      box.appendChild(b);
+    });
+  }
   function renderList() {
     const ul = $("results");
     ul.innerHTML = "";
-    const its = itemMatches();
+    renderWeaponFilters();
+    let its = itemMatches();
     const pls = placeMatches();
-    its.forEach((it) => ul.appendChild(resultButton(`<span class="rmark" style="--c:${TYPES[it.tipo].color}">${GLYPH[TYPES[it.tipo].glyph]}</span>`,
-      itemName(it), itemMeta(it), () => selectItem(it, true), it.foto && it.foto.u)));
+    const grouped = listType === "arma";
+    if (grouped) {
+      const order = (it) => WCLASSES.findIndex(([k]) => k === weaponClass(it));
+      its = its.slice().sort((a, b) => order(a) - order(b) || a.nombre.localeCompare(b.nombre, "es"));
+    }
+    let lastCls = null;
+    its.forEach((it) => {
+      if (grouped && weaponClass(it) !== lastCls) {
+        lastCls = weaponClass(it);
+        const h = document.createElement("li");
+        h.className = "rhead";
+        h.textContent = (WCLASSES.find(([k]) => k === lastCls) || [lastCls, lastCls])[1];
+        ul.appendChild(h);
+      }
+      ul.appendChild(resultButton(`<span class="rmark" style="--c:${TYPES[it.tipo].color}">${GLYPH[TYPES[it.tipo].glyph]}</span>`,
+        itemName(it), itemMeta(it), () => selectItem(it, true), it.foto && it.foto.u));
+    });
     pls.slice(0, shown).forEach((p) => ul.appendChild(resultButton(catBadge(p.c, "rmark round"), placeTitle(p),
       CATS[p.c].label + " · " + placeWhere(p) + (p.e ? " · con interior" : ""), () => selectPlace(p, true))));
     const total = its.length + pls.length;
     $("listInfo").textContent = fmt(total) + (total === 1 ? " resultado" : " resultados") +
       (region ? " en " + REGIONS[region] : "") + (listType === "todo" ? " con las capas activas." : ".") +
+      (listType === "arma" && weaponCls ? " En el mapa solo se ven las armas de este tipo." : "") +
       (listType === "vehiculo" ? " Los destacados no aparecen en el tráfico: están siempre en el mismo sitio. Para quedártelos hay que registrarlos (y tener plaza en un garaje): sin localizador, en el garaje de Moses (capítulo 2; el primero gratis); con localizador normal, en un Pay 'n' Spray; con localizador avanzado, cuando lo permitan los trabajos de Randy. El clonador de llaves llega con la misión Clonin' Keys, Makin' Gs (capítulo 3). Si se destroza o vendes uno sin registrar, vuelve a aparecer en su sitio en 1 o 2 días de juego (los de regalo se pierden)." : "");
     $("more").hidden = pls.length <= shown;
   }
@@ -1061,7 +1106,6 @@
     if (b) b.addEventListener("click", () => showInterior(null, "place-" + p.id, placeTitle(p)));
   }
   // Weapon ratings (0-10 as in the in-game shop): a meter per stat, the class average as a tick.
-  let weaponStats = null;
   const STAT_NAMES = ["Daño", "Precisión", "Manejo", "Alcance"];
   const MELEE = /^(Bate|Cuchillo)/;
   const dec = (v) => v.toLocaleString("es", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
@@ -1085,10 +1129,13 @@
         `<span class="wval">${dec(v)}</span></div>`;
     }).join("");
     const specs = m ? [m.mag ? "Cargador de " + m.mag : "", m.fire, m.cal, m.brand].filter(Boolean) : [];
+    const list = (arr) => arr.map((v, i) => STAT_NAMES[i].toLowerCase() + " " + dec(v)).join(" · ");
+    const baseVals = m ? [m.d, m.a, m.h, m.r] : null;
     const origin = w.v
-      ? `Valores de esta arma según ${link(weaponStats.fuentes.variantes, "Space4Games")}.` +
-        (m ? ` Modelo base (${esc(w.m)}): ${[m.d, m.a, m.h, m.r].map((v, i) => STAT_NAMES[i].toLowerCase() + " " + dec(v)).join(" · ")}.` : "")
-      : `Valores del modelo base ${esc(w.m)} según ${link(weaponStats.fuentes.modelos, "playday.one")}; esta variante puede llevar accesorios que los cambien un poco.`;
+      ? `Valores de esta arma según ${w.vs === "s4g" ? link(weaponStats.fuentes.variantes, "Space4Games") : link(weaponStats.fuentes.gtabase, "GTABase")}.` +
+        (w.alt ? ` GTABase da otras cifras: ${list(w.alt)}.` : "") +
+        (baseVals && baseVals.join() !== w.v.join() ? ` Modelo base (${esc(w.m)}): ${list(baseVals)}.` : "")
+      : `Valores del modelo base ${esc(w.m)} según ${link(weaponStats.fuentes.modelos, "playday.one")}; esta arma puede llevar accesorios que los cambien un poco.`;
     return `<h4>Estadísticas <span class="wscale">de 0 a 10</span></h4>
       <div class="wstats" role="list" aria-label="Estadísticas de 0 a 10">${rows}</div>
       ${avg ? `<p class="wlegend"><span class="wtick" aria-hidden="true"></span>media de ${esc(m.cls.toLowerCase())}</p>` : ""}
