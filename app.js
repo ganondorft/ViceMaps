@@ -43,6 +43,22 @@
     ultimate: { label: "Ultimate y bonus de reserva", one: "Contenido de edición", color: "#c08a00", glyph: "star", file: "data/ultimate.json" },
     vehiculo: { label: "Vehículos especiales", one: "Vehículo especial", color: "#0369a1", glyph: "car", file: "data/vehiculos.json" },
     vehzona: { label: "Destacados por zona (sin sitio exacto)", one: "Vehículo destacado", color: "#0891b2", glyph: "car", file: "data/vehiculos-zona.json", off: true },
+    flamenco: { label: "Cocaine Flamingos", one: "Cocaine Flamingo", color: "#e11d74", glyph: "flamingo", file: "data/col-flamencos.json", grupo: "col" },
+    meditacion: { label: "Meditación", one: "Punto de meditación", color: "#0d9488", glyph: "lotus", file: "data/col-meditacion.json", grupo: "col" },
+    intercambio: { label: "Intercambio de libros", one: "Intercambio de libros", color: "#92400e", glyph: "book", file: "data/col-intercambio.json", grupo: "col" },
+    poster: { label: "Pósters de playlist", one: "Póster de playlist", color: "#9333ea", glyph: "note", file: "data/col-posters.json", grupo: "col" },
+    revista: { label: "Revistas, libros y cómics", one: "Revista o libro", color: "#b45309", glyph: "mag", file: "data/col-revistas.json", grupo: "col" },
+    submarino: { label: "Descubrimientos submarinos", one: "Descubrimiento submarino", color: "#0e7490", glyph: "anchor", file: "data/col-submarinos.json", grupo: "col" },
+    tesoro: { label: "Tesoros de Kenton", one: "Pecio con tesoro", color: "#a16207", glyph: "chest", file: "data/col-tesoros.json", grupo: "col" },
+    salto: { label: "Saltos acrobáticos", one: "Salto acrobático", color: "#ea580c", glyph: "ramp", file: "data/col-saltos.json", grupo: "col", off: true },
+    carta: { label: "Cartas coleccionables", one: "Carta coleccionable", color: "#1d4ed8", glyph: "card", file: "data/col-cartas.json", grupo: "col", off: true },
+    meteorito: { label: "Meteoritos", one: "Meteorito", color: "#6d28d9", glyph: "rock", file: "data/col-meteoritos.json", grupo: "col", off: true },
+    arte: { label: "Arte callejero de Ahol", one: "Arte callejero", color: "#db2777", glyph: "spray", file: "data/col-arte.json", grupo: "col", off: true },
+    botin: { label: "Cajas amarillas de botín", one: "Caja amarilla", color: "#ca8a04", glyph: "box", file: "data/col-botin.json", grupo: "col", off: true },
+    estilo: { label: "Estilos (relojes, peinados, tatuajes)", one: "Desbloqueo de estilo", color: "#be185d", glyph: "watch", file: "data/col-estilos.json", grupo: "col", off: true },
+    animal: { label: "Animales únicos (caza de Bret)", one: "Animal único", color: "#4d7c0f", glyph: "paw", file: "data/col-animales.json", grupo: "col" },
+    turista: { label: "Turistas desaparecidos", one: "Turistas desaparecidos", color: "#475569", glyph: "search", file: "data/col-turistas.json", grupo: "col" },
+    peewees: { label: "Vallas de Peewees", one: "Valla de Peewees", color: "#dc2626", glyph: "board", file: "data/col-peewees.json", grupo: "col" },
     secreto: { label: "Secretos y easter eggs", one: "Secreto", color: "#7c3aed", glyph: "egg", file: "data/secretos.json" },
     escondite: { label: "Escondites de bandas", one: "Escondite de banda", color: "#9a3412", glyph: "skull", file: "data/escondites.json" },
     mision: { label: "Misiones (con lugar conocido)", one: "Misión", color: "#4338ca", glyph: "flag", file: "data/misiones.json" },
@@ -50,6 +66,22 @@
   GLYPH.skull = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M12 3.5c-4.4 0-7.5 3-7.5 7 0 2.3 1 4 2.5 5V19h2.2v-2h1.6v2h2.4v-2h1.6v2H17v-3.5c1.5-1 2.5-2.7 2.5-5 0-4-3.1-7-7.5-7zM7.6 11a1.9 1.9 0 1 0 3.8 0a1.9 1.9 0 1 0-3.8 0zM12.6 11a1.9 1.9 0 1 0 3.8 0a1.9 1.9 0 1 0-3.8 0z"/></svg>';
   GLYPH.car = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M5 11l1.6-4.2A2 2 0 0 1 8.5 5.5h7a2 2 0 0 1 1.9 1.3L19 11h.5a1.5 1.5 0 0 1 1.5 1.5V16h-2v1.5a1.5 1.5 0 0 1-3 0V16H8v1.5a1.5 1.5 0 0 1-3 0V16H3v-3.5A1.5 1.5 0 0 1 4.5 11zm2.2 0h9.6l-1.1-3H8.3zM5.5 13.2a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0-2.4 0zM16.1 13.2a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0-2.4 0z"/></svg>';
   GLYPH.egg = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 4c-3.3 0-6 5-6 9.2C5 17 7.7 20 11 20s6-3 6-6.8C17 9 14.3 4 11 4z"/><path fill="currentColor" d="M19 2.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg>';
+  GLYPH.flamingo = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.5 3.5c1.9 0 3 1.4 2.6 3.1l-1.6 5.2c2.6-.9 5.6.1 7 2.4l1.5.1-1.2 1.1c-1.2 2-3.6 3.1-6.1 2.6L11 21h-1.5l.6-3.4c-1.6-.8-2.7-2.3-2.8-4.1L9.6 6.6c.2-.8-.4-1.5-1.2-1.3l-1.4.4.6-1.3c.5-.6 1.2-.9 1.9-.9z"/></svg>';
+  GLYPH.lotus = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 4c1.8 2 2.6 4.3 2.4 6.8C13.6 12 12.8 13 12 13.8 11.2 13 10.4 12 9.6 10.8 9.4 8.3 10.2 6 12 4zM4 9.5c2.7-.2 5 .8 6.7 3 .5 1.2.8 2.4.8 3.5C8.4 16 5.6 14 4 9.5zm16 0c-1.6 4.5-4.4 6.5-7.5 6.5 0-1.1.3-2.3.8-3.5 1.7-2.2 4-3.2 6.7-3zM4 18.5h16V20H4z"/></svg>';
+  GLYPH.book = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 4.5h5.5A2.5 2.5 0 0 1 12 5.3 2.5 2.5 0 0 1 13.5 4.5H19v14h-5.5a1.5 1.5 0 0 0-1.5 1.2 1.5 1.5 0 0 0-1.5-1.2H5zM6.8 6.3v10.4h3.7c.4 0 .7.1.6.2V6.9c0-.3-.3-.6-.6-.6zm10.4 0h-3.7c-.3 0-.6.3-.6.6v10c-.1-.1.2-.2.6-.2h3.7z"/></svg>';
+  GLYPH.note = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.5 3.5v11.8a3 3 0 1 1-2-2.8V8.2l-7 1.6v7.5a3 3 0 1 1-2-2.8V5.8z"/></svg>';
+  GLYPH.mag = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M6 3.5h9.5L19 7v13.5H6zM8 7.5v2h7v-2zm0 4v1.6h9v-1.6zm0 3.4v1.6h9v-1.6zm0 3.4v1.2h6v-1.2z"/></svg>';
+  GLYPH.anchor = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" d="M12 7.5V20M8 11h8M5 14.5c.5 3.2 3.3 5.5 7 5.5s6.5-2.3 7-5.5"/><circle cx="12" cy="5.5" r="2" fill="none" stroke="currentColor" stroke-width="2"/></svg>';
+  GLYPH.chest = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M4 9.5C4 6.5 6.5 4.5 9 4.5h6c2.5 0 5 2 5 5v1H4zM4 12h16v7.5H4zm6.5 1.2v3h3v-3z"/></svg>';
+  GLYPH.ramp = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 19.5 15 12v7.5z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 8.5c2-3 5-4 8-3.5M17.5 3.5l2.5 1.5-1.3 2.6"/></svg>';
+  GLYPH.card = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M7 3.5h10a1.5 1.5 0 0 1 1.5 1.5v14a1.5 1.5 0 0 1-1.5 1.5H7A1.5 1.5 0 0 1 5.5 19V5A1.5 1.5 0 0 1 7 3.5zm5 4.2-2.8 4.3L12 16.3l2.8-4.3z"/></svg>';
+  GLYPH.rock = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 7.5 13.5 6l4.5 3 1.5 5-3 4.5-6 1-4.5-3-1-4.5z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M3 3.5 7 7.5M7.5 2.5l2 3.5M2.5 7.5l3.5 1.5"/></svg>';
+  GLYPH.spray = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M8.5 8h6a1.5 1.5 0 0 1 1.5 1.5V20a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V9.5A1.5 1.5 0 0 1 8.5 8zM10 4h3v3h-3z"/><path fill="currentColor" d="M15.5 3.5h1.5V5h-1.5zM18.5 2.5H20V4h-1.5zM18.5 5.5H20V7h-1.5z"/></svg>';
+  GLYPH.box = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M4 8h16v11.5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM3 4.5h18V7H3zM9.5 10.5v1.8h5v-1.8z"/></svg>';
+  GLYPH.watch = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 2.5h6l.6 3.6A7 7 0 0 1 15.6 17.9L15 21.5H9l-.6-3.6A7 7 0 0 1 8.4 6.1z"/><circle cx="12" cy="12" r="4.3" style="fill:var(--c,#fff)"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M12 9.6V12l1.7 1.2"/></svg>';
+  GLYPH.paw = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 12.5c2.8 0 5.5 3 5.5 5.3 0 1.6-1.4 2.2-2.7 2.2-1.1 0-1.9-.6-2.8-.6s-1.7.6-2.8.6c-1.3 0-2.7-.6-2.7-2.2 0-2.3 2.7-5.3 5.5-5.3z"/><ellipse cx="6" cy="10.5" rx="1.9" ry="2.4"/><ellipse cx="9.4" cy="6.5" rx="1.9" ry="2.5"/><ellipse cx="14.6" cy="6.5" rx="1.9" ry="2.5"/><ellipse cx="18" cy="10.5" rx="1.9" ry="2.4"/></svg>';
+  GLYPH.search = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path stroke="currentColor" stroke-width="2.8" stroke-linecap="round" d="m15 15 5 5"/></svg>';
+  GLYPH.board = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M3 4h18v10H3zM5 6v6h14V6z"/><path fill="currentColor" d="M6.5 14h2v7h-2zM15.5 14h2v7h-2zM7 7.5h6v3H7z"/></svg>';
   GLYPH.flag = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M7 4.5h11l-2.5 4 2.5 4H7z" fill="currentColor"/></svg>';
   // Building icons: 24×24 glyphs, white on the category colour (canvas on the map, SVG in the panel).
   const ICON = {
@@ -118,6 +150,7 @@
     edificio: "Edificio exacto según gtadb",
     zona: "Centro de la zona (aproximado)",
     aprox: "Ubicación aproximada",
+    punto: "Punto exacto del mapa comunitario GTA6 GPS",
   };
   const PAGE = 150;
   const fmt = (n) => n.toLocaleString("es");
@@ -267,12 +300,13 @@
     const t = TYPES[it.tipo];
     const code = it.codigo ? `<span class="pin-label">${esc(it.codigo)}</span>` : "";
     const hollow = (it.tipo === "caja" || it.tipo === "puerta") && !it.codigo;
-    const cls = ["pin", hollow ? "pin-nocode" : "", it.fiabilidad === "conflicto" ? "pin-warn" : "",
+    const small = t.grupo === "col";
+    const cls = ["pin", small ? "pin-col" : "", hollow ? "pin-nocode" : "", it.fiabilidad === "conflicto" ? "pin-warn" : "",
       it.edicion && it.tipo !== "ultimate" ? "pin-ue" : ""].join(" ");
     return L.divIcon({
       className: "pin-wrap",
       html: `<div class="${cls}" style="--c:${t.color}">${GLYPH[t.glyph]}</div>${code}`,
-      iconSize: [28, 28], iconAnchor: [14, 14],
+      iconSize: small ? [22, 22] : [28, 28], iconAnchor: small ? [11, 11] : [14, 14],
     });
   }
   function itemMeta(it) {
@@ -380,7 +414,11 @@
     items.forEach((it) => { if (it.tipo !== "mision" || it.x != null) counts[it.tipo] = (counts[it.tipo] || 0) + 1; });
     const game = $("gameLayers");
     game.innerHTML = "";
-    Object.entries(TYPES).forEach(([k, t]) => { if (counts[k]) game.appendChild(layerRow(k, t.label, t.color, counts[k], t.glyph)); });
+    Object.entries(TYPES).forEach(([k, t]) => { if (counts[k] && t.grupo !== "col") game.appendChild(layerRow(k, t.label, t.color, counts[k], t.glyph)); });
+    const col = $("colLayers");
+    col.innerHTML = "";
+    Object.entries(TYPES).forEach(([k, t]) => { if (counts[k] && t.grupo === "col") col.appendChild(layerRow(k, t.label, t.color, counts[k], t.glyph)); });
+    $("colSection").hidden = !col.children.length;
     const box = $("layers");
     box.innerHTML = "";
     Object.entries(CATS).forEach(([k, c]) => { if (counts[k]) box.appendChild(layerRow(k, c.label, c.color, counts[k])); });
@@ -453,11 +491,11 @@
     }).sort((a, b) => (a.n ? 0 : 1) - (b.n ? 0 : 1) || placeTitle(a).localeCompare(placeTitle(b), "es"));
   }
   function itemText(it) {
-    return norm([it.nombre, it.zona, it.codigo, it.pista, it.contenido, it.acceso, it.base, it.como, it.sub,
+    return norm([it.nombre, it.zona, it.codigo, it.pista, it.contenido, it.acceso, it.base, it.como, it.sub, it.nota, it.cerca,
       TYPES[it.tipo].one, it.edicion ? EDITION[it.edicion] : ""].join(" "));
   }
   let listType = "todo";
-  const LIST_TYPES = [["todo", "Todo"], ["secreto", "Secretos"], ["vehiculo", "Vehículos"], ["arma", "Armas"], ["escondite", "Escondites"],
+  const LIST_TYPES = [["todo", "Todo"], ["col", "Coleccionables"], ["secreto", "Secretos"], ["vehiculo", "Vehículos"], ["arma", "Armas"], ["escondite", "Escondites"],
     ["caja", "Cajas y puertas"], ["mision", "Misiones"], ["ultimate", "Ultimate"], ["lugares", "Lugares"]];
   function buildListFilters() {
     const box = $("listFilters");
@@ -477,7 +515,8 @@
     if (listType === "lugares") return [];
     const typeOK = (it) => listType === "todo" ? enabled.has(it.tipo)
       : listType === "caja" ? (it.tipo === "caja" || it.tipo === "puerta")
-      : listType === "vehiculo" ? (it.tipo === "vehiculo" || it.tipo === "vehzona") : it.tipo === listType;
+      : listType === "vehiculo" ? (it.tipo === "vehiculo" || it.tipo === "vehzona")
+      : listType === "col" ? (TYPES[it.tipo] && TYPES[it.tipo].grupo === "col") : it.tipo === listType;
     return items.filter((it) => typeOK(it) && itemVisible(it) && (!region || it.r === region) && (!q || itemText(it).includes(q)))
       .sort((a, b) => Object.keys(TYPES).indexOf(a.tipo) - Object.keys(TYPES).indexOf(b.tipo) || a.nombre.localeCompare(b.nombre, "es"));
   }
@@ -724,6 +763,12 @@
     }).join("");
     const box = $("progress");
     box.innerHTML = "";
+    // Collectibles that are on the map count from the "Hecho" marks.
+    const onMap = Object.entries(TYPES).filter(([, t]) => t.grupo === "col").map(([k, t]) => [t.label + " (en el mapa)", items.filter((it) => it.tipo === k)]);
+    sum.innerHTML += onMap.filter(([, l]) => l.length).map(([label, l]) => {
+      const n = l.filter((it) => done.has(it.id)).length;
+      return `<div class="prow"><span class="pname">${esc(label)}</span><span class="pnum">${fmt(n)} / ${fmt(l.length)}</span>${bar(n, l.length)}</div>`;
+    }).join("");
     const groupsOrder = [...new Set(collectibles.map((c) => c.grupo))];
     groupsOrder.forEach((g) => {
       const h = document.createElement("h3");
@@ -1050,6 +1095,7 @@
         ["Capítulo", it.tipo === "mision" && it.capitulo ? esc(it.capitulo + " · " + CHAPTERS[it.capitulo]) : ""],
         ["Acceso", it.acceso ? esc(it.acceso) : ""],
         ["Nota", it.nota ? esc(it.nota) : ""],
+        ["Cerca de", it.cerca ? esc(it.cerca) : ""],
         ["Posición", it.prec ? esc(PREC[it.prec]) + (it.x != null ? `<br><span class="mono">x ${fmt(Math.round(it.x))} · y ${fmt(Math.round(it.y))} m</span>` : "") : "Sin ubicación fija"],
       ])}
       ${interiorByAnchor[it.id] ? `<button class="chip chip-int" id="openInt">⌂ Ver plano interior</button>` : ""}

@@ -161,6 +161,10 @@ button, input, select { font: inherit; color: inherit; }
 .z-lo .pin { width: 18px; height: 18px; border-width: 1.5px; border-radius: 5px; }
 .z-lo .pin svg { width: 12px; height: 12px; }
 .z-lo .pin-ue::before, .z-lo .pin-warn::after { display: none; }
+.pin.pin-col { width: 22px; height: 22px; border-radius: 50%; border-width: 1.5px; box-shadow: 0 1px 4px rgba(0, 0, 0, .35); }
+.pin.pin-col svg { width: 14px; height: 14px; }
+.z-lo .pin.pin-col { width: 14px; height: 14px; border-width: 1px; }
+.z-lo .pin.pin-col svg { width: 9px; height: 9px; }
 .pin-ue::before { content: "★"; position: absolute; top: -7px; left: -7px; width: 15px; height: 15px; border-radius: 50%; background: #c08a00; color: #fff; font-size: 10px; line-height: 15px; text-align: center; border: 1.5px solid #fff; }
 
 /* ---------- interiors ---------- */
@@ -426,6 +430,10 @@ label.chip { display: inline-flex; align-items: center; }
       <div class="layers" id="editions"></div>
       <div class="group-title"><h2>Del juego</h2></div>
       <div class="layers" id="gameLayers"></div>
+      <div id="colSection" hidden>
+        <div class="group-title"><h2>Coleccionables</h2></div>
+        <div class="layers" id="colLayers"></div>
+      </div>
       <div class="group-title">
         <h2>Edificios y negocios</h2>
         <span><button class="linkbtn" id="allOn">Todo</button><button class="linkbtn" id="allOff">Nada</button></span>
@@ -462,7 +470,7 @@ label.chip { display: inline-flex; align-items: center; }
       <div class="group-title"><h2>Del atlas</h2></div>
       <div id="progressSummary"></div>
       <div id="progress"></div>
-      <p class="note">Recuentos según gtadb y GTA6Maps (pueden cambiar con nuevas guías). La marca de la barra señala lo necesario para el 100 %.</p>
+      <p class="note">Recuentos según gtadb y GTA6Maps (pueden cambiar con nuevas guías). La marca de la barra señala lo necesario para el 100 %. Las filas «en el mapa» cuentan lo que marques como hecho en las capas de coleccionables.</p>
     </section>
     <section class="pane" id="pane-misiones" role="tabpanel" aria-labelledby="tab-misiones" hidden>
       <div class="group-title"><h2>Capítulo</h2></div>
@@ -506,6 +514,7 @@ label.chip { display: inline-flex; align-items: center; }
     <li><strong>Mapa base:</strong> Yanis GTA VI Community Map v18, distribuido por <a href="https://gtadb.org" target="_blank" rel="noopener">gtadb.org</a> (CC BY 4.0). Reconstrucción comunitaria aproximada; se quitó la leyenda y la columna de capturas.</li>
     <li><strong>Edificios y negocios:</strong> datos de lugares de gtadb.org y sus colaboradores (CC BY 4.0), reclasificados en categorías en español.</li>
     <li><strong>Investigación de misiones, armas, cajas fuertes y edición Ultimate:</strong> guías de RaidDex, Space4Games, ScreenRant, Dexerto, TheBestMods, GTABites, KeenGamer, PowerPyx, games.gg y otras, resumidas con texto propio. Se citan en cada ficha.</li>
+    <li><strong>Coleccionables:</strong> posiciones de <a href="https://gta6gps.com/map/game" target="_blank" rel="noopener">GTA6 GPS</a> (mapa comunitario con datos del mapa del juego) para flamencos, cartas, meteoritos, revistas, estilos, cajas amarillas, arte callejero y otros; las fichas están escritas aquí. Listas y pistas de PowerPyx, gtadb.net, games.gg, GTA6 Bugs, GTASix, Tech4Gamers, U7BUY, RaidDex, Output Lag y GTA6 Heists. Los saltos, descubrimientos submarinos y tesoros de Kenton sin posición publicada van en un sitio aproximado.</li>
     <li><strong>Motor del mapa:</strong> Leaflet 1.9.4 (BSD-2).</li>
   </ul>
   <p>Las coordenadas se muestran en metros del juego según gtadb (x hacia el este, y hacia el norte).</p>

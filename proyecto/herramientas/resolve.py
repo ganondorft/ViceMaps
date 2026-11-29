@@ -4,6 +4,7 @@ Usage: python3 -I resolve.py LANDMARKS_JSON SRC_DIR OUT_DIR
 Order of preference for each item:
   1. "junto": id of an item already placed (e.g. the hideout a safe is in) -> next to it
   2. "lugar": a gtadb landmark id  -> exact building ("edificio")
+  0. "posExacta": [x, y] from a community map with game positions -> "punto"
   3. "pos":   [x, y] written by hand -> "aprox"
   4. "zona":  district name          -> median of gtadb landmarks whose address
                                        contains that name ("zona"), or a manual
@@ -48,7 +49,10 @@ def zone_anchor(name):
 
 placed = {}          # id -> (x, y, prec) across files
 missing = set()
-ORDER = ("escondites.json", "cajas.json", "armas.json", "vehiculos.json", "vehiculos-zona.json", "misiones.json", "ultimate.json", "secretos.json")
+ORDER = ("escondites.json", "cajas.json", "armas.json", "vehiculos.json", "vehiculos-zona.json", "misiones.json", "ultimate.json", "secretos.json",
+         "col-flamencos.json", "col-meditacion.json", "col-intercambio.json", "col-posters.json", "col-revistas.json",
+         "col-submarinos.json", "col-tesoros.json", "col-saltos.json", "col-cartas.json", "col-meteoritos.json",
+         "col-arte.json", "col-botin.json", "col-estilos.json", "col-animales.json", "col-turistas.json", "col-peewees.json")
 for fname in ORDER:
     path = os.path.join(src, fname)
     if not os.path.exists(path):
@@ -61,7 +65,9 @@ for fname in ORDER:
         pos, prec = None, None
         if it.get("junto"):
             continue
-        if it.get("lugar") and it["lugar"] in landmarks and landmarks[it["lugar"]][1]:
+        if it.get("posExacta"):
+            pos, prec = it["posExacta"], "punto"
+        elif it.get("lugar") and it["lugar"] in landmarks and landmarks[it["lugar"]][1]:
             pos, prec = landmarks[it["lugar"]][1], "edificio"
         elif it.get("pos"):
             pos, prec = it["pos"], "aprox"
@@ -77,7 +83,7 @@ for fname in ORDER:
             continue
         it["x"], it["y"] = round(pos[0], 1), round(pos[1], 1)
         it["prec"] = prec
-        if prec != "edificio":
+        if prec not in ("edificio", "punto"):
             shared[(it["x"], it["y"])].append(it)
     for (x, y), group in shared.items():
         if len(group) < 2:

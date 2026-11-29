@@ -1,78 +1,82 @@
 {
-"Pelican Valley": [
--3679,
--3601
-],
-"Gullet Marsh": [
--3679,
--3601
-],
-"Mile Zero": [
--6956,
--6403
-],
-"Sharktooth Island": [
-156,
-5290
-],
-"Wetman Bay": [
--4381,
--4770
-],
-"Permit Keys": [
--5774,
--6360
-],
-"Riquezas Keys": [
--8083,
--5419
-],
-"Saint Attaway Islands": [
--3157,
-8508
-],
-"Big Pine": [
--5333,
--1700
-],
-"Manifest Canyon": [
--4990,
-5127
-],
-"Lake Tallaloko": [
--1718,
-7122
-],
-"Kalaga Reservoir": [
--2902,
-6721
-],
-"Moreau River": [
--2619,
-8236
-],
-"South Point Airfield": [
--2776,
--4421
-],
-"Waxman Island": [
-300,
-452
-],
-"Bonanza": [
--2800,
-8500
-],
-"Frogswater": [
--5850,
-3650
-],
-"Gambit Bay": [
--2779,
--5237
-],
-"Lake Leonida": [
--2000,
-4700
-]
+ "Pelican Valley": [
+  -3679,
+  -3601
+ ],
+ "Gullet Marsh": [
+  -3679,
+  -3601
+ ],
+ "Mile Zero": [
+  -6956,
+  -6403
+ ],
+ "Sharktooth Island": [
+  156,
+  5290
+ ],
+ "Wetman Bay": [
+  -4381,
+  -4770
+ ],
+ "Permit Keys": [
+  -5774,
+  -6360
+ ],
+ "Riquezas Keys": [
+  -8083,
+  -5419
+ ],
+ "Saint Attaway Islands": [
+  -3157,
+  8508
+ ],
+ "Big Pine": [
+  -5333,
+  -1700
+ ],
+ "Manifest Canyon": [
+  -4990,
+  5127
+ ],
+ "Lake Tallaloko": [
+  -1718,
+  7122
+ ],
+ "Kalaga Reservoir": [
+  -2902,
+  6721
+ ],
+ "Moreau River": [
+  -2619,
+  8236
+ ],
+ "South Point Airfield": [
+  -2776,
+  -4421
+ ],
+ "Waxman Island": [
+  300,
+  452
+ ],
+ "Bonanza": [
+  -2800,
+  8500
+ ],
+ "Frogswater": [
+  -5850,
+  3650
+ ],
+ "Gambit Bay": [
+  -2779,
+  -5237
+ ],
+ "Lake Leonida": [
+  -2000,
+  4700
+ ],
+ "Vespucci Island": [
+  520,
+  1330
+ ]
 }

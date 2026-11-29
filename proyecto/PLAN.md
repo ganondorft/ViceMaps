@@ -107,3 +107,9 @@ Una página web en español con:
 ## Estado (29-11-2026, capítulos y secretos)
 - Selector de capítulo en Misiones: filtra la lista, las misiones del mapa y la pestaña Lista.
 - Capa «Secretos y easter eggs» (67) y 6 códigos nuevos (54 en total en Códigos). Filtro «Secretos» en Lista.
+
+## Estado (29-11-2026, coleccionables)
+- 16 capas de coleccionables (808 elementos), sección propia en Capas, filtro «Coleccionables» en Lista y contador
+  «en el mapa» en Progreso. 700 con punto exacto (GTA6 GPS); saltos, submarinos y Kenton aproximados.
+- Reconstruir: `python3 -I herramientas/build_collectibles.py landmarks.json fuentes-datos` y luego resolve.py.
+- Notas: `investigacion/09-coleccionables.md`.

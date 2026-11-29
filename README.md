@@ -7,6 +7,8 @@ Mapa interactivo de fans de **GTA VI** sobre un mapa comunitario de Leonida.
 - **Misiones:** 91 de historia más opcionales y contactos, con selector de capítulo (filtra la lista y el mapa) y modo anti-spoilers.
 - **Vehículos especiales:** coches raros y destacados, restos del encargo de Wyman (Ultimate), lista de Randy y encargos de Moses.
 - **Secretos y easter eggs** con su ubicación y cómo verlos.
+- **Coleccionables:** 808 en 16 capas (flamencos, cartas, meteoritos, revistas, estilos, meditación, saltos,
+  descubrimientos submarinos, tesoros de Kenton, cajas amarillas, arte callejero…), 700 de ellos en su punto exacto.
 - **Edición Ultimate:** interruptor para mostrar u ocultar su contenido y los bonus de reserva.
 - **Negocios y edificios:** 1.853, con iconos (gasolineras, Pay 'n' Spray, armerías, tiendas…).
 - **Progreso:** se guarda en el dispositivo; la web se puede instalar como app y funciona sin conexión.
@@ -26,6 +28,9 @@ Interactive; *Grand Theft Auto*, *GTA VI* y los nombres del juego pertenecen a s
 - **Misiones, armas, cajas fuertes, escondites y edición Ultimate:** resumidos con texto propio a partir
   de guías públicas; cada ficha enlaza sus fuentes (RaidDex, Space4Games, ScreenRant, Dexerto,
   TheBestMods, GTABites, KeenGamer, PowerPyx, Codex, Output Lag, games.gg y otras).
+- **Coleccionables:** posiciones tomadas de las listas de [GTA6 GPS](https://gta6gps.com/map/game) (mapa
+  comunitario con datos del mapa del juego); fichas en español escritas aquí, con listas y pistas de PowerPyx,
+  gtadb.net, games.gg, GTA6 Bugs, GTASix, Tech4Gamers, U7BUY, RaidDex, Output Lag y GTA6 Heists.
 - **Planos de interiores e iconos:** dibujos propios, aproximados.
 - **Leaflet 1.9.4:** BSD 2-Clause (ver `vendor/LEAFLET-LICENSE.txt`).
 
@@ -36,6 +41,7 @@ Las fuentes del proyecto están en `proyecto/`. Los datos de gtadb y las teselas
 
 ```sh
 python3 -I proyecto/herramientas/build_places.py landmarks.json data/lugares.json
+python3 -I proyecto/herramientas/build_collectibles.py landmarks.json proyecto/fuentes-datos
 python3 -I proyecto/herramientas/resolve.py landmarks.json proyecto/fuentes-datos data
 python3 -I proyecto/herramientas/build_tiles.py "maps/tiles/6/yanis,18/5" tiles1024
 python3 -I proyecto/herramientas/merge_tiles.py tiles1024 tiles
