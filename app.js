@@ -336,8 +336,9 @@
   Promise.all([
     fetch("data/lugares.json").then((r) => r.json()),
     fetch("data/fuentes.json").then((r) => r.json()).catch(() => ({})),
+    fetch("data/fotos-vehiculos.json").then((r) => r.json()).catch(() => ({})),
     ...Object.values(TYPES).filter((t) => t.file).map((t) => fetch(t.file).then((r) => r.json()).catch(() => [])),
-  ]).then(([rows, src, ...lists]) => {
+  ]).then(([rows, src, photos, ...lists]) => {
     places = rows;
     sources = src;
     const z = map.getZoom();
@@ -363,6 +364,7 @@
         it.fiabilidad = it.fiabilidad || "confirmado";
         if (!it.zona && it.capitulo) it.zonaCap = it.capitulo === 1 ? "Key Lento" : it.capitulo === 2 ? "Port Gellhorn" : "Vice City";
       }
+      if (photos[it.id]) it.foto = photos[it.id];
       itemsById[it.id] = it;
       items.push(it);
       if (it.x == null) return;
@@ -520,10 +522,13 @@
     return items.filter((it) => typeOK(it) && itemVisible(it) && (!region || it.r === region) && (!q || itemText(it).includes(q)))
       .sort((a, b) => Object.keys(TYPES).indexOf(a.tipo) - Object.keys(TYPES).indexOf(b.tipo) || a.nombre.localeCompare(b.nombre, "es"));
   }
-  function resultButton(mark, title, meta, onClick) {
+  function resultButton(mark, title, meta, onClick, thumb) {
     const li = document.createElement("li");
     const b = document.createElement("button");
-    b.innerHTML = `${mark}<span><span class="rname"></span><span class="rmeta"></span></span>`;
+    b.innerHTML = `${mark}<span><span class="rname"></span><span class="rmeta"></span></span>` +
+      (thumb ? `<img class="rthumb" src="${esc(thumb)}" alt="" loading="lazy" decoding="async">` : "");
+    const im = b.querySelector(".rthumb");
+    if (im) im.addEventListener("error", () => im.remove());
     b.querySelector(".rname").textContent = title;
     b.querySelector(".rmeta").textContent = meta;
     b.addEventListener("click", onClick);
@@ -536,7 +541,7 @@
     const its = itemMatches();
     const pls = placeMatches();
     its.forEach((it) => ul.appendChild(resultButton(`<span class="rmark" style="--c:${TYPES[it.tipo].color}">${GLYPH[TYPES[it.tipo].glyph]}</span>`,
-      itemName(it), itemMeta(it), () => selectItem(it, true))));
+      itemName(it), itemMeta(it), () => selectItem(it, true), !inClaude && it.foto && it.foto.u)));
     pls.slice(0, shown).forEach((p) => ul.appendChild(resultButton(catBadge(p.c, "rmark round"), placeTitle(p),
       CATS[p.c].label + " · " + placeWhere(p) + (p.e ? " · con interior" : ""), () => selectPlace(p, true))));
     const total = its.length + pls.length;
@@ -1072,6 +1077,8 @@
       <div class="kicker"><span class="dot dot-glyph" style="--c:${t.color}">${GLYPH[t.glyph]}</span>${esc(it.tipo === "mision" ? (MCAT[it.cat] || t.one) + (it.n ? " · nº " + it.n : "") : it.sub || t.one)}</div>
       <h3>${esc(itemName(it))}</h3>
       <p class="where">${esc(itemWhere(it) || (it.zonaCap ? "Zona del capítulo: " + it.zonaCap + " (sin lugar exacto)" : "Sin ubicación fija en el mapa"))}</p>
+      ${it.foto && inClaude ? `<p class="vphoto"><a class="chip" href="${esc(it.foto.p)}" target="_blank" rel="noopener">Ver la foto en GTA6 GPS ↗</a></p>` : ""}
+      ${it.foto && !inClaude ? `<figure class="vphoto"><a href="${esc(it.foto.p)}" target="_blank" rel="noopener"><img src="${esc(it.foto.u)}" alt="${esc(itemName(it))}" loading="lazy" decoding="async"></a><figcaption>Imagen: <a href="${esc(it.foto.p)}" target="_blank" rel="noopener">GTA6 GPS</a>${it.foto.t === "modelo" ? " · mismo modelo, la pintura puede ser otra" : ""}</figcaption></figure>` : ""}
       <label class="donebox"><input type="checkbox" id="doneDetail" ${done.has(it.id) ? "checked" : ""}> Hecho</label>
       ${code}
       <div class="badges"><span class="trust trust-${trust[1]}">${esc(trust[0])}</span>${it.edicion ? `<span class="badge ue">${esc(EDITION[it.edicion])}</span>` : ""}${it.capitulo ? `<span class="badge">Capítulo ${it.capitulo}</span>` : ""}${it.perdible ? '<span class="badge warn">Perdible</span>' : ""}</div>
@@ -1111,6 +1118,11 @@
     $("doneDetail").addEventListener("change", (e) => toggleDone(it.id, e.target.checked));
     const oi = $("openInt");
     if (oi) oi.addEventListener("click", () => showInterior(interiorByAnchor[it.id]));
+    const ph = $("detail").querySelector(".vphoto img");
+    if (ph) ph.addEventListener("error", () => {
+      const fig = ph.closest(".vphoto");
+      fig.innerHTML = `<a class="chip" href="${esc(it.foto.p)}" target="_blank" rel="noopener">Ver la foto en GTA6 GPS ↗</a>`;
+    });
   }
   function selectText(el) { const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); }
   function closeDetail() {

@@ -113,3 +113,9 @@ Una página web en español con:
   «en el mapa» en Progreso. 700 con punto exacto (GTA6 GPS); saltos, submarinos y Kenton aproximados.
 - Reconstruir: `python3 -I herramientas/build_collectibles.py landmarks.json fuentes-datos` y luego resolve.py.
 - Notas: `investigacion/09-coleccionables.md`.
+
+## Estado (29-11-2026, fotos de vehículos)
+- 135 vehículos con foto (123 de la variante exacta, 12 del mismo modelo), enlazadas desde GTA6 GPS:
+  `data/fotos-vehiculos.json` guarda id → dirección de la imagen, página y tipo (exacta/modelo). No se copian imágenes.
+- En GitHub se ven en la ficha y en la Lista; en claude.ai el visor solo admite imágenes propias
+  (img-src 'self' data: blob:), así que allí sale un enlace «Ver la foto en GTA6 GPS».
