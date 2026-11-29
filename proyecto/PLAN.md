@@ -103,3 +103,7 @@ Una página web en español con:
 - Web pública: repositorio ganondorft/ViceMaps (GitHub Pages) generado con herramientas/build_site.py.
 - Vehículos especiales: 74 con sitio (20 de escondites, 15 restos y premio del encargo de Wyman, coches raros, lista
   de Randy y encargos de Moses) + 189 destacados por zona (capa desactivada por defecto). Filtros por tipo en «Lista».
+
+## Estado (29-11-2026, capítulos y secretos)
+- Selector de capítulo en Misiones: filtra la lista, las misiones del mapa y la pestaña Lista.
+- Capa «Secretos y easter eggs» (67) y 6 códigos nuevos (54 en total en Códigos). Filtro «Secretos» en Lista.
