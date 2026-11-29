@@ -1,0 +1,647 @@
+{
+"salto-mile-zero-air-station-south": {
+"n": 1,
+"name": "Mile Zero Air Station South",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-04.jpg"
+},
+"salto-mile-zero-air-station-southeast": {
+"n": 2,
+"name": "Mile Zero Air Station Southeast",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-07.jpg"
+},
+"salto-saltrock-bridge-west": {
+"n": 3,
+"name": "Saltrock Bridge West",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-10.jpg"
+},
+"salto-saltrock-bridge-east": {
+"n": 4,
+"name": "Saltrock Bridge East",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-01.jpg"
+},
+"salto-key-lento-bridge-west": {
+"n": 5,
+"name": "Key Lento Bridge West",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-16.jpg"
+},
+"salto-key-lento-bridge-east": {
+"n": 6,
+"name": "Key Lento Bridge East",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-19.jpg"
+},
+"salto-schlott-construction-key-lento": {
+"n": 7,
+"name": "Schlott Construction Key Lento",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-20.jpg"
+},
+"salto-ocean-sound-road": {
+"n": 8,
+"name": "Ocean Sound Road",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-23.jpg"
+},
+"salto-southpoint-airfield": {
+"n": 9,
+"name": "Southpoint Airfield",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-26.jpg"
+},
+"salto-longneck-trail": {
+"n": 10,
+"name": "Longneck Trail",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-29.jpg"
+},
+"salto-us-route-82-construction": {
+"n": 11,
+"name": "US Route 82 Construction",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-32.jpg"
+},
+"salto-goliath-global-quarry-railroad": {
+"n": 12,
+"name": "Goliath Global Quarry Railroad",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-35.jpg"
+},
+"salto-goliath-global-quarry-storage": {
+"n": 13,
+"name": "Goliath Global Quarry Storage",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-43.jpg"
+},
+"salto-goliath-global-quarry-heap": {
+"n": 14,
+"name": "Goliath Global Quarry Heap",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-38.jpg"
+},
+"salto-goliath-global-quarry-lakeside": {
+"n": 15,
+"name": "Goliath Global Quarry Lakeside",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-47.jpg"
+},
+"salto-goliath-global-quarry-conveyor": {
+"n": 16,
+"name": "Goliath Global Quarry Conveyor",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-44.jpg"
+},
+"salto-nehrling-river": {
+"n": 17,
+"name": "Nehrling River",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-50.jpg"
+},
+"salto-peregrine-bay-coastal": {
+"n": 18,
+"name": "Peregrine Bay Coastal",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-53.jpg"
+},
+"salto-hamlet-backyard": {
+"n": 19,
+"name": "Hamlet Backyard",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-56.jpg"
+},
+"salto-anderson-murphy-construction": {
+"n": 20,
+"name": "Anderson Murphy Construction",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-59.jpg"
+},
+"salto-apollo-aggregates-quarry": {
+"n": 21,
+"name": "Apollo Aggregates Quarry",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-62.jpg"
+},
+"salto-gator-plaza-parking": {
+"n": 22,
+"name": "Gator Plaza Parking",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-65.jpg"
+},
+"salto-peacock-estate": {
+"n": 23,
+"name": "Peacock Estate",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-68.jpg"
+},
+"salto-skorpen-brothers-recycling": {
+"n": 24,
+"name": "Skorpen Brothers Recycling",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-71.jpg"
+},
+"salto-cargo-road-construction": {
+"n": 25,
+"name": "Cargo Road Construction",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-74.jpg"
+},
+"salto-go-postal": {
+"n": 26,
+"name": "Go Postal",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-86.jpg"
+},
+"salto-west-vice-dale-county-broken-bridge": {
+"n": 27,
+"name": "West Vice-Dale County Broken Bridge",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-77.jpg"
+},
+"salto-schlott-construction-west-vice-dale-county": {
+"n": 28,
+"name": "Schlott Construction West Vice-Dale County",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-79.jpg"
+},
+"salto-interstate-404": {
+"n": 29,
+"name": "Interstate 404",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-80.jpg"
+},
+"salto-west-vice-dale-county-landfill": {
+"n": 30,
+"name": "West Vice-Dale County Landfill",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-83.jpg"
+},
+"salto-vcia-north-central-gate": {
+"n": 31,
+"name": "VCIA North Central Gate",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-89.jpg"
+},
+"salto-vcia-gator-parking": {
+"n": 32,
+"name": "VCIA Gator Parking",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-92.jpg"
+},
+"salto-vcia-concourse": {
+"n": 33,
+"name": "VCIA Concourse",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-95.jpg"
+},
+"salto-banner-hotel-spa-parking": {
+"n": 34,
+"name": "Banner Hotel & Spa Parking",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-98.jpg"
+},
+"salto-dth-depot-parking": {
+"n": 35,
+"name": "DTH Depot Parking",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-101.jpg"
+},
+"salto-vcia-storage-facility": {
+"n": 36,
+"name": "VCIA Storage Facility",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-104.jpg"
+},
+"salto-vice-city-parking-department-salton": {
+"n": 37,
+"name": "Vice City Parking Department Salton",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-107.jpg"
+},
+"salto-vice-city-parking-department-tequesta": {
+"n": 38,
+"name": "Vice City Parking Department Tequesta",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-110.jpg"
+},
+"salto-tequesta-mvp-park": {
+"n": 39,
+"name": "Tequesta MVP Park",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-113.jpg"
+},
+"salto-tequesta-park-in": {
+"n": 40,
+"name": "Tequesta Park In",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-116.jpg"
+},
+"salto-sw-4th-avenue-construction": {
+"n": 41,
+"name": "SW 4th Avenue Construction",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-119.jpg"
+},
+"salto-vice-city-parking-department-downtown": {
+"n": 42,
+"name": "Vice City Parking Department Downtown",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-122.jpg"
+},
+"salto-valdemar-on-the-river-parking-north": {
+"n": 43,
+"name": "Valdemar on the River Parking North",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-125.jpg"
+},
+"salto-valdemar-on-the-river-parking-south": {
+"n": 44,
+"name": "Valdemar on the River Parking South",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-128.jpg"
+},
+"salto-downtown-mvp-park": {
+"n": 45,
+"name": "Downtown MVP Park",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-131.jpg"
+},
+"salto-shoreline-park-amphitheater": {
+"n": 46,
+"name": "Shoreline Park Amphitheater",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-215.jpg"
+},
+"salto-mariner-s-highway": {
+"n": 47,
+"name": "Mariner\u2019s Highway",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-134.jpg"
+},
+"salto-port-vice-city-plus-parking": {
+"n": 48,
+"name": "Port Vice City Plus Parking",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-137.jpg"
+},
+"salto-dalton-island-sculpture-park": {
+"n": 49,
+"name": "Dalton Island Sculpture Park",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-140.jpg"
+},
+"salto-ocean-beach-marina": {
+"n": 50,
+"name": "Ocean Beach Marina",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-143.jpg"
+},
+"salto-harrison-harbor-parking": {
+"n": 51,
+"name": "Harrison Harbor Parking",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-146.jpg"
+},
+"salto-vice-beach-police-headquarters": {
+"n": 52,
+"name": "Vice Beach Police Headquarters",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-149.jpg"
+},
+"salto-crudo-s": {
+"n": 53,
+"name": "Cruda Y Asi",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-152.jpg"
+},
+"salto-sixth-harper-parking": {
+"n": 54,
+"name": "Sixth & Harper Parking",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-155.jpg"
+},
+"salto-ocean-beach-full-load-parking-lot": {
+"n": 55,
+"name": "Ocean Beach Plus Parking",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-158.jpg"
+},
+"salto-ocean-beach-mvp-park-south": {
+"n": 56,
+"name": "Ocean Beach MVP Park South",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-161.jpg"
+},
+"salto-vice-city-parking-department-ocean-beach": {
+"n": 57,
+"name": "Vice City Parking Department Ocean Beach",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-164.jpg"
+},
+"salto-vice-beach-park-in": {
+"n": 58,
+"name": "Vice Beach Park In",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-167.jpg"
+},
+"salto-7777-ocean-beach-parking": {
+"n": 59,
+"name": "7777 Ocean Beach Parking",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-170.jpg"
+},
+"salto-nolan-center-parking": {
+"n": 60,
+"name": "Nolan Center Parking",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-173.jpg"
+},
+"salto-ocean-beach-mvp-park-north": {
+"n": 61,
+"name": "Ocean Beach MVP Park North",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-176.jpg"
+},
+"salto-hoopla-construction": {
+"n": 62,
+"name": "Hoopla Construction",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-179.jpg"
+},
+"salto-dolly-and-darrel-zimmermann-parking": {
+"n": 63,
+"name": "Dolly and Darrel Zimmermann Parking",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-182.jpg"
+},
+"salto-opulence-construction": {
+"n": 64,
+"name": "Opulence Construction",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-185.jpg"
+},
+"salto-interstate-97-west": {
+"n": 65,
+"name": "Interstate 97 West",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-188.jpg"
+},
+"salto-interstate-97-east": {
+"n": 66,
+"name": "Interstate 97 East",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-191.jpg"
+},
+"salto-mastodon-u-s-a": {
+"n": 67,
+"name": "Mastodon U.S.A",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-194.jpg"
+},
+"salto-blackwell-sandrock": {
+"n": 68,
+"name": "Blackwell Sandrock",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-197.jpg"
+},
+"salto-la-perle-parking-lot": {
+"n": 69,
+"name": "La Perle Parking Lot",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-200.jpg"
+},
+"salto-vice-dale-police-department-parking-lot": {
+"n": 70,
+"name": "Vice-Dale Police Parking",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-203.jpg"
+},
+"salto-apollo-aggregates-south": {
+"n": 71,
+"name": "Apollo Aggregates South",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-206.jpg"
+},
+"salto-leone-street": {
+"n": 72,
+"name": "Leone Street",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-209.jpg"
+},
+"salto-lake-leonida-lock-south": {
+"n": 73,
+"name": "Lake Leonida Lock South",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-305.jpg"
+},
+"salto-waste-transfer-services-lake": {
+"n": 74,
+"name": "Waste Transfer Services Lake",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-308.jpg"
+},
+"salto-waste-transfer-services-pond": {
+"n": 75,
+"name": "Waste Transfer Services Pond",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-311.jpg"
+},
+"salto-waste-transfer-services-north": {
+"n": 76,
+"name": "Waste Transfer Services North",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-314.jpg"
+},
+"salto-waste-transfer-services-south": {
+"n": 77,
+"name": "Waste Transfer Services South",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-317.jpg"
+},
+"salto-lake-bonner-construction-east": {
+"n": 78,
+"name": "Lake Bonner Construction East",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-320.jpg"
+},
+"salto-lake-bonner-construction-west": {
+"n": 79,
+"name": "Lake Bonner Construction West",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-323.jpg"
+},
+"salto-thundergolf": {
+"n": 80,
+"name": "Thundergulf",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-326.jpg"
+},
+"salto-lake-leonida-lock-east": {
+"n": 81,
+"name": "Lake Leonida Lock East",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-329.jpg"
+},
+"salto-richard-barebone-overpass-south": {
+"n": 82,
+"name": "Richard Barebone Overpass South",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-332.jpg"
+},
+"salto-richard-barebone-overpass-north": {
+"n": 83,
+"name": "Richard Barebone Overpass North",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-335.jpg"
+},
+"salto-the-free-state-of-henry-perculay": {
+"n": 84,
+"name": "The Free State of Henry Perculay",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-338.jpg"
+},
+"salto-kalaga-river": {
+"n": 85,
+"name": "Kalaga River",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-341.jpg"
+},
+"salto-the-hog-house": {
+"n": 86,
+"name": "The Hog House",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-218.jpg"
+},
+"salto-gellhorn-pylons": {
+"n": 87,
+"name": "Gellhorn Pylons",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-221.jpg"
+},
+"salto-gellhorn-international-raceway": {
+"n": 88,
+"name": "Gellhorn International Raceway",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-224.jpg"
+},
+"salto-gellhorn-hilltop": {
+"n": 89,
+"name": "Gellhorn Hilltop",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-227.jpg"
+},
+"salto-gellhorn-campsite": {
+"n": 90,
+"name": "Gellhorn Campsite",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-230.jpg"
+},
+"salto-abandoned-radio-station": {
+"n": 91,
+"name": "Abandoned Radio Station",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-233.jpg"
+},
+"salto-axiom-house": {
+"n": 92,
+"name": "Axiom House",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-236.jpg"
+},
+"salto-draper-island": {
+"n": 93,
+"name": "Draper Island",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-239.jpg"
+},
+"salto-gellhorn-drive-in-theatre": {
+"n": 94,
+"name": "Gellhorn Drive-In Theatre",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-242.jpg"
+},
+"salto-prairie-court": {
+"n": 95,
+"name": "Prairie Court",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-245.jpg"
+},
+"salto-port-gellhorn-center-of-praise-purpose": {
+"n": 96,
+"name": "Port Gellhorn Center of Praise & Purpose",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-248.jpg"
+},
+"salto-gellhorn-roadworks-west": {
+"n": 97,
+"name": "Gellhorn Roadworks West",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-251.jpg"
+},
+"salto-gellhorn-roadworks-east": {
+"n": 98,
+"name": "Gellhorn Roadworks East",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-254.jpg"
+},
+"salto-starlet-motel-construction": {
+"n": 99,
+"name": "Starlet Motel Construction",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-257.jpg"
+},
+"salto-howe-dairy": {
+"n": 100,
+"name": "Howe Dairy",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-260.jpg"
+},
+"salto-county-route-62-roadworks": {
+"n": 101,
+"name": "County Route 62 Roadworks",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-263.jpg"
+},
+"salto-kelly-river": {
+"n": 102,
+"name": "Kelly River",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-266.jpg"
+},
+"salto-south-ambrosia-broken-bridge": {
+"n": 103,
+"name": "South Ambrosia Broken Bridge",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-269.jpg"
+},
+"salto-south-ambrosia-water-treatment": {
+"n": 104,
+"name": "South Ambrosia Water Treatment",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-272.jpg"
+},
+"salto-manifest-canyon-trail-east": {
+"n": 106,
+"name": "Manifest Canyon Trail East",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-279.jpg"
+},
+"salto-manifest-canyon-trail-west": {
+"n": 107,
+"name": "Manifest Canyon Trail West",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-282.jpg"
+},
+"salto-north-kelly-county-railroad": {
+"n": 108,
+"name": "North Kelly County Railroad",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-287.jpg"
+},
+"salto-north-kelly-county-ledge": {
+"n": 109,
+"name": "North Kelly County Ledge",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-307.jpg"
+},
+"salto-mud-club-pond": {
+"n": 110,
+"name": "Mud Club Pond",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-290.jpg"
+},
+"salto-manifest-canyon": {
+"n": 111,
+"name": "Manifest Canyon",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-293.jpg"
+},
+"salto-lake-leonida-lock-northwest": {
+"n": 112,
+"name": "Lake Leonida Lock Northwest",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-296.jpg"
+},
+"salto-lake-leonida-lock-west": {
+"n": 113,
+"name": "Lake Leonida Lock West",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-299.jpg"
+},
+"salto-lake-leonida-lock-southwest": {
+"n": 114,
+"name": "Lake Leonida Lock Southwest",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-302.jpg"
+},
+"salto-mount-kalaga-lookout-point": {
+"n": 115,
+"name": "Mount Kalaga Lookout Point",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-345.jpg"
+},
+"salto-kalaga-roadside": {
+"n": 116,
+"name": "Kalaga Roadside",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-348.jpg"
+},
+"salto-millport-harbor": {
+"n": 117,
+"name": "Millport Harbor",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-351.jpg"
+},
+"salto-mount-kalaga-visitor-center": {
+"n": 118,
+"name": "Mount Kalaga Visitor Center",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-354.jpg"
+},
+"salto-west-kalaga-logging": {
+"n": 119,
+"name": "West Kalaga Logging",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-357.jpg"
+},
+"salto-kalaga-pond": {
+"n": 120,
+"name": "Kalaga Pond",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-360.jpg"
+},
+"salto-kalaga-ramp": {
+"n": 121,
+"name": "Kalaga Ramp",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-363.jpg"
+},
+"salto-kalaga-ridge": {
+"n": 122,
+"name": "Kalaga Ridge",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-366.jpg"
+},
+"salto-grayson-rail-tunnel": {
+"n": 123,
+"name": "Grayson Rail Tunnel",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-369.jpg"
+},
+"salto-dock-coal-company-freeway": {
+"n": 124,
+"name": "Dock Coal Company Freeway",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-372.jpg"
+},
+"salto-moreau-coal-mound": {
+"n": 125,
+"name": "Moreau Coal Mound",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-375.jpg"
+},
+"salto-us-route-628": {
+"n": 126,
+"name": "US Route 628",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-378.jpg"
+},
+"salto-moreau-broken-bridge": {
+"n": 127,
+"name": "Moreau Broken Bridge",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-381.jpg"
+},
+"salto-north-moreau-broken-bridge": {
+"n": 128,
+"name": "North Moreau Broken Bridge",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-384.jpg"
+},
+"salto-bonanza-harbor": {
+"n": 129,
+"name": "Bonanza Harbor",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-387.jpg"
+},
+"salto-macalister-gold-mine": {
+"n": 130,
+"name": "Macalister Gold Mine",
+"img": "https://www.powerpyx.com/wp-content/uploads/gta-vi-stunt-jump-390.jpg"
+}
+}

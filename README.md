@@ -8,7 +8,8 @@ Mapa interactivo de fans de **GTA VI** sobre un mapa comunitario de Leonida.
 - **Vehículos especiales:** con foto en 261 de los 263; coches raros y destacados, restos del encargo de Wyman (Ultimate), lista de Randy y encargos de Moses.
 - **Secretos y easter eggs** con su ubicación y cómo verlos.
 - **Coleccionables:** 808 en 16 capas (flamencos, cartas, meteoritos, revistas, estilos, meditación, saltos,
-  descubrimientos submarinos, tesoros de Kenton, cajas amarillas, arte callejero…), 700 de ellos en su punto exacto.
+  descubrimientos submarinos, tesoros de Kenton, cajas amarillas, arte callejero…), 700 de ellos en su punto exacto;
+  765 con foto (164 de su propio sitio, el resto con una foto de ejemplo de su tipo).
 - **Edición Ultimate:** interruptor para mostrar u ocultar su contenido y los bonus de reserva.
 - **Negocios y edificios:** 1.853, con iconos (gasolineras, Pay 'n' Spray, armerías, tiendas…).
 - **Progreso:** se guarda en el dispositivo; la web se puede instalar como app y funciona sin conexión.
@@ -35,6 +36,9 @@ Interactive; *Grand Theft Auto*, *GTA VI* y los nombres del juego pertenecen a s
   (en `img/armas/`, con `img/armas/CREDITOS.md`), valores leídos del juego por
   [Space4Games](https://space4games.com/en/games-en/gta-6-unique-weapons-locations-stats/) y datos de los modelos base de
   [playday.one](https://playday.one/2026/11/18/all-weapons-in-gta-6/). Derechos de las imágenes: GTABase y Rockstar Games.
+- **Fotos de coleccionables:** capturas de PowerPyx (saltos, flamencos, meditación, intercambios y pósters),
+  GTA6 Heists, Ici Leonida, Tech4Gamers y GTABase, en `img/coleccionables/` con `img/coleccionables/CREDITOS.md`.
+  Derechos de las imágenes: sus autores y Rockstar Games.
 - **Fotos de vehículos:** capturas del juego publicadas por [GTA6 GPS](https://gta6gps.com/vehicles),
   [Push Square](https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations) (restos de Wyman) y
   [GTABase](https://www.gtabase.com/vehicles/gta-6/), reproducidas en `img/vehiculos/` con su crédito; cada foto enlaza a
@@ -53,6 +57,7 @@ python3 -I proyecto/herramientas/build_places.py landmarks.json data/lugares.jso
 python3 -I proyecto/herramientas/build_collectibles.py landmarks.json proyecto/fuentes-datos
 python3 -I proyecto/herramientas/resolve.py landmarks.json proyecto/fuentes-datos data
 python3 -I proyecto/herramientas/build_weapon_stats.py .    # estadísticas, tipos y fotos de armas
+python3 -I proyecto/herramientas/build_collectible_photos.py .   # fotos de coleccionables
 python3 -I proyecto/herramientas/build_vehicle_photos.py .   # fotos de vehículos (descarga las que falten)
 python3 -I proyecto/herramientas/build_tiles.py "maps/tiles/6/yanis,18/5" tiles1024
 python3 -I proyecto/herramientas/merge_tiles.py tiles1024 tiles

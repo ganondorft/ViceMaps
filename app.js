@@ -340,7 +340,7 @@
   Promise.all([
     fetch("data/lugares.json").then((r) => r.json()),
     fetch("data/fuentes.json").then((r) => r.json()).catch(() => ({})),
-    Promise.all(["data/fotos-vehiculos.json", "data/fotos-armas.json"].map((u) => fetch(u).then((r) => r.json()).catch(() => ({}))))
+    Promise.all(["data/fotos-vehiculos.json", "data/fotos-armas.json", "data/fotos-coleccionables.json"].map((u) => fetch(u).then((r) => r.json()).catch(() => ({}))))
       .then((maps) => Object.assign({}, ...maps)),
     fetch("data/armas-stats.json").then((r) => r.json()).catch(() => null),
     ...Object.values(TYPES).filter((t) => t.file).map((t) => fetch(t.file).then((r) => r.json()).catch(() => [])),
@@ -586,7 +586,7 @@
         ul.appendChild(h);
       }
       ul.appendChild(resultButton(`<span class="rmark" style="--c:${TYPES[it.tipo].color}">${GLYPH[TYPES[it.tipo].glyph]}</span>`,
-        itemName(it), itemMeta(it), () => selectItem(it, true), it.foto && it.foto.u));
+        itemName(it), itemMeta(it), () => selectItem(it, true), it.foto && it.foto.t !== "ejemplo" && it.foto.u));
     });
     pls.slice(0, shown).forEach((p) => ul.appendChild(resultButton(catBadge(p.c, "rmark round"), placeTitle(p),
       CATS[p.c].label + " · " + placeWhere(p) + (p.e ? " · con interior" : ""), () => selectPlace(p, true))));
@@ -1161,7 +1161,7 @@
       <div class="kicker"><span class="dot dot-glyph" style="--c:${t.color}">${GLYPH[t.glyph]}</span>${esc(it.tipo === "mision" ? (MCAT[it.cat] || t.one) + (it.n ? " · nº " + it.n : "") : it.sub || t.one)}</div>
       <h3>${esc(itemName(it))}</h3>
       <p class="where">${esc(itemWhere(it) || (it.zonaCap ? "Zona del capítulo: " + it.zonaCap + " (sin lugar exacto)" : "Sin ubicación fija en el mapa"))}</p>
-      ${it.foto ? `<figure class="vphoto"><a href="${esc(it.foto.p)}" target="_blank" rel="noopener"><img src="${esc(it.foto.u)}" alt="${esc(itemName(it))}" loading="lazy" decoding="async"></a><figcaption>Foto: <a href="${esc(it.foto.p)}" target="_blank" rel="noopener">${esc(it.foto.f || "GTA6 GPS")}</a>${it.foto.t === "modelo" ? " · mismo modelo, la pintura puede ser otra" : ""}</figcaption></figure>` : ""}
+      ${it.foto ? `<figure class="vphoto"><a href="${esc(it.foto.p)}" target="_blank" rel="noopener"><img src="${esc(it.foto.u)}" alt="${esc(itemName(it))}" loading="lazy" decoding="async"></a><figcaption>Foto: <a href="${esc(it.foto.p)}" target="_blank" rel="noopener">${esc(it.foto.f || "GTA6 GPS")}</a>${it.foto.t === "modelo" ? " · mismo modelo, la pintura puede ser otra" : it.foto.t === "ejemplo" ? " · foto de ejemplo, no de este sitio" : ""}</figcaption></figure>` : ""}
       <label class="donebox"><input type="checkbox" id="doneDetail" ${done.has(it.id) ? "checked" : ""}> Hecho</label>
       ${code}
       <div class="badges"><span class="trust trust-${trust[1]}">${esc(trust[0])}</span>${it.edicion ? `<span class="badge ue">${esc(EDITION[it.edicion])}</span>` : ""}${it.capitulo ? `<span class="badge">Capítulo ${it.capitulo}</span>` : ""}${it.perdible ? '<span class="badge warn">Perdible</span>' : ""}</div>

@@ -130,3 +130,11 @@ Una página web en español con:
   Ametralladoras 2, Cuerpo a cuerpo 6. En Lista > Armas la lista sale agrupada y los botones de tipo filtran
   la lista y el mapa (se recuerda en el dispositivo).
 - `herramientas/build_weapon_stats.py` hace todo (datos en `fuentes-datos/armas-estadisticas.json` y `gtabase-armas.json`).
+
+## Estado (29-11-2026, fotos de coleccionables)
+- 765 de 808 coleccionables con foto. 164 de su propio sitio: 129 saltos, 8 flamencos, 9 sitios de meditación,
+  6 intercambios y 5 pósters (PowerPyx, asignados por el orden real de cada guía y revisados a ojo) y 7 cartas
+  (GTA6 Heists). El resto lleva una foto de ejemplo de su tipo, marcada en la ficha; en la Lista solo se ven
+  miniaturas de las fotos propias.
+- Sin foto: cajas amarillas (38), vallas de Peewees (4) y el salto Water Frog River.
+- `herramientas/build_collectible_photos.py` descarga y asigna (`img/coleccionables/`, `data/fotos-coleccionables.json`).
