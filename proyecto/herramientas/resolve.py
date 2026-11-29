@@ -48,7 +48,7 @@ def zone_anchor(name):
 
 placed = {}          # id -> (x, y, prec) across files
 missing = set()
-ORDER = ("escondites.json", "cajas.json", "armas.json", "vehiculos.json", "vehiculos-zona.json", "misiones.json", "ultimate.json")
+ORDER = ("escondites.json", "cajas.json", "armas.json", "vehiculos.json", "vehiculos-zona.json", "misiones.json", "ultimate.json", "secretos.json")
 for fname in ORDER:
     path = os.path.join(src, fname)
     if not os.path.exists(path):

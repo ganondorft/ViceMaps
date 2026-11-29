@@ -43,11 +43,13 @@
     ultimate: { label: "Ultimate y bonus de reserva", one: "Contenido de edición", color: "#c08a00", glyph: "star", file: "data/ultimate.json" },
     vehiculo: { label: "Vehículos especiales", one: "Vehículo especial", color: "#0369a1", glyph: "car", file: "data/vehiculos.json" },
     vehzona: { label: "Destacados por zona (sin sitio exacto)", one: "Vehículo destacado", color: "#0891b2", glyph: "car", file: "data/vehiculos-zona.json", off: true },
+    secreto: { label: "Secretos y easter eggs", one: "Secreto", color: "#7c3aed", glyph: "egg", file: "data/secretos.json" },
     escondite: { label: "Escondites de bandas", one: "Escondite de banda", color: "#9a3412", glyph: "skull", file: "data/escondites.json" },
     mision: { label: "Misiones (con lugar conocido)", one: "Misión", color: "#4338ca", glyph: "flag", file: "data/misiones.json" },
   };
   GLYPH.skull = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M12 3.5c-4.4 0-7.5 3-7.5 7 0 2.3 1 4 2.5 5V19h2.2v-2h1.6v2h2.4v-2h1.6v2H17v-3.5c1.5-1 2.5-2.7 2.5-5 0-4-3.1-7-7.5-7zM7.6 11a1.9 1.9 0 1 0 3.8 0a1.9 1.9 0 1 0-3.8 0zM12.6 11a1.9 1.9 0 1 0 3.8 0a1.9 1.9 0 1 0-3.8 0z"/></svg>';
   GLYPH.car = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M5 11l1.6-4.2A2 2 0 0 1 8.5 5.5h7a2 2 0 0 1 1.9 1.3L19 11h.5a1.5 1.5 0 0 1 1.5 1.5V16h-2v1.5a1.5 1.5 0 0 1-3 0V16H8v1.5a1.5 1.5 0 0 1-3 0V16H3v-3.5A1.5 1.5 0 0 1 4.5 11zm2.2 0h9.6l-1.1-3H8.3zM5.5 13.2a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0-2.4 0zM16.1 13.2a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0-2.4 0z"/></svg>';
+  GLYPH.egg = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 4c-3.3 0-6 5-6 9.2C5 17 7.7 20 11 20s6-3 6-6.8C17 9 14.3 4 11 4z"/><path fill="currentColor" d="M19 2.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg>';
   GLYPH.flag = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M7 4.5h11l-2.5 4 2.5 4H7z" fill="currentColor"/></svg>';
   // Building icons: 24×24 glyphs, white on the category colour (canvas on the map, SVG in the panel).
   const ICON = {
@@ -142,11 +144,13 @@
   let counters = Object.assign({}, prefs.cnt || {});
   let cloudShots = {};   // interior key -> [asset ids], kept in the viewer's claude.ai data
   const saveLocal = () => store.set({ on: [...enabled], known: allKeys, ed: editions, done: [...done], cap: spoilerCap,
-    cnt: counters, sheet: $("panel").dataset.sheet });
+    cnt: counters, chap: missionChap, sheet: $("panel").dataset.sheet });
   const save = () => { saveLocal(); scheduleCloudSave(); };
   const hiddenName = (it) => it.tipo === "mision" && spoilerCap && it.capitulo && it.capitulo > spoilerCap;
   const itemName = (it) => hiddenName(it) ? `Misión del capítulo ${it.capitulo} (oculta)` : it.nombre;
   const editionOK = (it) => !it.edicion || editions[it.edicion] !== false;
+  let missionChap = Number(prefs.chap) || 0;   // 0 = every chapter
+  const itemVisible = (it) => editionOK(it) && (it.tipo !== "mision" || !missionChap || it.capitulo === missionChap);
 
   // ---------- map ----------
   const map = L.map("map", {
@@ -289,9 +293,9 @@
   }
   function applyEditions() {
     items.forEach((it) => {
-      if (!it.marker || !it.edicion) return;
+      if (!it.marker) return;
       const g = groups[it.tipo];
-      if (editionOK(it)) g.addLayer(it.marker); else g.removeLayer(it.marker);
+      if (itemVisible(it)) g.addLayer(it.marker); else g.removeLayer(it.marker);
     });
   }
 
@@ -453,7 +457,7 @@
       TYPES[it.tipo].one, it.edicion ? EDITION[it.edicion] : ""].join(" "));
   }
   let listType = "todo";
-  const LIST_TYPES = [["todo", "Todo"], ["vehiculo", "Vehículos"], ["arma", "Armas"], ["escondite", "Escondites"],
+  const LIST_TYPES = [["todo", "Todo"], ["secreto", "Secretos"], ["vehiculo", "Vehículos"], ["arma", "Armas"], ["escondite", "Escondites"],
     ["caja", "Cajas y puertas"], ["mision", "Misiones"], ["ultimate", "Ultimate"], ["lugares", "Lugares"]];
   function buildListFilters() {
     const box = $("listFilters");
@@ -474,7 +478,7 @@
     const typeOK = (it) => listType === "todo" ? enabled.has(it.tipo)
       : listType === "caja" ? (it.tipo === "caja" || it.tipo === "puerta")
       : listType === "vehiculo" ? (it.tipo === "vehiculo" || it.tipo === "vehzona") : it.tipo === listType;
-    return items.filter((it) => typeOK(it) && editionOK(it) && (!region || it.r === region) && (!q || itemText(it).includes(q)))
+    return items.filter((it) => typeOK(it) && itemVisible(it) && (!region || it.r === region) && (!q || itemText(it).includes(q)))
       .sort((a, b) => Object.keys(TYPES).indexOf(a.tipo) - Object.keys(TYPES).indexOf(b.tipo) || a.nombre.localeCompare(b.nombre, "es"));
   }
   function resultButton(mark, title, meta, onClick) {
@@ -563,7 +567,27 @@
 
   // ---------- missions view ----------
   let missionCat = "todas";
+  function buildChapterFilters() {
+    const box = $("chapterFilters");
+    [[0, "Todos"], [1, "Cap. 1"], [2, "Cap. 2"], [3, "Cap. 3"], [4, "Cap. 4"], [5, "Cap. 5"]].forEach(([k, label]) => {
+      const b = document.createElement("button");
+      b.className = "chip"; b.textContent = label; b.setAttribute("aria-pressed", String(k === missionChap));
+      if (k) b.title = CHAPTERS[k];
+      b.addEventListener("click", () => {
+        missionChap = k;
+        box.querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", String(c === b)));
+        save(); applyEditions(); renderMissions(); renderList();
+        if (!enabled.has("mision")) setLayer("mision", true);
+        // Frame the chapter's missions that have a place on the map.
+        const pts = items.filter((it) => it.tipo === "mision" && it.x != null && (!k || it.capitulo === k)).map((it) => toLatLng(it.x, it.y));
+        if (k && pts.length) map.flyToBounds(L.latLngBounds(pts).pad(0.25), { duration: 0.6, maxZoom: 4.5,
+          paddingTopLeft: wide() ? [400, 24] : [24, 24], paddingBottomRight: wide() ? [24, 24] : [24, Math.round(window.innerHeight * 0.5)] });
+      });
+      box.appendChild(b);
+    });
+  }
   function buildMissionControls() {
+    buildChapterFilters();
     const box = $("missionFilters");
     [["todas", "Todas"], ["historia", "Historia"], ["opcional", "Opcionales"], ["secundaria", "Contactos"]].forEach(([k, label]) => {
       const b = document.createElement("button");
@@ -593,6 +617,7 @@
   function renderMissions() {
     const q = query();
     const list = items.filter((it) => it.tipo === "mision" && (missionCat === "todas" || it.cat === missionCat) &&
+      (!missionChap || it.capitulo === missionChap) &&
       (!q || (!hiddenName(it) && itemText(it).includes(q)) || norm(it.contacto).includes(q)));
     const box = $("missions");
     box.innerHTML = "";
@@ -629,7 +654,8 @@
       });
     });
     const story = items.filter((it) => it.tipo === "mision" && it.cat === "historia");
-    $("missionsInfo").textContent = `${story.filter((it) => done.has(it.id)).length} de ${story.length} misiones de historia hechas. ` +
+    $("missionsInfo").textContent = (missionChap ? `Capítulo ${missionChap} · ${CHAPTERS[missionChap]}: en el mapa solo se ven sus misiones. ` : "") +
+      `${story.filter((it) => done.has(it.id)).length} de ${story.length} misiones de historia hechas. ` +
       "Orden según GTABites y KeenGamer; PowerPyx difiere en algunos puntos. Marca las que vayas haciendo: se guardan en este navegador.";
   }
 
@@ -688,6 +714,7 @@
       ["Escondites de bandas", items.filter((it) => it.tipo === "escondite")],
       ["Cajas fuertes y puertas", items.filter((it) => it.tipo === "caja" || it.tipo === "puerta")],
       ["Armas únicas", items.filter((it) => it.tipo === "arma" && editionOK(it))],
+      ["Secretos y easter eggs", items.filter((it) => it.tipo === "secreto")],
       ["Vehículos especiales", items.filter((it) => it.tipo === "vehiculo" && it.obt !== "restos" && editionOK(it))],
       ["Restos de coches para Wyman (Ultimate)", items.filter((it) => it.tipo === "vehiculo" && it.obt === "restos" && it.id !== "veh-wyman-taller" && editionOK(it))],
     ];
@@ -1004,7 +1031,7 @@
       ${code}
       <div class="badges"><span class="trust trust-${trust[1]}">${esc(trust[0])}</span>${it.edicion ? `<span class="badge ue">${esc(EDITION[it.edicion])}</span>` : ""}${it.capitulo ? `<span class="badge">Capítulo ${it.capitulo}</span>` : ""}${it.perdible ? '<span class="badge warn">Perdible</span>' : ""}</div>
       ${it.pista ? `<h4>Dónde está la pista</h4><p class="para">${esc(it.pista)}</p>` : ""}
-      ${it.como && !hiddenName(it) ? `<h4>${it.tipo === "arma" ? "Cómo conseguirla" : (it.tipo === "vehiculo" || it.tipo === "vehzona") ? "Dónde está y cómo conseguirlo" : it.tipo === "mision" ? "Notas" : "Qué es y dónde"}</h4><p class="para">${esc(it.como)}</p>` : ""}
+      ${it.como && !hiddenName(it) ? `<h4>${it.tipo === "secreto" ? "Cómo verlo" : it.tipo === "arma" ? "Cómo conseguirla" : (it.tipo === "vehiculo" || it.tipo === "vehzona") ? "Dónde está y cómo conseguirlo" : it.tipo === "mision" ? "Notas" : "Qué es y dónde"}</h4><p class="para">${esc(it.como)}</p>` : ""}
       ${it.aviso ? `<p class="para warnbox">${esc(it.aviso)}</p>` : ""}
       ${it.conflicto ? `<p class="para warnbox">${esc(it.conflicto)}</p>` : ""}
       ${dl([
@@ -1014,6 +1041,9 @@
         ["Registro", it.registro ? `<span class="mono">${fmt(it.registro)} $</span>` : ""],
         ["Localizador", it.tipo === "vehiculo" && it.localizador != null ? (it.localizador ? "Sí: la policía lo puede rastrear" : "No lleva") : ""],
         ["Requisito", it.requisito ? esc(it.requisito) : ""],
+        ["Cuándo", it.cuando ? esc(it.cuando) : ""],
+        ["Recompensa", it.recompensa ? esc(it.recompensa) : ""],
+        ["Referencia", it.referencia ? esc(it.referencia) : ""],
         ["Contenido", it.contenido ? esc(it.contenido) : ""],
         ["Personaje", it.personaje ? esc(it.personaje) : ""],
         ["Contacto", it.contacto ? esc(it.contacto) : ""],

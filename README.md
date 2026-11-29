@@ -4,7 +4,9 @@ Mapa interactivo de fans de **GTA VI** sobre un mapa comunitario de Leonida.
 
 - **Códigos:** 48 cajas fuertes y puertas, con dónde está la pista de cada una y si las guías no coinciden.
 - **Armas y bandas:** 104 armas únicas, los 39 escondites de bandas y 33 planos esquemáticos de interiores.
-- **Misiones:** 91 de historia más opcionales y contactos, con modo anti-spoilers.
+- **Misiones:** 91 de historia más opcionales y contactos, con selector de capítulo (filtra la lista y el mapa) y modo anti-spoilers.
+- **Vehículos especiales:** coches raros y destacados, restos del encargo de Wyman (Ultimate), lista de Randy y encargos de Moses.
+- **Secretos y easter eggs** con su ubicación y cómo verlos.
 - **Edición Ultimate:** interruptor para mostrar u ocultar su contenido y los bonus de reserva.
 - **Negocios y edificios:** 1.853, con iconos (gasolineras, Pay 'n' Spray, armerías, tiendas…).
 - **Progreso:** se guarda en el dispositivo; la web se puede instalar como app y funciona sin conexión.
