@@ -98,3 +98,8 @@ Una página web en español con:
   más grandes en pantallas táctiles.
 - Pendiente: coleccionables con posición (no hay fuente abierta), Vespucci Island sin localizar, revisión de posiciones
   aproximadas en el juego.
+
+## Estado (29-11-2026, vehículos)
+- Web pública: repositorio ganondorft/ViceMaps (GitHub Pages) generado con herramientas/build_site.py.
+- Vehículos especiales: 74 con sitio (20 de escondites, 15 restos y premio del encargo de Wyman, coches raros, lista
+  de Randy y encargos de Moses) + 189 destacados por zona (capa desactivada por defecto). Filtros por tipo en «Lista».

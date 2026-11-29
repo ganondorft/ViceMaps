@@ -42,6 +42,7 @@
     arma: { label: "Armas únicas", one: "Arma única", color: "#b91c1c", glyph: "gun", file: "data/armas.json" },
     ultimate: { label: "Ultimate y bonus de reserva", one: "Contenido de edición", color: "#c08a00", glyph: "star", file: "data/ultimate.json" },
     vehiculo: { label: "Vehículos especiales", one: "Vehículo especial", color: "#0369a1", glyph: "car", file: "data/vehiculos.json" },
+    vehzona: { label: "Destacados por zona (sin sitio exacto)", one: "Vehículo destacado", color: "#0891b2", glyph: "car", file: "data/vehiculos-zona.json", off: true },
     escondite: { label: "Escondites de bandas", one: "Escondite de banda", color: "#9a3412", glyph: "skull", file: "data/escondites.json" },
     mision: { label: "Misiones (con lugar conocido)", one: "Misión", color: "#4338ca", glyph: "flag", file: "data/misiones.json" },
   };
@@ -132,8 +133,9 @@
   // everything on the device and can be installed as an app.
   const inClaude = !!(window.claude && typeof window.claude.use === "function");
   const allKeys = [...Object.keys(TYPES), ...Object.keys(CATS)];
-  const enabled = new Set(prefs.on || allKeys.filter((k) => !(CATS[k] && CATS[k].off)));
-  allKeys.forEach((k) => { if (prefs.on && !prefs.known?.includes(k) && !(CATS[k] && CATS[k].off)) enabled.add(k); });
+  const offByDefault = (k) => (CATS[k] && CATS[k].off) || (TYPES[k] && TYPES[k].off);
+  const enabled = new Set(prefs.on || allKeys.filter((k) => !offByDefault(k)));
+  allKeys.forEach((k) => { if (prefs.on && !prefs.known?.includes(k) && !offByDefault(k)) enabled.add(k); });
   const editions = Object.assign({ ultimate: true, reserva: true }, prefs.ed || {});
   const done = new Set(prefs.done || []);
   let spoilerCap = prefs.cap || 0;   // 0 = show every mission name
@@ -277,7 +279,8 @@
     }
     const bits = [it.sub || t.one];
     if (it.codigo) bits.push(it.codigo);
-    if (it.base && (it.tipo === "arma" || it.tipo === "vehiculo")) bits.push(it.base);
+    if (it.base && (it.tipo === "arma" || it.tipo === "vehiculo" || it.tipo === "vehzona")) bits.push(it.base);
+    if (it.registro) bits.push("registro " + fmt(it.registro) + " $");
     if (it.precio) bits.push(fmt(it.precio) + " $");
     if (it.edicion) bits.push(EDITION[it.edicion]);
     const where = itemWhere(it);
@@ -469,7 +472,8 @@
     const q = query();
     if (listType === "lugares") return [];
     const typeOK = (it) => listType === "todo" ? enabled.has(it.tipo)
-      : listType === "caja" ? (it.tipo === "caja" || it.tipo === "puerta") : it.tipo === listType;
+      : listType === "caja" ? (it.tipo === "caja" || it.tipo === "puerta")
+      : listType === "vehiculo" ? (it.tipo === "vehiculo" || it.tipo === "vehzona") : it.tipo === listType;
     return items.filter((it) => typeOK(it) && editionOK(it) && (!region || it.r === region) && (!q || itemText(it).includes(q)))
       .sort((a, b) => Object.keys(TYPES).indexOf(a.tipo) - Object.keys(TYPES).indexOf(b.tipo) || a.nombre.localeCompare(b.nombre, "es"));
   }
@@ -494,7 +498,8 @@
       CATS[p.c].label + " · " + placeWhere(p) + (p.e ? " · con interior" : ""), () => selectPlace(p, true))));
     const total = its.length + pls.length;
     $("listInfo").textContent = fmt(total) + (total === 1 ? " resultado" : " resultados") +
-      (region ? " en " + REGIONS[region] : "") + (listType === "todo" ? " con las capas activas." : ".");
+      (region ? " en " + REGIONS[region] : "") + (listType === "todo" ? " con las capas activas." : ".") +
+      (listType === "vehiculo" ? " Los destacados no aparecen en el tráfico: están siempre en el mismo sitio. Para quedártelos hay que registrarlos (y tener plaza en un garaje): sin localizador, en el garaje de Moses (capítulo 2; el primero gratis); con localizador normal, en un Pay 'n' Spray; con localizador avanzado, cuando lo permitan los trabajos de Randy. El clonador de llaves llega con la misión Clonin' Keys, Makin' Gs (capítulo 3). Si se destroza o vendes uno sin registrar, vuelve a aparecer en su sitio en 1 o 2 días de juego (los de regalo se pierden)." : "");
     $("more").hidden = pls.length <= shown;
   }
   $("more").addEventListener("click", () => { shown += PAGE; renderList(); });
@@ -999,11 +1004,11 @@
       ${code}
       <div class="badges"><span class="trust trust-${trust[1]}">${esc(trust[0])}</span>${it.edicion ? `<span class="badge ue">${esc(EDITION[it.edicion])}</span>` : ""}${it.capitulo ? `<span class="badge">Capítulo ${it.capitulo}</span>` : ""}${it.perdible ? '<span class="badge warn">Perdible</span>' : ""}</div>
       ${it.pista ? `<h4>Dónde está la pista</h4><p class="para">${esc(it.pista)}</p>` : ""}
-      ${it.como && !hiddenName(it) ? `<h4>${it.tipo === "arma" ? "Cómo conseguirla" : it.tipo === "vehiculo" ? "Dónde está y cómo conseguirlo" : it.tipo === "mision" ? "Notas" : "Qué es y dónde"}</h4><p class="para">${esc(it.como)}</p>` : ""}
+      ${it.como && !hiddenName(it) ? `<h4>${it.tipo === "arma" ? "Cómo conseguirla" : (it.tipo === "vehiculo" || it.tipo === "vehzona") ? "Dónde está y cómo conseguirlo" : it.tipo === "mision" ? "Notas" : "Qué es y dónde"}</h4><p class="para">${esc(it.como)}</p>` : ""}
       ${it.aviso ? `<p class="para warnbox">${esc(it.aviso)}</p>` : ""}
       ${it.conflicto ? `<p class="para warnbox">${esc(it.conflicto)}</p>` : ""}
       ${dl([
-        ["Tipo", it.base && (it.tipo === "arma" || it.tipo === "vehiculo") ? esc(it.base) : ""],
+        ["Tipo", it.base && (it.tipo === "arma" || it.tipo === "vehiculo" || it.tipo === "vehzona") ? esc(it.base) : ""],
         ["Se obtiene", it.obt ? esc(OBT[it.obt] || it.obt) : ""],
         ["Precio", it.precio ? `<span class="mono">${fmt(it.precio)} $</span>` : ""],
         ["Registro", it.registro ? `<span class="mono">${fmt(it.registro)} $</span>` : ""],

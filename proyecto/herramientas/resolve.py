@@ -48,7 +48,7 @@ def zone_anchor(name):
 
 placed = {}          # id -> (x, y, prec) across files
 missing = set()
-ORDER = ("escondites.json", "cajas.json", "armas.json", "vehiculos.json", "misiones.json", "ultimate.json")
+ORDER = ("escondites.json", "cajas.json", "armas.json", "vehiculos.json", "vehiculos-zona.json", "misiones.json", "ultimate.json")
 for fname in ORDER:
     path = os.path.join(src, fname)
     if not os.path.exists(path):
@@ -65,8 +65,12 @@ for fname in ORDER:
             pos, prec = landmarks[it["lugar"]][1], "edificio"
         elif it.get("pos"):
             pos, prec = it["pos"], "aprox"
-        elif it.get("zona"):
-            pos, prec = zone_anchor(it["zona"])
+        elif it.get("sinAncla"):
+            pos = None
+        elif it.get("zonaAncla") or it.get("zona"):
+            pos, prec = zone_anchor(it.get("zonaAncla") or it["zona"])
+            if pos is not None and it.get("zonaAncla"):
+                prec = "aprox"
         if pos is None:
             missing.add((fname, it.get("zona") or it.get("lugar") or it["id"]))
             it["prec"] = None
@@ -110,6 +114,6 @@ for fname in ORDER:
         precs[it.get("prec")] += 1
     print(fname, len(items), dict(precs))
 
-missing = {m for m in missing if not m[0].startswith("misiones") or not m[1].startswith(("m", "o-", "s-"))}
+missing = {m for m in missing if not (m[0].startswith("misiones") and m[1].startswith(("m", "o-", "s-")))}
 if missing:
     print("SIN POSICION:", sorted(missing))
