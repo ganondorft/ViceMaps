@@ -115,7 +115,9 @@ Una página web en español con:
 - Notas: `investigacion/09-coleccionables.md`.
 
 ## Estado (29-11-2026, fotos de vehículos)
-- 234 vehículos con foto (151 de la variante exacta, 83 del mismo modelo). Capturas de GTA6 GPS descargadas en
-  `img/vehiculos/` con crédito (`img/vehiculos/CREDITOS.md`); `herramientas/build_vehicle_photos.py` hace el
-  emparejamiento y la descarga. Sin foto: restos de Wyman, Deviant, tanque y caza, y unos pocos sin nombre seguro.
+- 261 de 263 vehículos con foto (169 de la variante exacta o del resto en su sitio, 92 del mismo modelo).
+  GTA6 GPS (catálogo de destacados), Push Square (los 15 restos de Wyman en su sitio, el Deviant y el desguace) y
+  GTABase (Gauntlet Hellfire, P-996 Lazer, Schutzen). Descargadas en `img/vehiculos/` con crédito
+  (`img/vehiculos/CREDITOS.md`); `herramientas/build_vehicle_photos.py` hace el emparejamiento y la descarga.
+- Sin foto: los dos superdeportivos sin modelo identificado (Crimson Palms y el del contenedor de Port Vice City).
 - Solo se publica la versión de GitHub (ViceMaps).

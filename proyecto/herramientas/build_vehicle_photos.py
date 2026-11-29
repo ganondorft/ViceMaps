@@ -2,8 +2,10 @@
 
 Usage: python3 -I build_vehicle_photos.py PROJECT_DIR [--no-download]
 
-Images: GTA6 GPS standout vehicle shots (fuentes-datos/gta6gps-vehiculos.json: name, img, page),
-kept in img/vehiculos/ with credit; img/vehiculos/CREDITOS.md lists where each one comes from.
+Images: GTA6 GPS standout vehicle shots (fuentes-datos/gta6gps-vehiculos.json: name, img, page), plus a few
+from Push Square (Wyman's wrecks, each in its place) and GTABase (catalog shots), listed in EXTRA. All are kept
+in img/vehiculos/ with credit; img/vehiculos/CREDITOS.md lists where each one comes from. Images that are not
+WebP are converted to WebP at most 640 px wide.
 "t" is "exacta" when the photo is the same variant, "modelo" when it is only the same model.
 """
 import json
@@ -53,8 +55,42 @@ OVERRIDE = {
     "veh-cheetah-1010": ("Grotti '95 Cheetah", "modelo"),
     "veh-elegy-gtaplus": ("Annis '90 Elegy", "modelo"),
     "veh-caracara-smuggler": ("Vapid Smuggler Caracara", "exacta"),
+    "veh-mallard-kyle": ("Kyle's Mallard", "exacta"),
+    "veh-moses-bandido": ("'77 BF Bandito (All-Terrain)", "modelo"),
+    "veh-sultan-moses": ("Sultan (Street Racer)", "modelo"),
+    "vz-ambrosia-1776-phantom": ("'81 Jobuilt Phantom Custom (Patriot)", "modelo"),
+    "vz-ambrosia-allegiance-dorado": ("Bravado Dorado (Patriot)", "modelo"),
+    "veh-thrax-boone": ("Truffade Andrew Node's Thrax", "modelo"),
+    "veh-elegy-anime": ("Annis Drifter Elegy", "modelo"),
 }
-SKIP = {"veh-elegy-anime", "veh-mallard-kyle", "veh-sultan-moses"}
+SKIP = set()
+
+# Photos from other guides: id -> (image, page, kind, source).
+PS = "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations"
+PSI = "https://images.pushsquare.com/"
+GB = "https://www.gtabase.com/"
+EXTRA = {
+    "veh-wyman-t1": (PSI + "931eacc562afc/67-transgressor-location-1-1.900x.jpg", PS, "exacta", "Push Square"),
+    "veh-wyman-t2": (PSI + "6b81014771c6c/67-transgressor-location-2-2.900x.jpg", PS, "exacta", "Push Square"),
+    "veh-wyman-t3": (PSI + "670f4b19dcbf1/67-transgressor-67-location-3-1.900x.jpg", PS, "exacta", "Push Square"),
+    "veh-wyman-r1": (PSI + "ad80056a935a5/70-riata-location-2-2.900x.jpg", PS, "exacta", "Push Square"),
+    "veh-wyman-r2": (PSI + "04e7d391bc56e/70-riata-location-1-2.900x.jpg", PS, "exacta", "Push Square"),
+    "veh-wyman-r3": (PSI + "1764dc79a4cb3/70-riata-location-3-2.900x.jpg", PS, "exacta", "Push Square"),
+    "veh-wyman-m1": (PSI + "fb0c8012b10c5/64-mamba-gt-location-1-2.900x.jpg", PS, "exacta", "Push Square"),
+    "veh-wyman-m2": (PSI + "b947eba536e25/64-mamba-gt-location-2-3.900x.jpg", PS, "exacta", "Push Square"),
+    "veh-wyman-m3": (PSI + "e60a61b605d05/64-mamba-gt-location-3-3.900x.jpg", PS, "exacta", "Push Square"),
+    "veh-wyman-m4": (PSI + "6ee0a880dfdc3/64-mamba-gt-location-4-2.900x.jpg", PS, "exacta", "Push Square"),
+    "veh-wyman-k1": (PSI + "8fe9f25d9237c/reynolds-kit-car-location-1-5.900x.jpg", PS, "exacta", "Push Square"),
+    "veh-wyman-k2": (PSI + "5d4e284c1d4b9/reynolds-kit-car-location-2-5.900x.jpg", PS, "exacta", "Push Square"),
+    "veh-wyman-k3": (PSI + "ed008820d120d/reynolds-kit-car-location-3-4.900x.jpg", PS, "exacta", "Push Square"),
+    "veh-wyman-k4": (PSI + "a4c88cfc7cbef/reynolds-kit-car-location-4-4.900x.jpg", PS, "exacta", "Push Square"),
+    "veh-wyman-k5": (PSI + "5d3351624098c/reynolds-kit-car-location-5-5.900x.jpg", PS, "exacta", "Push Square"),
+    "veh-wyman-deviant": (PSI + "71e3496832941/deviant-1.900x.jpg", PS, "exacta", "Push Square"),
+    "veh-wyman-taller": (PSI + "cc07e6a76f0cd/gta-6-wymans-classic-car-locations-wip-5.900x.jpg", PS, "exacta", "Push Square"),
+    "veh-hellfire-wrapped": (GB + "images/gta-6/vehicles/muscle/gauntlet-hellfire.jpg", GB + "gta-6/vehicles/gauntlet-hellfire", "modelo", "GTABase"),
+    "veh-military-mile-zero": (GB + "images/gta-6/vehicles/planes/p-996-lazer.jpg", GB + "gta-6/vehicles/p-996-lazer", "modelo", "GTABase"),
+    "vz-stockyard-dwnply-s-schutzen": (GB + "images/gta-6/vehicles/coupes/schutzen.jpg", GB + "gta-6/vehicles/schutzen", "modelo", "GTABase"),
+}
 RANDY = "https://gta6gps.com/map/game/randys-wish-list"
 RANDY_SHOTS = {"veh-randy-windsor-drop": "windsor-drop-thumb.webp", "veh-randy-infernus": "96-infernus-thumb.webp",
                "veh-randy-jugular": "bloodless-jugular-thumb.webp"}
@@ -67,6 +103,10 @@ for fname in ("vehiculos.json", "vehiculos-zona.json"):
     for it in json.load(open(os.path.join(proj, "data", fname))):
         iid = it["id"]
         if iid in SKIP:
+            continue
+        if iid in EXTRA:
+            src, page, kind, who = EXTRA[iid]
+            photos[iid] = {"src": src, "p": page, "t": kind, "f": who}
             continue
         if iid in RANDY_SHOTS:
             photos[iid] = {"src": "https://assets.gta6gps.com/randy-shots/" + RANDY_SHOTS[iid], "p": RANDY, "t": "modelo"}
@@ -102,20 +142,36 @@ for fname in ("vehiculos.json", "vehiculos-zona.json"):
 folder = os.path.join(proj, "img", "vehiculos")
 os.makedirs(folder, exist_ok=True)
 credits = ["# Fotos de vehículos", "",
-           "Capturas del juego publicadas por GTA6 GPS (https://gta6gps.com). Se reproducen con crédito y enlace a su",
-           "página; los derechos de las imágenes son de sus autores y de Rockstar Games. Si alguien pide retirarlas, se quitan.",
-           "", "| Archivo | Original | Página |", "|---|---|---|"]
+           "Capturas del juego publicadas por GTA6 GPS (https://gta6gps.com), Push Square (https://www.pushsquare.com)",
+           "y GTABase (https://www.gtabase.com). Se reproducen con crédito y enlace a su página; los derechos de las",
+           "imágenes son de sus autores y de Rockstar Games. Si alguien pide retirarlas, se quitan.",
+           "", "| Archivo | Fuente | Original | Página |", "|---|---|---|---|"]
 done = set()
 for iid, ph in sorted(photos.items()):
+    ph.setdefault("f", "GTA6 GPS")
     base = ph["src"].rsplit("/", 1)[1]
     if "randy-shots" in ph["src"]:
         base = "randy-" + base
+    if ph["f"] != "GTA6 GPS":
+        base = re.sub(r"[^a-z0-9]+", "", ph["f"].lower()) + "-" + re.sub(r"(\.900x|\.large)?\.(jpe?g|png)$", "", base) + ".webp"
     local = os.path.join(folder, base)
     if download and not os.path.exists(local):
-        subprocess.run(["curl", "-sfL", "-A", "Mozilla/5.0", "-o", local, ph["src"]], check=True)
+        if base.endswith(".webp") and ph["src"].endswith(".webp"):
+            subprocess.run(["curl", "-sfL", "-A", "Mozilla/5.0", "-o", local, ph["src"]], check=True)
+        else:
+            from PIL import Image
+            tmp = local + ".tmp"
+            subprocess.run(["curl", "-sfL", "-A", "Mozilla/5.0", "-o", tmp, ph["src"]], check=True)
+            im = Image.open(tmp).convert("RGB")
+            if im.width > 640:
+                im = im.resize((640, round(im.height * 640 / im.width)), Image.LANCZOS)
+            im.save(local, "WEBP", quality=80)
+            os.remove(tmp)
     ph["u"] = "img/vehiculos/" + base
+    if ph["f"] == "GTA6 GPS":
+        del ph["f"]
     if base not in done:
-        credits.append("| %s | %s | %s |" % (base, ph["src"], ph["p"]))
+        credits.append("| %s | %s | %s | %s |" % (base, ph.get("f", "GTA6 GPS"), ph["src"], ph["p"]))
         done.add(base)
 for old in os.listdir(folder):  # images no vehicle uses any more
     if old.endswith(".webp") and old not in done:

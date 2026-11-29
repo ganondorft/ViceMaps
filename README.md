@@ -5,7 +5,7 @@ Mapa interactivo de fans de **GTA VI** sobre un mapa comunitario de Leonida.
 - **Códigos:** 48 cajas fuertes y puertas, con dónde está la pista de cada una y si las guías no coinciden.
 - **Armas y bandas:** 104 armas únicas, los 39 escondites de bandas y 33 planos esquemáticos de interiores.
 - **Misiones:** 91 de historia más opcionales y contactos, con selector de capítulo (filtra la lista y el mapa) y modo anti-spoilers.
-- **Vehículos especiales:** con foto en 234 de ellos; coches raros y destacados, restos del encargo de Wyman (Ultimate), lista de Randy y encargos de Moses.
+- **Vehículos especiales:** con foto en 261 de los 263; coches raros y destacados, restos del encargo de Wyman (Ultimate), lista de Randy y encargos de Moses.
 - **Secretos y easter eggs** con su ubicación y cómo verlos.
 - **Coleccionables:** 808 en 16 capas (flamencos, cartas, meteoritos, revistas, estilos, meditación, saltos,
   descubrimientos submarinos, tesoros de Kenton, cajas amarillas, arte callejero…), 700 de ellos en su punto exacto.
@@ -31,9 +31,11 @@ Interactive; *Grand Theft Auto*, *GTA VI* y los nombres del juego pertenecen a s
 - **Coleccionables:** posiciones tomadas de las listas de [GTA6 GPS](https://gta6gps.com/map/game) (mapa
   comunitario con datos del mapa del juego); fichas en español escritas aquí, con listas y pistas de PowerPyx,
   gtadb.net, games.gg, GTA6 Bugs, GTASix, Tech4Gamers, U7BUY, RaidDex, Output Lag y GTA6 Heists.
-- **Fotos de vehículos:** capturas del juego publicadas por [GTA6 GPS](https://gta6gps.com/vehicles), reproducidas en
-  `img/vehiculos/` con su crédito; cada foto enlaza a su página y `img/vehiculos/CREDITOS.md` dice de dónde sale cada una.
-  Los derechos de las imágenes son de sus autores y de Rockstar Games; si alguien pide retirarlas, se quitan.
+- **Fotos de vehículos:** capturas del juego publicadas por [GTA6 GPS](https://gta6gps.com/vehicles),
+  [Push Square](https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations) (restos de Wyman) y
+  [GTABase](https://www.gtabase.com/vehicles/gta-6/), reproducidas en `img/vehiculos/` con su crédito; cada foto enlaza a
+  su página y `img/vehiculos/CREDITOS.md` dice de dónde sale cada una. Los derechos de las imágenes son de sus autores y
+  de Rockstar Games; si alguien pide retirarlas, se quitan.
 - **Planos de interiores e iconos:** dibujos propios, aproximados.
 - **Leaflet 1.9.4:** BSD 2-Clause (ver `vendor/LEAFLET-LICENSE.txt`).
 

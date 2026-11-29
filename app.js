@@ -1077,7 +1077,7 @@
       <div class="kicker"><span class="dot dot-glyph" style="--c:${t.color}">${GLYPH[t.glyph]}</span>${esc(it.tipo === "mision" ? (MCAT[it.cat] || t.one) + (it.n ? " · nº " + it.n : "") : it.sub || t.one)}</div>
       <h3>${esc(itemName(it))}</h3>
       <p class="where">${esc(itemWhere(it) || (it.zonaCap ? "Zona del capítulo: " + it.zonaCap + " (sin lugar exacto)" : "Sin ubicación fija en el mapa"))}</p>
-      ${it.foto ? `<figure class="vphoto"><a href="${esc(it.foto.p)}" target="_blank" rel="noopener"><img src="${esc(it.foto.u)}" alt="${esc(itemName(it))}" loading="lazy" decoding="async"></a><figcaption>Foto: <a href="${esc(it.foto.p)}" target="_blank" rel="noopener">GTA6 GPS</a>${it.foto.t === "modelo" ? " · mismo modelo, la pintura puede ser otra" : ""}</figcaption></figure>` : ""}
+      ${it.foto ? `<figure class="vphoto"><a href="${esc(it.foto.p)}" target="_blank" rel="noopener"><img src="${esc(it.foto.u)}" alt="${esc(itemName(it))}" loading="lazy" decoding="async"></a><figcaption>Foto: <a href="${esc(it.foto.p)}" target="_blank" rel="noopener">${esc(it.foto.f || "GTA6 GPS")}</a>${it.foto.t === "modelo" ? " · mismo modelo, la pintura puede ser otra" : ""}</figcaption></figure>` : ""}
       <label class="donebox"><input type="checkbox" id="doneDetail" ${done.has(it.id) ? "checked" : ""}> Hecho</label>
       ${code}
       <div class="badges"><span class="trust trust-${trust[1]}">${esc(trust[0])}</span>${it.edicion ? `<span class="badge ue">${esc(EDITION[it.edicion])}</span>` : ""}${it.capitulo ? `<span class="badge">Capítulo ${it.capitulo}</span>` : ""}${it.perdible ? '<span class="badge warn">Perdible</span>' : ""}</div>
@@ -1120,7 +1120,7 @@
     const ph = $("detail").querySelector(".vphoto img");
     if (ph) ph.addEventListener("error", () => {
       const fig = ph.closest(".vphoto");
-      fig.innerHTML = `<a class="chip" href="${esc(it.foto.p)}" target="_blank" rel="noopener">Ver la foto en GTA6 GPS ↗</a>`;
+      fig.innerHTML = `<a class="chip" href="${esc(it.foto.p)}" target="_blank" rel="noopener">Ver la foto en ${esc(it.foto.f || "GTA6 GPS")} ↗</a>`;
     });
   }
   function selectText(el) { const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); }
