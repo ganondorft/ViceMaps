@@ -1,0 +1,661 @@
+{
+ "modelos": {
+  "Scorpio Nipper .38": {
+   "cls": "Pistolas",
+   "d": 2.8,
+   "a": 3.0,
+   "h": 9.0,
+   "r": 3.0,
+   "mag": 8,
+   "fire": "Semiautomática",
+   "cal": ".380 Cal",
+   "brand": "Scorpio"
+  },
+  "Klose K17": {
+   "cls": "Pistolas",
+   "d": 4.0,
+   "a": 4.2,
+   "h": 8.5,
+   "r": 3.8,
+   "mag": 17,
+   "fire": "Semiautomática",
+   "cal": "9MM",
+   "brand": "Klose"
+  },
+  "Duke 1922": {
+   "cls": "Pistolas",
+   "d": 5.5,
+   "a": 4.8,
+   "h": 8.0,
+   "r": 4.6,
+   "mag": 8,
+   "fire": "Semiautomática",
+   "cal": ".45 Cal",
+   "brand": "Duke"
+  },
+  "Girardi ES9": {
+   "cls": "Pistolas",
+   "d": 4.2,
+   "a": 5.2,
+   "h": 8.4,
+   "r": 4.4,
+   "mag": 15,
+   "fire": "Semiautomática",
+   "cal": "9MM",
+   "brand": "Girardi"
+  },
+  "Girardi ES18": {
+   "cls": "Pistolas",
+   "d": 4.2,
+   "a": 4.4,
+   "h": 8.2,
+   "r": 4.8,
+   "mag": 30,
+   "fire": "Ráfaga de 3",
+   "cal": "9MM",
+   "brand": "Girardi"
+  },
+  "Klose K17 MCD": {
+   "cls": "Pistolas",
+   "d": 4.0,
+   "a": 3.2,
+   "h": 8.0,
+   "r": 4.2,
+   "mag": 24,
+   "fire": "Automática",
+   "cal": "9MM",
+   "brand": "Klose"
+  },
+  "Fairview Kalinga .50": {
+   "cls": "Pistolas",
+   "d": 7.0,
+   "a": 4.0,
+   "h": 7.8,
+   "r": 5.0,
+   "mag": 7,
+   "fire": "Semiautomática",
+   "cal": ".50 Magnum",
+   "brand": "Fairview Firearms"
+  },
+  "Hawk & Little .38": {
+   "cls": "Pistolas",
+   "d": 2.5,
+   "a": 5.0,
+   "h": 8.6,
+   "r": 4.5,
+   "mag": 6,
+   "fire": "Semiautomática",
+   "cal": ".38 Special",
+   "brand": "Hawk and Little"
+  },
+  "Duke Mustang .357": {
+   "cls": "Pistolas",
+   "d": 5.7,
+   "a": 4.5,
+   "h": 8.0,
+   "r": 5.5,
+   "mag": 6,
+   "fire": "Semiautomática",
+   "cal": ".357 Magnum",
+   "brand": "Duke"
+  },
+  "Wortham WCR1": {
+   "cls": "Pistolas",
+   "d": 2.2,
+   "a": 3.8,
+   "h": 9.0,
+   "r": 4.5,
+   "mag": 5,
+   "fire": "Semiautomática",
+   "cal": ".38 Special",
+   "brand": "Wortham"
+  },
+  "Scorpio Akulus": {
+   "cls": "Pistolas",
+   "d": 7.0,
+   "a": 4.2,
+   "h": 7.6,
+   "r": 6.0,
+   "mag": 6,
+   "fire": "Semiautomática",
+   "cal": ".44 Magnum",
+   "brand": "Scorpio"
+  },
+  "Vom Feuer VF5": {
+   "cls": "Subfusiles",
+   "d": 4.2,
+   "a": 5.0,
+   "h": 6.7,
+   "r": 4.5,
+   "mag": 30,
+   "fire": "Automática",
+   "cal": "9MM",
+   "brand": "Vom Feuer"
+  },
+  "Wortham W-10": {
+   "cls": "Subfusiles",
+   "d": 4.2,
+   "a": 3.2,
+   "h": 7.5,
+   "r": 3.5,
+   "mag": 20,
+   "fire": "Automática",
+   "cal": "9MM",
+   "brand": "Wortham"
+  },
+  "Zhang Wu Type 9": {
+   "cls": "Subfusiles",
+   "d": 4.2,
+   "a": 3.8,
+   "h": 7.8,
+   "r": 3.5,
+   "mag": 10,
+   "fire": "Automática",
+   "cal": "9MM",
+   "brand": "Zhang Wu"
+  },
+  "Deever Tech DSG": {
+   "cls": "Subfusiles",
+   "d": 4.2,
+   "a": 4.2,
+   "h": 6.9,
+   "r": 4.0,
+   "mag": 30,
+   "fire": "Ráfaga de 3",
+   "cal": "9MM",
+   "brand": "Deever Tech"
+  },
+  "Vom Feuer VF5C": {
+   "cls": "Subfusiles",
+   "d": 4.2,
+   "a": 5.0,
+   "h": 6.9,
+   "r": 4.0,
+   "mag": 30,
+   "fire": "Automática",
+   "cal": "9MM",
+   "brand": "Vom Feuer"
+  },
+  "Schlamm DW-9": {
+   "cls": "Subfusiles",
+   "d": 4.2,
+   "a": 4.5,
+   "h": 6.8,
+   "r": 4.0,
+   "mag": 30,
+   "fire": "Automática",
+   "cal": "9MM",
+   "brand": "Schlamm"
+  },
+  "BZI Vatra": {
+   "cls": "Subfusiles",
+   "d": 4.2,
+   "a": 3.8,
+   "h": 6.5,
+   "r": 4.0,
+   "mag": 20,
+   "fire": "Automática",
+   "cal": "9MM",
+   "brand": "Bohemia Zbran Industries"
+  },
+  "ADB PD-80": {
+   "cls": "Subfusiles",
+   "d": 4.2,
+   "a": 4.8,
+   "h": 6.6,
+   "r": 4.2,
+   "mag": 30,
+   "fire": "Automática",
+   "cal": "5.7x28mm",
+   "brand": "Armurerie De Belgique"
+  },
+  "Mason & Keen Longshot": {
+   "cls": "Escopetas",
+   "d": 8.0,
+   "a": 4.1,
+   "h": 5.0,
+   "r": 2.5,
+   "mag": 2,
+   "fire": "De cañón basculante",
+   "cal": "12-Gauge",
+   "brand": "Mason & Keen"
+  },
+  "Fortune & Son Moreland 850": {
+   "cls": "Escopetas",
+   "d": 7.5,
+   "a": 4.2,
+   "h": 5.6,
+   "r": 2.5,
+   "mag": 5,
+   "fire": "De corredera",
+   "cal": "12-Gauge",
+   "brand": "Fortune & Son"
+  },
+  "Girardi Verro": {
+   "cls": "Escopetas",
+   "d": 7.4,
+   "a": 3.9,
+   "h": 6.5,
+   "r": 2.0,
+   "mag": 5,
+   "fire": "Semiautomática",
+   "cal": "12-Gauge",
+   "brand": "Girardi"
+  },
+  "Girardi AZ1200": {
+   "cls": "Escopetas",
+   "d": 7.4,
+   "a": 4.5,
+   "h": 5.8,
+   "r": 2.5,
+   "mag": 5,
+   "fire": "Semiautomática",
+   "cal": "12-Gauge",
+   "brand": "Girardi"
+  },
+  "Fortune & Son Gorse 425": {
+   "cls": "Escopetas",
+   "d": 7.5,
+   "a": 3.8,
+   "h": 6.2,
+   "r": 2.0,
+   "mag": 5,
+   "fire": "De corredera",
+   "cal": "12-Gauge",
+   "brand": "Fortune & Son"
+  },
+  "Shrewsbury Drifter": {
+   "cls": "Escopetas",
+   "d": 8.0,
+   "a": 4.1,
+   "h": 5.0,
+   "r": 2.5,
+   "mag": 2,
+   "fire": "De cañón basculante",
+   "cal": "12-Gauge",
+   "brand": "Shrewsbury"
+  },
+  "Shrewsbury Hobo": {
+   "cls": "Escopetas",
+   "d": 8.0,
+   "a": 3.6,
+   "h": 6.4,
+   "r": 2.0,
+   "mag": 2,
+   "fire": "De cañón basculante",
+   "cal": "12-Gauge",
+   "brand": "Shrewsbury"
+  },
+  "Mason & Keen Shortstraw": {
+   "cls": "Escopetas",
+   "d": 8.0,
+   "a": 3.6,
+   "h": 6.4,
+   "r": 2.0,
+   "mag": 2,
+   "fire": "De cañón basculante",
+   "cal": "12-Gauge",
+   "brand": "Mason & Keen"
+  },
+  "Goodwin Comshot 12": {
+   "cls": "Escopetas",
+   "d": 7.7,
+   "a": 4.2,
+   "h": 4.0,
+   "r": 2.5,
+   "mag": 7,
+   "fire": "Semiautomática",
+   "cal": "12-Gauge",
+   "brand": "Goodwin"
+  },
+  "Girardi Super400": {
+   "cls": "Escopetas",
+   "d": 7.4,
+   "a": 4.2,
+   "h": 5.3,
+   "r": 2.5,
+   "mag": 7,
+   "fire": "Semiautomática",
+   "cal": "12-Gauge",
+   "brand": "Girardi"
+  },
+  "Kozlov KVGA-12": {
+   "cls": "Escopetas",
+   "d": 7.2,
+   "a": 4.5,
+   "h": 5.1,
+   "r": 2.5,
+   "mag": 8,
+   "fire": "Automática",
+   "cal": "12-Gauge",
+   "brand": "Kozlov"
+  },
+  "Kozlov KZ-59": {
+   "cls": "Fusiles de asalto",
+   "d": 5.4,
+   "a": 5.2,
+   "h": 5.2,
+   "r": 6.5,
+   "mag": 30,
+   "fire": "Automática",
+   "cal": "7.62x39MM",
+   "brand": "Kozlov"
+  },
+  "Hillinger Heathen": {
+   "cls": "Fusiles de asalto",
+   "d": 5.0,
+   "a": 6.2,
+   "h": 5.8,
+   "r": 6.2,
+   "mag": 3,
+   "fire": "Ráfaga de 3",
+   "cal": "5.56x45MM",
+   "brand": "Hillinger"
+  },
+  "Duke 556": {
+   "cls": "Fusiles de asalto",
+   "d": 5.0,
+   "a": 6.0,
+   "h": 5.8,
+   "r": 6.2,
+   "mag": 30,
+   "fire": "Automática",
+   "cal": "5.56x45MM",
+   "brand": "Duke"
+  },
+  "Kozlov Hind": {
+   "cls": "Fusiles de asalto",
+   "d": 5.4,
+   "a": 4.5,
+   "h": 6.1,
+   "r": 4.5,
+   "mag": 30,
+   "fire": "Automática",
+   "cal": "7.62x39MM",
+   "brand": "Kozlov"
+  },
+  "Vom Feuer VF-G1": {
+   "cls": "Fusiles de asalto",
+   "d": 5.0,
+   "a": 6.2,
+   "h": 5.8,
+   "r": 6.5,
+   "mag": 30,
+   "fire": "Automática",
+   "cal": "5.56x45MM",
+   "brand": "Vom Feuer"
+  },
+  "ADB FRA": {
+   "cls": "Fusiles de asalto",
+   "d": 5.8,
+   "a": 5.0,
+   "h": 5.3,
+   "r": 6.9,
+   "mag": 20,
+   "fire": "Automática",
+   "cal": "7.62x51MM",
+   "brand": "Armurerie de Belgique"
+  },
+  "Wortham W-22": {
+   "cls": "Fusiles tácticos y de francotirador",
+   "d": 1.5,
+   "a": 8.0,
+   "h": 5.8,
+   "r": 7.0,
+   "mag": 15,
+   "fire": "Semiautomática",
+   "cal": ".22 LR",
+   "brand": "Wortham"
+  },
+  "Hillinger M306": {
+   "cls": "Fusiles tácticos y de francotirador",
+   "d": 6.2,
+   "a": 7.5,
+   "h": 4.8,
+   "r": 7.5,
+   "mag": 20,
+   "fire": "Semiautomática",
+   "cal": "7.62x51MM",
+   "brand": "Hillinger"
+  },
+  "Hawk & Little Mediator": {
+   "cls": "Fusiles tácticos y de francotirador",
+   "d": 4.8,
+   "a": 7.8,
+   "h": 5.6,
+   "r": 7.0,
+   "mag": 17,
+   "fire": "Semiautomática",
+   "cal": "9MM",
+   "brand": "Hawk & Little"
+  },
+  "Wortham W-14": {
+   "cls": "Fusiles tácticos y de francotirador",
+   "d": 5.8,
+   "a": 7.5,
+   "h": 5.2,
+   "r": 7.2,
+   "mag": 20,
+   "fire": "Semiautomática",
+   "cal": "5.56x45MM",
+   "brand": "Wortham"
+  },
+  "Hillinger M306 TMR": {
+   "cls": "Fusiles tácticos y de francotirador",
+   "d": 6.2,
+   "a": 7.8,
+   "h": 5.5,
+   "r": 7.5,
+   "mag": 20,
+   "fire": "Semiautomática",
+   "cal": "7.62x51MM",
+   "brand": "Hillinger"
+  },
+  "Fairview FF-SR": {
+   "cls": "Fusiles tácticos y de francotirador",
+   "d": 8.0,
+   "a": 7.5,
+   "h": 3.8,
+   "r": 7.5,
+   "mag": 10,
+   "fire": "De cerrojo",
+   "cal": ".338 Magnum",
+   "brand": "Fairview Firearms"
+  },
+  "Shrewsbury SM-69": {
+   "cls": "Fusiles tácticos y de francotirador",
+   "d": 6.8,
+   "a": 7.6,
+   "h": 4.0,
+   "r": 7.5,
+   "mag": 5,
+   "fire": "",
+   "cal": "7.62x51MM",
+   "brand": "Shrewsbury"
+  },
+  "Fortune & Son Laird 350": {
+   "cls": "Fusiles tácticos y de francotirador",
+   "d": 6.5,
+   "a": 8.0,
+   "h": 4.5,
+   "r": 7.5,
+   "mag": 5,
+   "fire": "De cerrojo",
+   "cal": "6.5MM",
+   "brand": "Fortune & Son"
+  },
+  "Fairview FF-50": {
+   "cls": "Fusiles tácticos y de francotirador",
+   "d": 8.5,
+   "a": 7.0,
+   "h": 3.5,
+   "r": 7.5,
+   "mag": 5,
+   "fire": "De cerrojo",
+   "cal": ".50 BFG",
+   "brand": "Fairview Firearms"
+  },
+  "Goodwin LMG 6": {
+   "cls": "Ametralladoras ligeras",
+   "d": 6.8,
+   "a": 2.8,
+   "h": 2.8,
+   "r": 6.5,
+   "mag": 100,
+   "fire": "Automática",
+   "cal": "7.62x51MM",
+   "brand": "Goodwin"
+  },
+  "ADB M350": {
+   "cls": "Ametralladoras ligeras",
+   "d": 6.5,
+   "a": 3.0,
+   "h": 3.2,
+   "r": 6.2,
+   "mag": 100,
+   "fire": "Automática",
+   "cal": "5.56x45MM",
+   "brand": "Armurerie de Belgique"
+  },
+  "Hillinger Boomers": {
+   "cls": "Lanzagranadas",
+   "d": 9.2,
+   "a": 5.0,
+   "h": 6.0,
+   "r": 4.0,
+   "mag": 1,
+   "fire": "Un disparo",
+   "cal": "40MM Grenade",
+   "brand": "Hillinger"
+  },
+  "Deever Tech GLR40": {
+   "cls": "Lanzagranadas",
+   "d": 9.2,
+   "a": 6.0,
+   "h": 5.0,
+   "r": 4.0,
+   "mag": 6,
+   "fire": "Semiautomática",
+   "cal": "40MM Grenade",
+   "brand": "Deever Tech"
+  },
+  "H-AT": {
+   "cls": "Lanzacohetes",
+   "d": 9.6,
+   "a": 4.5,
+   "h": 3.0,
+   "r": 8.0,
+   "mag": 1,
+   "fire": "Un disparo",
+   "cal": "66MM Rocket",
+   "brand": "Hauners Industries"
+  },
+  "Hawk & Little Morgan": {
+   "cls": "Pistolas",
+   "d": 5.7,
+   "a": 5.4,
+   "h": 7.8,
+   "r": 6.0,
+   "mag": 6,
+   "fire": "Semiautomática",
+   "cal": ".44 Magnum",
+   "brand": "Hawk & Little"
+  }
+ },
+ "variantes": {
+  "arma-marabunta-hobo": [
+   8.0,
+   3.6,
+   6.4,
+   2.0
+  ],
+  "arma-donnie-38": [
+   2.5,
+   5.0,
+   9.0,
+   4.1
+  ],
+  "arma-gutterball": [
+   7.5,
+   6.3,
+   3.1,
+   2.9
+  ],
+  "arma-scrapper-vf5c": [
+   4.2,
+   4.5,
+   7.2,
+   3.7
+  ],
+  "arma-nipper-mahi": [
+   2.8,
+   3.0,
+   9.0,
+   3.0
+  ],
+  "arma-kingfishers-akulus": [
+   7.0,
+   5.3,
+   7.2,
+   6.4
+  ],
+  "arma-kvga12-final": [
+   7.2,
+   5.5,
+   4.5,
+   2.1
+  ],
+  "arma-silver-1992": [
+   5.5,
+   5.1,
+   8.1,
+   4.6
+  ],
+  "arma-iron-oak-wcr1": [
+   2.2,
+   4.1,
+   8.8,
+   4.7
+  ],
+  "arma-little-cuba-hind": [
+   5.4,
+   2.5,
+   7.8,
+   4.5
+  ],
+  "arma-duval-es9": [
+   4.2,
+   5.5,
+   8.2,
+   4.7
+  ],
+  "arma-vatra-kolt": [
+   4.2,
+   4.8,
+   5.3,
+   3.6
+  ],
+  "arma-backdoor-hobo": [
+   8.0,
+   3.6,
+   6.4,
+   2.0
+  ],
+  "arma-darknite-drifter": [
+   8.0,
+   4.7,
+   4.7,
+   2.5
+  ],
+  "arma-dazzler": [
+   4.2,
+   6.3,
+   4.6,
+   4.2
+  ]
+ },
+ "fuentes": {
+  "modelos": "playday-armas",
+  "variantes": "space4games-armas"
+ }
+}

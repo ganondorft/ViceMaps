@@ -337,8 +337,10 @@
     fetch("data/lugares.json").then((r) => r.json()),
     fetch("data/fuentes.json").then((r) => r.json()).catch(() => ({})),
     fetch("data/fotos-vehiculos.json").then((r) => r.json()).catch(() => ({})),
+    fetch("data/armas-stats.json").then((r) => r.json()).catch(() => null),
     ...Object.values(TYPES).filter((t) => t.file).map((t) => fetch(t.file).then((r) => r.json()).catch(() => [])),
-  ]).then(([rows, src, photos, ...lists]) => {
+  ]).then(([rows, src, photos, wstats, ...lists]) => {
+    weaponStats = wstats;
     places = rows;
     sources = src;
     const z = map.getZoom();
@@ -1058,6 +1060,41 @@
     const b = $("openPlaceInt");
     if (b) b.addEventListener("click", () => showInterior(null, "place-" + p.id, placeTitle(p)));
   }
+  // Weapon ratings (0-10 as in the in-game shop): a meter per stat, the class average as a tick.
+  let weaponStats = null;
+  const STAT_NAMES = ["Daño", "Precisión", "Manejo", "Alcance"];
+  const MELEE = /^(Bate|Cuchillo)/;
+  const dec = (v) => v.toLocaleString("es", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  function statsHTML(it) {
+    if (!weaponStats) return "";
+    const w = weaponStats.armas[it.id];
+    if (!w) {
+      const why = MELEE.test(it.base || "") ? "Arma cuerpo a cuerpo: el juego no le da estadísticas de disparo."
+        : "No hay estadísticas publicadas de este modelo.";
+      return `<h4>Estadísticas</h4><p class="para wnote">${why}</p>`;
+    }
+    const m = weaponStats.modelos[w.m];
+    const vals = w.v || (m ? [m.d, m.a, m.h, m.r] : null);
+    if (!vals) return "";
+    const avg = m && weaponStats.medias[m.cls];
+    const link = (k, label) => sources[k] ? `<a href="${esc(sources[k].u)}" target="_blank" rel="noopener">${esc(label)}</a>` : esc(label);
+    const rows = vals.map((v, i) => {
+      const tip = `${STAT_NAMES[i]}: ${dec(v)} de 10` + (avg ? ` · media de ${m.cls.toLowerCase()}: ${dec(avg[i])}` : "");
+      return `<div class="wrow" title="${esc(tip)}"><span class="wname">${STAT_NAMES[i]}</span>` +
+        `<span class="wbar" aria-hidden="true"><i style="width:${v * 10}%"></i>${avg ? `<b style="left:${avg[i] * 10}%"></b>` : ""}</span>` +
+        `<span class="wval">${dec(v)}</span></div>`;
+    }).join("");
+    const specs = m ? [m.mag ? "Cargador de " + m.mag : "", m.fire, m.cal, m.brand].filter(Boolean) : [];
+    const origin = w.v
+      ? `Valores de esta arma según ${link(weaponStats.fuentes.variantes, "Space4Games")}.` +
+        (m ? ` Modelo base (${esc(w.m)}): ${[m.d, m.a, m.h, m.r].map((v, i) => STAT_NAMES[i].toLowerCase() + " " + dec(v)).join(" · ")}.` : "")
+      : `Valores del modelo base ${esc(w.m)} según ${link(weaponStats.fuentes.modelos, "playday.one")}; esta variante puede llevar accesorios que los cambien un poco.`;
+    return `<h4>Estadísticas <span class="wscale">de 0 a 10</span></h4>
+      <div class="wstats" role="list" aria-label="Estadísticas de 0 a 10">${rows}</div>
+      ${avg ? `<p class="wlegend"><span class="wtick" aria-hidden="true"></span>media de ${esc(m.cls.toLowerCase())}</p>` : ""}
+      ${specs.length ? `<p class="wspecs">${specs.map((x) => `<span>${esc(x)}</span>`).join("")}</p>` : ""}
+      <p class="wnote">${origin}${w.n ? " " + esc(w.n) : ""}</p>`;
+  }
   function selectItem(it, fly) {
     const t = TYPES[it.tipo];
     if (it.x != null) {
@@ -1083,6 +1120,7 @@
       <div class="badges"><span class="trust trust-${trust[1]}">${esc(trust[0])}</span>${it.edicion ? `<span class="badge ue">${esc(EDITION[it.edicion])}</span>` : ""}${it.capitulo ? `<span class="badge">Capítulo ${it.capitulo}</span>` : ""}${it.perdible ? '<span class="badge warn">Perdible</span>' : ""}</div>
       ${it.pista ? `<h4>Dónde está la pista</h4><p class="para">${esc(it.pista)}</p>` : ""}
       ${it.como && !hiddenName(it) ? `<h4>${it.tipo === "secreto" ? "Cómo verlo" : it.tipo === "arma" ? "Cómo conseguirla" : (it.tipo === "vehiculo" || it.tipo === "vehzona") ? "Dónde está y cómo conseguirlo" : it.tipo === "mision" ? "Notas" : "Qué es y dónde"}</h4><p class="para">${esc(it.como)}</p>` : ""}
+      ${it.tipo === "arma" ? statsHTML(it) : ""}
       ${it.aviso ? `<p class="para warnbox">${esc(it.aviso)}</p>` : ""}
       ${it.conflicto ? `<p class="para warnbox">${esc(it.conflicto)}</p>` : ""}
       ${dl([

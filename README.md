@@ -3,7 +3,7 @@
 Mapa interactivo de fans de **GTA VI** sobre un mapa comunitario de Leonida.
 
 - **Códigos:** 48 cajas fuertes y puertas, con dónde está la pista de cada una y si las guías no coinciden.
-- **Armas y bandas:** 104 armas únicas, los 39 escondites de bandas y 33 planos esquemáticos de interiores.
+- **Armas y bandas:** 104 armas únicas (95 con gráfico de estadísticas), los 39 escondites de bandas y 33 planos esquemáticos de interiores.
 - **Misiones:** 91 de historia más opcionales y contactos, con selector de capítulo (filtra la lista y el mapa) y modo anti-spoilers.
 - **Vehículos especiales:** con foto en 261 de los 263; coches raros y destacados, restos del encargo de Wyman (Ultimate), lista de Randy y encargos de Moses.
 - **Secretos y easter eggs** con su ubicación y cómo verlos.
@@ -31,6 +31,8 @@ Interactive; *Grand Theft Auto*, *GTA VI* y los nombres del juego pertenecen a s
 - **Coleccionables:** posiciones tomadas de las listas de [GTA6 GPS](https://gta6gps.com/map/game) (mapa
   comunitario con datos del mapa del juego); fichas en español escritas aquí, con listas y pistas de PowerPyx,
   gtadb.net, games.gg, GTA6 Bugs, GTASix, Tech4Gamers, U7BUY, RaidDex, Output Lag y GTA6 Heists.
+- **Estadísticas de armas:** valores de la tienda del juego (0-10) de [playday.one](https://playday.one/2026/11/18/all-weapons-in-gta-6/)
+  para los modelos base y de [Space4Games](https://space4games.com/en/games-en/gta-6-unique-weapons-locations-stats/) para 15 armas únicas.
 - **Fotos de vehículos:** capturas del juego publicadas por [GTA6 GPS](https://gta6gps.com/vehicles),
   [Push Square](https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations) (restos de Wyman) y
   [GTABase](https://www.gtabase.com/vehicles/gta-6/), reproducidas en `img/vehiculos/` con su crédito; cada foto enlaza a
@@ -48,6 +50,7 @@ Las fuentes del proyecto están en `proyecto/`. Los datos de gtadb y las teselas
 python3 -I proyecto/herramientas/build_places.py landmarks.json data/lugares.json
 python3 -I proyecto/herramientas/build_collectibles.py landmarks.json proyecto/fuentes-datos
 python3 -I proyecto/herramientas/resolve.py landmarks.json proyecto/fuentes-datos data
+python3 -I proyecto/herramientas/build_weapon_stats.py .    # estadísticas de armas
 python3 -I proyecto/herramientas/build_vehicle_photos.py .   # fotos de vehículos (descarga las que falten)
 python3 -I proyecto/herramientas/build_tiles.py "maps/tiles/6/yanis,18/5" tiles1024
 python3 -I proyecto/herramientas/merge_tiles.py tiles1024 tiles

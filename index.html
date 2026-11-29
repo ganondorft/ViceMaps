@@ -27,6 +27,7 @@
   --panel-2: #f5f7fa;
   --fg: #132235;
   --muted: #5a6a7d;
+  --meter-fill: #b91c1c; --meter-track: #fbe0e0; --meter-tick: #132235;
   --line: #d8e0e9;
   --accent: #d93d72;
   --accent-soft: #fbe3ec;
@@ -43,6 +44,7 @@
   :root:not([data-theme="light"]) {
     --bg: #0b1520; --panel: #111f2f; --panel-2: #0d1a28; --fg: #e7edf4; --muted: #93a3b6;
     --line: #22354b; --accent: #ff6f9c; --accent-soft: #3a1a29; --accent-ink: #1a0b12;
+    --meter-fill: #ef4444; --meter-track: #3b1a1d; --meter-tick: #e7edf4;
     --focus: #7fb4ff; --shadow: 0 10px 30px rgba(0, 0, 0, .5), 0 2px 6px rgba(0, 0, 0, .35);
     color-scheme: dark;
   }
@@ -50,6 +52,7 @@
 :root[data-theme="dark"] {
   --bg: #0b1520; --panel: #111f2f; --panel-2: #0d1a28; --fg: #e7edf4; --muted: #93a3b6;
   --line: #22354b; --accent: #ff6f9c; --accent-soft: #3a1a29; --accent-ink: #1a0b12;
+  --meter-fill: #ef4444; --meter-track: #3b1a1d; --meter-tick: #e7edf4;
   --focus: #7fb4ff; --shadow: 0 10px 30px rgba(0, 0, 0, .5), 0 2px 6px rgba(0, 0, 0, .35);
   color-scheme: dark;
 }
@@ -166,6 +169,22 @@ button, input, select { font: inherit; color: inherit; }
 .z-lo .pin.pin-col { width: 14px; height: 14px; border-width: 1px; }
 .z-lo .pin.pin-col svg { width: 9px; height: 9px; }
 .pin-ue::before { content: "★"; position: absolute; top: -7px; left: -7px; width: 15px; height: 15px; border-radius: 50%; background: #c08a00; color: #fff; font-size: 10px; line-height: 15px; text-align: center; border: 1.5px solid #fff; }
+
+/* ---------- weapon stats ---------- */
+.wscale { font-weight: 400; text-transform: none; letter-spacing: 0; color: var(--muted); font-size: 12px; margin-left: 4px; }
+.wstats { display: grid; gap: 7px; margin: 6px 0 4px; }
+.wrow { display: grid; grid-template-columns: 74px 1fr 30px; align-items: center; gap: 8px; font-size: 13px; }
+.wname { color: var(--fg); }
+.wval { font-family: var(--f-mono); text-align: right; color: var(--fg); font-variant-numeric: tabular-nums; }
+.wbar { position: relative; height: 8px; border-radius: 4px; background: var(--meter-track); }
+.wbar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 4px; background: var(--meter-fill); }
+.wbar b { position: absolute; top: -3px; bottom: -3px; width: 2px; margin-left: -1px; border-radius: 1px; background: var(--meter-tick); }
+.wlegend { display: flex; align-items: center; gap: 6px; margin: 2px 0 0; font-size: 12px; color: var(--muted); }
+.wtick { width: 2px; height: 12px; border-radius: 1px; background: var(--meter-tick); }
+.wspecs { display: flex; flex-wrap: wrap; gap: 4px; margin: 8px 0 0; }
+.wspecs span { font-size: 12px; padding: 2px 8px; border-radius: 999px; background: var(--panel-2); border: 1px solid var(--line); color: var(--fg); }
+.wnote { font-size: 12px; color: var(--muted); line-height: 1.45; margin: 6px 0 0; }
+.wnote a { color: inherit; }
 
 /* ---------- vehicle photos ---------- */
 .vphoto { margin: 10px 0 4px; }
@@ -523,6 +542,7 @@ label.chip { display: inline-flex; align-items: center; }
     <li><strong>Edificios y negocios:</strong> datos de lugares de gtadb.org y sus colaboradores (CC BY 4.0), reclasificados en categorías en español.</li>
     <li><strong>Investigación de misiones, armas, cajas fuertes y edición Ultimate:</strong> guías de RaidDex, Space4Games, ScreenRant, Dexerto, TheBestMods, GTABites, KeenGamer, PowerPyx, games.gg y otras, resumidas con texto propio. Se citan en cada ficha.</li>
     <li><strong>Coleccionables:</strong> posiciones de <a href="https://gta6gps.com/map/game" target="_blank" rel="noopener">GTA6 GPS</a> (mapa comunitario con datos del mapa del juego) para flamencos, cartas, meteoritos, revistas, estilos, cajas amarillas, arte callejero y otros; las fichas están escritas aquí. Listas y pistas de PowerPyx, gtadb.net, games.gg, GTA6 Bugs, GTASix, Tech4Gamers, U7BUY, RaidDex, Output Lag y GTA6 Heists. Los saltos, descubrimientos submarinos y tesoros de Kenton sin posición publicada van en un sitio aproximado.</li>
+    <li><strong>Estadísticas de armas:</strong> valores de 0 a 10 de la tienda del juego (daño, precisión, manejo y alcance) de <a href="https://playday.one/2026/11/18/all-weapons-in-gta-6/" target="_blank" rel="noopener">playday.one</a> para los modelos base y de <a href="https://space4games.com/en/games-en/gta-6-unique-weapons-locations-stats/" target="_blank" rel="noopener">Space4Games</a> para algunas armas únicas.</li>
     <li><strong>Fotos de vehículos:</strong> capturas del juego publicadas por <a href="https://gta6gps.com/vehicles" target="_blank" rel="noopener">GTA6 GPS</a>, <a href="https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations" target="_blank" rel="noopener">Push Square</a> (restos de los clásicos de Wyman) y <a href="https://www.gtabase.com/vehicles/gta-6/" target="_blank" rel="noopener">GTABase</a>, reproducidas aquí con su crédito; cada foto enlaza a su página. Los derechos de las imágenes son de sus autores y de Rockstar Games.</li>
     <li><strong>Motor del mapa:</strong> Leaflet 1.9.4 (BSD-2).</li>
   </ul>

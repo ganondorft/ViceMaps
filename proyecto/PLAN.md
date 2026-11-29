@@ -121,3 +121,10 @@ Una página web en español con:
   (`img/vehiculos/CREDITOS.md`); `herramientas/build_vehicle_photos.py` hace el emparejamiento y la descarga.
 - Sin foto: los dos superdeportivos sin modelo identificado (Crimson Palms y el del contenedor de Port Vice City).
 - Solo se publica la versión de GitHub (ViceMaps).
+
+## Estado (29-11-2026, estadísticas de armas)
+- 95 de 104 armas únicas con gráfico en su ficha: daño, precisión, manejo y alcance (0-10, como en la tienda del juego),
+  con una marca en la media de su clase, más cargador, tipo de disparo, calibre y marca.
+- 15 con valores propios (Space4Games); el resto con los de su modelo base (playday.one, 51 modelos), avisado en la ficha.
+- Sin gráfico: cuchillos y bates (cuerpo a cuerpo) y los modelos DRX y SMS-01, sin datos publicados.
+- Datos en `fuentes-datos/armas-estadisticas.json`; `herramientas/build_weapon_stats.py` genera `data/armas-stats.json`.
