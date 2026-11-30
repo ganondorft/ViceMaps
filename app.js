@@ -407,6 +407,16 @@
   });
 
   // ---------- layer list ----------
+  // Layers grouped by what people go looking for; collectibles and businesses keep their own groups.
+  const LAYER_GROUPS = {
+    historia: { box: "lay-historia", keys: ["mision", "escondite", "secreto"] },
+    botin: { box: "lay-botin", keys: ["caja", "puerta", "arma", "ultimate"] },
+    vehiculos: { box: "lay-vehiculos", keys: ["vehiculo", "vehzona"] },
+    col: { box: "colLayers", keys: [] },
+    lugares: { box: "layers", keys: [] },
+  };
+  const groupOf = (k) => (TYPES[k] && TYPES[k].grupo === "col") ? "col"
+    : (Object.keys(LAYER_GROUPS).find((g) => LAYER_GROUPS[g].keys.includes(k)) || "historia");
   function layerRow(k, label, color, count, glyph) {
     const lab = document.createElement("label");
     lab.className = "layer";
@@ -421,22 +431,49 @@
     const counts = {};
     places.forEach((p) => { counts[p.c] = (counts[p.c] || 0) + 1; });
     items.forEach((it) => { if (it.tipo !== "mision" || it.x != null) counts[it.tipo] = (counts[it.tipo] || 0) + 1; });
-    const game = $("gameLayers");
-    game.innerHTML = "";
-    Object.entries(TYPES).forEach(([k, t]) => { if (counts[k] && t.grupo !== "col") game.appendChild(layerRow(k, t.label, t.color, counts[k], t.glyph)); });
-    const col = $("colLayers");
-    col.innerHTML = "";
-    Object.entries(TYPES).forEach(([k, t]) => { if (counts[k] && t.grupo === "col") col.appendChild(layerRow(k, t.label, t.color, counts[k], t.glyph)); });
-    $("colSection").hidden = !col.children.length;
-    const box = $("layers");
-    box.innerHTML = "";
-    Object.entries(CATS).forEach(([k, c]) => { if (counts[k]) box.appendChild(layerRow(k, c.label, c.color, counts[k])); });
+    Object.keys(LAYER_GROUPS).forEach((g) => { $(LAYER_GROUPS[g].box).innerHTML = ""; });
+    Object.entries(TYPES).forEach(([k, t]) => {
+      if (!counts[k]) return;
+      const g = groupOf(k);
+      $(LAYER_GROUPS[g].box).appendChild(layerRow(k, t.label, t.color, counts[k], t.glyph));
+    });
+    $("colSection").hidden = !$("colLayers").children.length;
+    Object.entries(CATS).forEach(([k, c]) => { if (counts[k]) $("layers").appendChild(layerRow(k, c.label, c.color, counts[k])); });
+    updateGroupCounts();
   }
   function setLayer(k, on) {
     if (on) { enabled.add(k); groups[k].addTo(map); } else { enabled.delete(k); map.removeLayer(groups[k]); }
     const cb = $("lyr-" + k); if (cb) cb.checked = on;
-    save(); renderList();
+    save(); renderList(); updateGroupCounts();
   }
+  // Each group shows how many of its layers are on ("3/4").
+  function updateGroupCounts() {
+    Object.entries(LAYER_GROUPS).forEach(([g, def]) => {
+      const keys = [...$(def.box).querySelectorAll("input[id^='lyr-']")].map((i) => i.id.slice(4));
+      const on = keys.filter((k) => enabled.has(k)).length;
+      const el = $("gc-" + g);
+      if (!el) return;
+      el.textContent = on + "/" + keys.length;
+      el.classList.toggle("on", on > 0);
+      el.title = on + " de " + keys.length + " capas visibles";
+    });
+  }
+  document.querySelectorAll("[data-all]").forEach((b) => b.addEventListener("click", () => {
+    const box = $(LAYER_GROUPS[b.dataset.all].box);
+    box.querySelectorAll("input[id^='lyr-']").forEach((i) => setLayer(i.id.slice(4), b.dataset.on === "1"));
+  }));
+  // Remember which groups are open on this device.
+  (function () {
+    let open = {};
+    try { open = JSON.parse(localStorage.getItem("atlas.groups") || "{}") || {}; } catch (e) { open = {}; }
+    document.querySelectorAll("details.grp").forEach((d) => {
+      if (d.dataset.grp in open) d.open = !!open[d.dataset.grp];
+      d.addEventListener("toggle", () => {
+        open[d.dataset.grp] = d.open;
+        try { localStorage.setItem("atlas.groups", JSON.stringify(open)); } catch (e) { /* private mode */ }
+      });
+    });
+  })();
   $("allOn").addEventListener("click", () => Object.keys(CATS).forEach((k) => setLayer(k, true)));
   $("allOff").addEventListener("click", () => Object.keys(CATS).forEach((k) => setLayer(k, false)));
 
@@ -504,7 +541,7 @@
       TYPES[it.tipo].one, it.edicion ? EDITION[it.edicion] : ""].join(" "));
   }
   let listType = "todo";
-  const LIST_TYPES = [["todo", "Todo"], ["col", "Coleccionables"], ["secreto", "Secretos"], ["vehiculo", "Vehículos"], ["arma", "Armas"], ["escondite", "Escondites"],
+  const LIST_TYPES = [["todo", "Todo lo visible"], ["col", "Coleccionables"], ["secreto", "Secretos"], ["vehiculo", "Vehículos"], ["arma", "Armas"], ["escondite", "Escondites"],
     ["caja", "Cajas y puertas"], ["mision", "Misiones"], ["ultimate", "Ultimate"], ["lugares", "Lugares"]];
   function buildListFilters() {
     const box = $("listFilters");
@@ -1030,6 +1067,27 @@
     }
   }
   initDevice();
+
+  // ---------- theme: Claro / Neón ----------
+  const darkMQ = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+  const isNeon = () => {
+    const t = document.documentElement.getAttribute("data-theme");
+    return t === "neon" || t === "dark" || (!t && !!(darkMQ && darkMQ.matches));
+  };
+  function syncThemeButton() {
+    const neon = isNeon();
+    $("themeBtn").setAttribute("aria-pressed", String(neon));
+    $("themeLabel").textContent = neon ? "Neón" : "Claro";
+    $("themeBtn").title = neon ? "Cambiar al tema claro" : "Cambiar al tema neón";
+  }
+  $("themeBtn").addEventListener("click", () => {
+    const next = isNeon() ? "light" : "neon";
+    document.documentElement.setAttribute("data-theme", next);
+    try { localStorage.setItem("atlas.theme", next); } catch (e) { /* private mode */ }
+    syncThemeButton();
+  });
+  if (darkMQ && darkMQ.addEventListener) darkMQ.addEventListener("change", syncThemeButton);
+  syncThemeButton();
 
   // ---------- tabs + sheet ----------
   let currentTab = "capas";
