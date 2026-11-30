@@ -2,8 +2,8 @@
 
 Mapa interactivo de fans de **GTA VI** sobre un mapa comunitario de Leonida.
 
-- **Códigos:** 48 cajas fuertes y puertas, con dónde está la pista de cada una y si las guías no coinciden.
-- **Armas y bandas:** 104 armas únicas con foto y gráfico de estadísticas, agrupadas por tipo, los 39 escondites de bandas y 33 planos esquemáticos de interiores.
+- **Códigos:** 73 cajas fuertes y puertas, con dónde está la pista de cada una y si las guías no coinciden.
+- **Armas y bandas:** 112 armas únicas con foto y gráfico de estadísticas, agrupadas por tipo, los 39 escondites de bandas y 33 planos esquemáticos de interiores.
 - **Misiones:** 91 de historia más opcionales y contactos, con selector de capítulo (filtra la lista y el mapa) y modo anti-spoilers.
 - **Vehículos especiales:** con foto en 261 de los 263; coches raros y destacados, restos del encargo de Wyman (Ultimate), lista de Randy y encargos de Moses.
 - **Secretos y easter eggs** con su ubicación y cómo verlos.
@@ -16,6 +16,9 @@ Mapa interactivo de fans de **GTA VI** sobre un mapa comunitario de Leonida.
 - **Copias de seguridad:** exportar e importar el progreso.
 
 Es una página estática, sin compilación: `index.html`, `app.js`, `data/` y `tiles/`.
+
+**Pendientes:** `PENDIENTES.md` registra lo que falta (posiciones, coleccionables, fotos, códigos dudosos) y dónde
+buscarlo; se regenera con `proyecto/herramientas/pendientes.py`.
 
 ## Créditos y licencias
 

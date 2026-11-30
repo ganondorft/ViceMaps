@@ -119,6 +119,8 @@ pdir = os.path.join(out, "proyecto")
 os.makedirs(pdir)
 shutil.copy(os.path.join(proj, "index.html"), os.path.join(pdir, "index.fragment.html"))
 shutil.copy(os.path.join(proj, "PLAN.md"), os.path.join(pdir, "PLAN.md"))
+if os.path.exists(os.path.join(proj, "PENDIENTES.md")):
+    shutil.copy(os.path.join(proj, "PENDIENTES.md"), os.path.join(out, "PENDIENTES.md"))
 for d in ("investigacion", "fuentes-datos", "herramientas"):
     shutil.copytree(os.path.join(proj, d), os.path.join(pdir, d), ignore=shutil.ignore_patterns("__pycache__"))
 print("site built", version)

@@ -108,3 +108,12 @@ crédito y enlace a su página; los derechos son de GTABase y de Rockstar Games.
 | spangled-vatra.webp | https://www.gtabase.com/images/gta-6/weapons/spangled-vatra.jpg | https://www.gtabase.com/gta-6/weapons/spangled-vatra |
 | duval-signature-es9.webp | https://www.gtabase.com/images/gta-6/weapons/duval-signature-es9-2.jpg | https://www.gtabase.com/gta-6/weapons/duval-signature-es9 |
 | caminos-signature-k17.webp | https://www.gtabase.com/images/gta-6/weapons/caminos-signature-k17.jpg | https://www.gtabase.com/gta-6/weapons/caminos-signature-k17 |
+| morgan-revolver.webp | https://www.gtabase.com/images/gta-6/weapons/morgan-revolver.jpg | https://www.gtabase.com/weapons/gta-6/morgan-revolver |
+| nightmare-kz-59.webp | https://www.gtabase.com/images/gta-6/weapons/nightmare-kz-59.jpg | https://www.gtabase.com/gta-6/weapons/nightmare-kz-59 |
+| basher-gorse-425.webp | https://www.gtabase.com/images/gta-6/weapons/basher-gorse-425.jpg | https://www.gtabase.com/gta-6/weapons/basher-gorse-425 |
+| shack-attack-w-14.webp | https://www.gtabase.com/images/gta-6/weapons/shack-attack-w-14.jpg | https://www.gtabase.com/gta-6/weapons/shack-attack-w-14 |
+| island-poacher-ff-50.webp | https://www.gtabase.com/images/gta-6/weapons/island-poacher-ff-50.jpg | https://www.gtabase.com/gta-6/weapons/island-poacher-ff-50 |
+| gun-nut-sms-01.webp | https://www.gtabase.com/images/gta-6/weapons/gun-nut-sms-01.jpg | https://www.gtabase.com/gta-6/weapons/gun-nut-sms-01 |
+| ejs-k17.webp | https://www.gtabase.com/images/gta-6/weapons/ejs-k17.jpg | https://www.gtabase.com/gta-6/weapons/ejs-k17 |
+| convict-kalinga-50.webp | https://www.gtabase.com/images/gta-6/weapons/convict-kalinga-50.jpg | https://www.gtabase.com/gta-6/weapons/convict-kalinga-50 |
+| donnies-knife.webp | https://www.gtabase.com/images/gta-6/weapons/donnies-knife.jpg | https://www.gtabase.com/gta-6/weapons/donnies-knife |

@@ -21,6 +21,9 @@ from collections import defaultdict
 lm_path, src, out = sys.argv[1:4]
 landmarks = json.load(open(lm_path))
 anchors = json.load(open(os.path.join(src, "anclas.json")))
+# Exact game positions matched by hand to items placed only roughly (GTA6 GPS lists); a gtadb building wins.
+exact_path = os.path.join(src, "posiciones-exactas.json")
+EXACT = {k: v["pos"] for k, v in json.load(open(exact_path)).items()} if os.path.exists(exact_path) else {}
 
 by_zone = defaultdict(list)
 for lid, l in landmarks.items():
@@ -58,6 +61,10 @@ for fname in ORDER:
     if not os.path.exists(path):
         continue
     items = json.load(open(path))
+    for it in items:
+        if it["id"] in EXACT and not (it.get("lugar") in landmarks and landmarks[it["lugar"]][1]):
+            it["posExacta"] = EXACT[it["id"]]
+            it.pop("junto", None)
     shared = defaultdict(list)
     beside = defaultdict(list)
     deferred = [it for it in items if it.get("junto")]
@@ -83,12 +90,12 @@ for fname in ORDER:
             continue
         it["x"], it["y"] = round(pos[0], 1), round(pos[1], 1)
         it["prec"] = prec
-        if prec not in ("edificio", "punto"):
+        if prec != "edificio":
             shared[(it["x"], it["y"])].append(it)
     for (x, y), group in shared.items():
         if len(group) < 2:
             continue
-        r = 40 + 16 * len(group)
+        r = (14 + 4 * len(group)) if group[0]["prec"] == "punto" else (40 + 16 * len(group))
         for i, it in enumerate(group):
             a = 2 * math.pi * i / len(group)
             it["x"] = round(x + r * math.cos(a), 1)

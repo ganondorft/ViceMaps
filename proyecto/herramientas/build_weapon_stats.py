@@ -35,7 +35,7 @@ KEYS = [
     ("Vero", "Girardi Verro"), ("M306 TMR", "Hillinger M306 TMR"), ("DSG", "Deever Tech DSG"),
     ("Super400", "Girardi Super400"), ("FRA", "ADB FRA"), ("Mediator", "Hawk & Little Mediator"),
     ("Longshot", "Mason & Keen Longshot"), ("AZ1200", "Girardi AZ1200"), ("Hind", "Kozlov Hind"),
-    ("Morgan", "Hawk & Little Morgan"),
+    ("Morgan", "Hawk & Little Morgan"), ("W-14", "Wortham W-14"), ("FF-50", "Fairview FF-50"),
 ]
 MACHINE_PISTOL = "Pistola ametralladora"
 NOTES = {
@@ -92,7 +92,7 @@ for it in weapons:
                 im = im.resize((640, round(im.height * 640 / im.width)), Image.LANCZOS)
             im.save(local, "WEBP", quality=82)
             os.remove(tmp)
-        page = "https://www.gtabase.com/gta-6/weapons/" + gb["slug"]
+        page = gb.get("page") or "https://www.gtabase.com/gta-6/weapons/" + gb["slug"]
         photos[iid] = {"u": "img/armas/" + base, "p": page, "t": "exacta", "f": "GTABase", "src": gb["img"]}
         credits.append("| %s | %s | %s |" % (base, gb["img"], page))
 

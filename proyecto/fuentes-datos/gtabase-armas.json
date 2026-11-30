@@ -998,5 +998,91 @@
 8.8,
 3.0
 ]
+},
+"arma-nightmare-kz59": {
+"slug": "nightmare-kz-59",
+"img": "https://www.gtabase.com/images/gta-6/weapons/nightmare-kz-59.jpg",
+"stats": [
+5.4,
+6.3,
+4.8,
+5.9
+]
+},
+"arma-basher-gorse": {
+"slug": "basher-gorse-425",
+"img": "https://www.gtabase.com/images/gta-6/weapons/basher-gorse-425.jpg",
+"stats": [
+7.5,
+4.1,
+5.9,
+2.0
+]
+},
+"arma-shack-attack-w14": {
+"slug": "shack-attack-w-14",
+"img": "https://www.gtabase.com/images/gta-6/weapons/shack-attack-w-14.jpg",
+"stats": [
+5.8,
+7.2,
+5.5,
+6.8
+]
+},
+"arma-island-poacher-ff50": {
+"slug": "island-poacher-ff-50",
+"img": "https://www.gtabase.com/images/gta-6/weapons/island-poacher-ff-50.jpg",
+"stats": [
+8.5,
+9.0,
+1.4,
+8.5
+]
+},
+"arma-gun-nut-sms01": {
+"slug": "gun-nut-sms-01",
+"img": "https://www.gtabase.com/images/gta-6/weapons/gun-nut-sms-01.jpg",
+"stats": [
+6.8,
+9.4,
+1.9,
+9.2
+]
+},
+"arma-ej-k17": {
+"slug": "ejs-k17",
+"img": "https://www.gtabase.com/images/gta-6/weapons/ejs-k17.jpg",
+"stats": [
+4.0,
+4.5,
+8.5,
+3.8
+]
+},
+"arma-convict-kalinga": {
+"slug": "convict-kalinga-50",
+"img": "https://www.gtabase.com/images/gta-6/weapons/convict-kalinga-50.jpg",
+"stats": [
+7.0,
+4.2,
+7.4,
+5.0
+]
+},
+"arma-donnie-knife": {
+"slug": "donnies-knife",
+"img": "https://www.gtabase.com/images/gta-6/weapons/donnies-knife.jpg",
+"stats": null
+},
+"arma-hawk-little-morgan": {
+"slug": "morgan-revolver",
+"img": "https://www.gtabase.com/images/gta-6/weapons/morgan-revolver.jpg",
+"stats": [
+5.7,
+5.4,
+7.8,
+6.0
+],
+"page": "https://www.gtabase.com/weapons/gta-6/morgan-revolver"
 }
 }

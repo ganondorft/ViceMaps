@@ -138,3 +138,10 @@ Una página web en español con:
   miniaturas de las fotos propias.
 - Sin foto: cajas amarillas (38), vallas de Peewees (4) y el salto Water Frog River.
 - `herramientas/build_collectible_photos.py` descarga y asigna (`img/coleccionables/`, `data/fotos-coleccionables.json`).
+
+## Estado (30-11-2026, revisión de pendientes)
+- Registro de lo que falta en `PENDIENTES.md` (se regenera con `herramientas/pendientes.py PROYECTO "fecha" "nota"`).
+- Posiciones exactas de GTA6 GPS para 273 elementos ya existentes (`fuentes-datos/posiciones-exactas.json`, aplicado por
+  resolve.py salvo si hay edificio de gtadb): armas, cajas, escondites, secretos, misiones, vehículos y saltos.
+- Nuevos: 8 armas únicas (con foto y estadísticas de GTABase) y 19 cajas fuertes; foto y estadísticas del revólver Morgan.
+- Las listas de coleccionables de GTA6 GPS no habían cambiado respecto al 29-11.

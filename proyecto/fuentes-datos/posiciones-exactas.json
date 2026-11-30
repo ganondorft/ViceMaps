@@ -1,0 +1,2046 @@
+{
+"ee-pennywise": {
+"pos": [
+1281.0,
+594.0
+],
+"gps": "Clown in the hotel elevator"
+},
+"ee-egg-tower": {
+"pos": [
+-2527.0,
+-2344.0
+],
+"gps": "Easter Egg Tower (Bluegrass Radio Mast)"
+},
+"ee-spongebob": {
+"pos": [
+-2420.0,
+-2681.0
+],
+"gps": "SpongeBob Easter egg"
+},
+"ee-jason-house": {
+"pos": [
+-2353.0,
+-5547.0
+],
+"gps": "Michael's boat"
+},
+"ee-ufo": {
+"pos": [
+-5624.0,
+3600.0
+],
+"gps": "Alien Easter egg 1: the UFO"
+},
+"ee-giant-crab": {
+"pos": [
+-3955.0,
+-4097.0
+],
+"gps": "Crab experiment house"
+},
+"ee-mario": {
+"pos": [
+-4058.0,
+7422.0
+],
+"gps": "Mario Easter egg"
+},
+"ee-pet-cemetery": {
+"pos": [
+-5768.0,
+6706.0
+],
+"gps": "Pet cemetery easter egg (1 of 2)"
+},
+"ee-pentagram": {
+"pos": [
+-6622.0,
+481.0
+],
+"gps": "Occult ritual"
+},
+"ee-sos-island": {
+"pos": [
+-7276.0,
+-3931.0
+],
+"gps": "Island with an SOS sign"
+},
+"ee-kraken": {
+"pos": [
+988.0,
+-2720.0
+],
+"gps": "The Kraken"
+},
+"ee-arthur-hat": {
+"pos": [
+-6513.0,
+2956.0
+],
+"gps": "Arthur Morgan's hat"
+},
+"ee-tiny-arthur": {
+"pos": [
+-284.0,
+3749.0
+],
+"gps": "Arthur puppet on a dog"
+},
+"ee-belville-game": {
+"pos": [
+-1505.0,
+2987.0
+],
+"gps": "The Truman Show garage"
+},
+"ee-brainwash": {
+"pos": [
+140.0,
+5300.0
+],
+"gps": "President's bunker"
+},
+"ee-lucia-gun": {
+"pos": [
+-1310.0,
+441.0
+],
+"gps": "Unique Weapon Variant near Payday Loans Store (Little Cuba)"
+},
+"ee-four-horsemen": {
+"pos": [
+-1872.0,
+7029.0
+],
+"gps": "Unique Weapon Variant, Millport"
+},
+"caja-black-eagle": {
+"pos": [
+-2617.0,
+1384.0
+],
+"gps": "Safe near Black Eagle"
+},
+"puerta-black-eagle": {
+"pos": [
+-2617.0,
+1384.0
+],
+"gps": "Safe near Black Eagle"
+},
+"caja-lavanderia": {
+"pos": [
+-2048.0,
+3794.0
+],
+"gps": "Safe near The Thirsty Wolf"
+},
+"caja-belpoint": {
+"pos": [
+-8385.0,
+-355.0
+],
+"gps": "Safe, Capri"
+},
+"caja-bunker-presidente": {
+"pos": [
+161.0,
+5279.0
+],
+"gps": "Safe, Waning Sands"
+},
+"puerta-bunker-presidente": {
+"pos": [
+140.0,
+5300.0
+],
+"gps": "President's bunker"
+},
+"puerta-bunker-escotilla": {
+"pos": [
+140.0,
+5300.0
+],
+"gps": "President's bunker"
+},
+"puerta-bunker-lavado": {
+"pos": [
+140.0,
+5300.0
+],
+"gps": "President's bunker"
+},
+"caja-firewatch": {
+"pos": [
+-4266.0,
+6561.0
+],
+"gps": "Magazine, Lummox County"
+},
+"puerta-four-horsemen": {
+"pos": [
+-1872.0,
+7029.0
+],
+"gps": "Unique Weapon Variant, Millport"
+},
+"esc-m7-compound": {
+"pos": [
+-2481.0,
+-3408.0
+],
+"gps": "Gang Operation near Valentin's Cuban Cuisine"
+},
+"esc-watson-safehouse": {
+"pos": [
+-4572.0,
+-2940.0
+],
+"gps": "Watson Bay safehouse"
+},
+"esc-hog-stars": {
+"pos": [
+-2771.0,
+4058.0
+],
+"gps": "Gang Operation near Rib It Up"
+},
+"esc-irons": {
+"pos": [
+-3039.0,
+3956.0
+],
+"gps": "Gang Operation near Home Bar"
+},
+"esc-sound4sound": {
+"pos": [
+-397.0,
+1921.0
+],
+"gps": "Gang Operation near Electric Fang Tattoo [Ultimate Edition]"
+},
+"esc-laperle-trap": {
+"pos": [
+-791.0,
+1708.0
+],
+"gps": "Gang Operation near La Perle Fire Station"
+},
+"esc-sneaker-trade": {
+"pos": [
+-1002.0,
+1488.0
+],
+"gps": "Gang Operation near Drip Drops"
+},
+"esc-parlor": {
+"pos": [
+-1338.0,
+698.0
+],
+"gps": "Gang Operation near Vice City Gun & Pawn"
+},
+"esc-southside-trap": {
+"pos": [
+-1723.0,
+-2158.0
+],
+"gps": "Gang Operation near Xero Car Wash (Southside)"
+},
+"esc-mill-station": {
+"pos": [
+-4949.0,
+-2546.0
+],
+"gps": "Gang Operation, Watson Bay"
+},
+"esc-industrial-weed": {
+"pos": [
+-5343.0,
+-1169.0
+],
+"gps": "Gang Operation near Gator Shack"
+},
+"esc-ocean-beach-lab": {
+"pos": [
+1810.0,
+605.0
+],
+"gps": "Ocean Beach lab"
+},
+"esc-vespucci-mansion": {
+"pos": [
+489.0,
+1212.0
+],
+"gps": "Gang Operation, Vice-Dale County"
+},
+"esc-carter-mining": {
+"pos": [
+-3882.0,
+8598.0
+],
+"gps": "Gang Operation, Lummox County"
+},
+"m02": {
+"pos": [
+-1752.0,
+-4396.0
+],
+"gps": "Gone Fishing"
+},
+"m03": {
+"pos": [
+-2140.0,
+-5538.0
+],
+"gps": "Gear Up"
+},
+"m04": {
+"pos": [
+-3083.0,
+-6604.0
+],
+"gps": "Just a Scratch"
+},
+"m06": {
+"pos": [
+-1479.0,
+-4738.0
+],
+"gps": "Unwanted Attention"
+},
+"m09": {
+"pos": [
+-2052.0,
+-5716.0
+],
+"gps": "Island Dreams"
+},
+"m10": {
+"pos": [
+-2364.0,
+-5530.0
+],
+"gps": "Feng Shui"
+},
+"m13": {
+"pos": [
+-3293.0,
+-3567.0
+],
+"gps": "Clean Up After Donnie"
+},
+"m14": {
+"pos": [
+-2537.0,
+-5863.0
+],
+"gps": "Down to Earth"
+},
+"m15": {
+"pos": [
+-6377.0,
+-6433.0
+],
+"gps": "Clear Skies"
+},
+"m20": {
+"pos": [
+-3411.0,
+-6819.0
+],
+"gps": "Tourist Trap"
+},
+"m24": {
+"pos": [
+-5059.0,
+3656.0
+],
+"gps": "Ambulance Chaser"
+},
+"o-shirley-rum": {
+"pos": [
+-2302.0,
+-5543.0
+],
+"gps": "Get Shirley's Rum"
+},
+"o-shirley-scooter": {
+"pos": [
+-2292.0,
+-5472.0
+],
+"gps": "Side Mission"
+},
+"veh-wyman-t1": {
+"pos": [
+-6508.0,
+3759.0
+],
+"gps": "Wyman's Transgressor 1"
+},
+"veh-wyman-t2": {
+"pos": [
+-6428.0,
+4355.0
+],
+"gps": "Wyman's Transgressor 2"
+},
+"veh-wyman-t3": {
+"pos": [
+-6427.0,
+2712.0
+],
+"gps": "Wyman's Transgressor 3"
+},
+"veh-wyman-r1": {
+"pos": [
+-2798.0,
+-6208.0
+],
+"gps": "Wyman's Riata 1"
+},
+"veh-wyman-r2": {
+"pos": [
+-6296.0,
+-6395.0
+],
+"gps": "Wyman's Riata 2"
+},
+"veh-wyman-r3": {
+"pos": [
+-2587.0,
+-4513.0
+],
+"gps": "Wyman's Riata 3"
+},
+"veh-wyman-m1": {
+"pos": [
+-4973.0,
+2398.0
+],
+"gps": "Wyman's car (Mamba)"
+},
+"veh-wyman-m2": {
+"pos": [
+-3877.0,
+4665.0
+],
+"gps": "Wyman's Mamba (Thrillbilly Mud Club)"
+},
+"veh-wyman-m3": {
+"pos": [
+-2629.0,
+4094.0
+],
+"gps": "Wyman's Mamba (Ambrosia)"
+},
+"veh-wyman-m4": {
+"pos": [
+-3403.0,
+8357.0
+],
+"gps": "Wyman's Mamba (north Moreau)"
+},
+"veh-wyman-k1": {
+"pos": [
+-1429.0,
+-551.0
+],
+"gps": "Wyman's Kit Car (Salton)"
+},
+"veh-wyman-k2": {
+"pos": [
+831.0,
+1383.0
+],
+"gps": "Wyman's Kit Car (Casanova Island)"
+},
+"veh-wyman-k3": {
+"pos": [
+-7753.0,
+3194.0
+],
+"gps": "Wyman's Kit Car (Wild Hog Point)"
+},
+"veh-wyman-k4": {
+"pos": [
+-4955.0,
+-3436.0
+],
+"gps": "Wyman's Kit Car (Watson Bay)"
+},
+"veh-wyman-k5": {
+"pos": [
+-7435.0,
+597.0
+],
+"gps": "Wyman's Kit Car (Capri)"
+},
+"veh-randy-windsor-drop": {
+"pos": [
+-411.0,
+1940.0
+],
+"gps": "Buckingham Windsor Drop"
+},
+"veh-hellfire-wrapped": {
+"pos": [
+-2788.0,
+4072.0
+],
+"gps": "Bravado Gauntlet Hellfire"
+},
+"veh-thrax-boone": {
+"pos": [
+-3064.0,
+-3525.0
+],
+"gps": "Truffade Thrax"
+},
+"arma-donnie-38": {
+"pos": [
+-2665.0,
+-6047.0
+],
+"gps": "Donnie's H&L .38"
+},
+"arma-backdoor-hobo": {
+"pos": [
+-1119.0,
+1327.0
+],
+"gps": "Backdoor Hobo"
+},
+"arma-swamp-bait-akulus": {
+"pos": [
+-3571.0,
+-4081.0
+],
+"gps": "Cruel Huntsman's SM-69 & Swamp Bait Akulus"
+},
+"arma-guardian-es18": {
+"pos": [
+-1423.0,
+180.0
+],
+"gps": "The Guardian ES18"
+},
+"arma-grx-556": {
+"pos": [
+-2324.0,
+699.0
+],
+"gps": "GRX 556"
+},
+"arma-couch-potato": {
+"pos": [
+-6468.0,
+3683.0
+],
+"gps": "Couch Potato Mustang .357"
+},
+"arma-kingfishers-w22": {
+"pos": [
+-4506.0,
+-4434.0
+],
+"gps": "Kingfishers W-22"
+},
+"arma-ride-free": {
+"pos": [
+-2013.0,
+3926.0
+],
+"gps": "Ride Free H&L .38"
+},
+"arma-gutterball": {
+"pos": [
+-6377.0,
+3227.0
+],
+"gps": "Gutterball Moreland 850"
+},
+"arma-scrapper-vf5c": {
+"pos": [
+-6868.0,
+3966.0
+],
+"gps": "Scrapper VF5C"
+},
+"arma-crabshack-vf5": {
+"pos": [
+-4001.0,
+-4130.0
+],
+"gps": "Crabshack VF5"
+},
+"arma-kingfishers-akulus": {
+"pos": [
+-3491.0,
+-4513.0
+],
+"gps": "Kingfishers Akulus"
+},
+"arma-honky-tonk": {
+"pos": [
+-1788.0,
+-2457.0
+],
+"gps": "Honky Tonk Mustang .357"
+},
+"arma-iron-oak-wcr1": {
+"pos": [
+-263.0,
+1850.0
+],
+"gps": "Iron & Oak WCR1"
+},
+"arma-lyle-38": {
+"pos": [
+-4005.0,
+8316.0
+],
+"gps": "Lyle's H&L .38"
+},
+"arma-assassin-nipper": {
+"pos": [
+-5547.0,
+-6706.0
+],
+"gps": "Assassin Nipper .38"
+},
+"arma-smuggler-gorse": {
+"pos": [
+-6116.0,
+-5883.0
+],
+"gps": "Smuggler Gorse 425"
+},
+"arma-conspiracist-type9": {
+"pos": [
+-2399.0,
+1180.0
+],
+"gps": "Conspiracist Type 9"
+},
+"arma-turnt-nipper": {
+"pos": [
+-7333.0,
+-686.0
+],
+"gps": "Turnt Nipper .38"
+},
+"arma-hunter-laird": {
+"pos": [
+-4610.0,
+-3691.0
+],
+"gps": "Hunter's Laird 350"
+},
+"arma-drug-mule-kz59": {
+"pos": [
+-7398.0,
+-5330.0
+],
+"gps": "Drug Mule KZ-59"
+},
+"arma-deadringer-1992": {
+"pos": [
+-2201.0,
+7975.0
+],
+"gps": "Money Bag 1922 & Deadringer 1922"
+},
+"arma-cockroach-556": {
+"pos": [
+-960.0,
+-939.0
+],
+"gps": "Cockroach Xtreme 556"
+},
+"arma-soldier-knife": {
+"pos": [
+-6638.0,
+-1714.0
+],
+"gps": "Soldier's Combat Knife"
+},
+"arma-martha-1992": {
+"pos": [
+-3548.0,
+8159.0
+],
+"gps": "Martha's 1922"
+},
+"arma-cold-war-556": {
+"pos": [
+-5711.0,
+-1618.0
+],
+"gps": "Cold War 556"
+},
+"arma-unpacked-comshot": {
+"pos": [
+-2849.0,
+-6240.0
+],
+"gps": "Unpacked Comshot 12"
+},
+"arma-hellspawn-comshot": {
+"pos": [
+-6349.0,
+4378.0
+],
+"gps": "Hellspawn Comshot 12"
+},
+"arma-redneck-w22": {
+"pos": [
+-3815.0,
+7470.0
+],
+"gps": "Redneck W-22"
+},
+"arma-twin-laird": {
+"pos": [
+-2617.0,
+6802.0
+],
+"gps": "Twin's Laird 350"
+},
+"arma-mercenary-lmg6": {
+"pos": [
+969.0,
+-216.0
+],
+"gps": "Mercenary LMG 6"
+},
+"arma-iaa-sms01": {
+"pos": [
+1467.0,
+2648.0
+],
+"gps": "IAA SMS-01"
+},
+"arma-kingfishers-laird": {
+"pos": [
+-3000.0,
+-4122.0
+],
+"gps": "Kingfishers Laird 350"
+},
+"arma-kingpin-heathen": {
+"pos": [
+481.0,
+1212.0
+],
+"gps": "Kingpin Heathen"
+},
+"arma-final-chapter-shortstraw": {
+"pos": [
+-2774.0,
+4084.0
+],
+"gps": "Final Chapter Shortstraw"
+},
+"arma-chromium-w10": {
+"pos": [
+-787.0,
+1716.0
+],
+"gps": "Chromium W-10"
+},
+"arma-throttler-vero": {
+"pos": [
+-1194.0,
+3748.0
+],
+"gps": "Throttler Verro"
+},
+"arma-black-eagle-m306": {
+"pos": [
+-2625.0,
+1368.0
+],
+"gps": "Black Eagle Import M306 TMR"
+},
+"arma-russo-1922": {
+"pos": [
+161.0,
+5284.0
+],
+"gps": "Russo's 1922"
+},
+"arma-clunker-556": {
+"pos": [
+-6527.0,
+4327.0
+],
+"gps": "Clunker 556"
+},
+"arma-polilla-vfg1": {
+"pos": [
+-4580.0,
+-2934.0
+],
+"gps": "La Polilla Negra VF-G1"
+},
+"arma-polilla-kz59": {
+"pos": [
+-5399.0,
+-3124.0
+],
+"gps": "La Polilla Negra KZ-59"
+},
+"arma-marabunta-kz59": {
+"pos": [
+-2499.0,
+-3356.0
+],
+"gps": "Marabunta Grande KZ-59"
+},
+"arma-san4san-kz59": {
+"pos": [
+-1257.0,
+1201.0
+],
+"gps": "San4San KZ-59"
+},
+"arma-zodiac-nipper": {
+"pos": [
+1820.0,
+605.0
+],
+"gps": "Zodiac Nipper .38"
+},
+"arma-quarter-mile-es9": {
+"pos": [
+117.0,
+359.0
+],
+"gps": "Quarter Mile ES9"
+},
+"arma-ptt-k17": {
+"pos": [
+-1691.0,
+-1976.0
+],
+"gps": "PTT Youngin$ K17"
+},
+"arma-san4san-k17": {
+"pos": [
+-391.0,
+1908.0
+],
+"gps": "San4San K17"
+},
+"arma-marabunta-type9": {
+"pos": [
+-1347.0,
+7125.0
+],
+"gps": "Marabunta Grande Type 9"
+},
+"arma-eris-fresh-dsg": {
+"pos": [
+-1691.0,
+-1816.0
+],
+"gps": "Eris Fresh DSG"
+},
+"arma-chronic-vatra": {
+"pos": [
+-5318.0,
+-1183.0
+],
+"gps": "Chronic Vatra"
+},
+"arma-guardia-vf5": {
+"pos": [
+-1539.0,
+589.0
+],
+"gps": "Guardia Brothers VF5"
+},
+"arma-san4san-gorse": {
+"pos": [
+-1334.0,
+706.0
+],
+"gps": "San4San Gorse 425"
+},
+"arma-hostile-super400": {
+"pos": [
+-4952.0,
+-2557.0
+],
+"gps": "Hostile Super400"
+},
+"arma-kolt-556": {
+"pos": [
+-6347.0,
+4318.0
+],
+"gps": "Kolt & Associates 556"
+},
+"arma-guardia-fra": {
+"pos": [
+-1134.0,
+382.0
+],
+"gps": "Guardia Brothers FRA"
+},
+"arma-watcher-pro": {
+"pos": [
+-1910.0,
+2814.0
+],
+"gps": "Watcher Pro Moreland 850"
+},
+"arma-mossy-mediator": {
+"pos": [
+-6414.0,
+-6343.0
+],
+"gps": "Mossy Mediator"
+},
+"arma-fincredible-laird": {
+"pos": [
+-4848.0,
+-3365.0
+],
+"gps": "Fincredible Laird 350"
+},
+"arma-nite-raptor": {
+"pos": [
+-2561.0,
+1378.0
+],
+"gps": "Nite Raptor K17"
+},
+"arma-silver-1992": {
+"pos": [
+-2353.0,
+-3389.0
+],
+"gps": "The Silver 1922"
+},
+"arma-darknite-drifter": {
+"pos": [
+-6754.0,
+4032.0
+],
+"gps": "Darknite Drifter"
+},
+"arma-woodhatch-longshot": {
+"pos": [
+-6763.0,
+-79.0
+],
+"gps": "Woodhatch Longshot"
+},
+"arma-star-spangled-556": {
+"pos": [
+-1788.0,
+-2470.0
+],
+"gps": "Star Spangled 556"
+},
+"arma-dazzler": {
+"pos": [
+-273.0,
+1835.0
+],
+"gps": "Dazzler DW-9"
+},
+"arma-firebreak-sm69": {
+"pos": [
+-3147.0,
+6983.0
+],
+"gps": "Firebreak SM-69"
+},
+"arma-rogue-alpha": {
+"pos": [
+-651.0,
+226.0
+],
+"gps": "Rogue Alpha DRX"
+},
+"arma-nitepower": {
+"pos": [
+-2584.0,
+1369.0
+],
+"gps": "Nitepower AZ1200"
+},
+"arma-vc-heathen": {
+"pos": [
+1680.0,
+1377.0
+],
+"gps": "Vice City Heathen"
+},
+"arma-bruiser": {
+"pos": [
+-1247.0,
+651.0
+],
+"gps": "Bruiser Super400"
+},
+"arma-little-cuba-hind": {
+"pos": [
+-1228.0,
+149.0
+],
+"gps": "Little Cuba Hind"
+},
+"arma-ammu-sandstorm": {
+"pos": [
+-2353.0,
+-3404.0
+],
+"gps": "Sand Storm ES9"
+},
+"arma-ammu-moneymaker": {
+"pos": [
+-1170.0,
+-1192.0
+],
+"gps": "Moneymaker W-10"
+},
+"arma-ammu-neon-sunset": {
+"pos": [
+-1366.0,
+-602.0
+],
+"gps": "Neon Sunset Type 9"
+},
+"arma-ammu-spangled-vatra": {
+"pos": [
+-1721.0,
+424.0
+],
+"gps": "Spangled Vatra"
+},
+"arma-marabunta-hobo": {
+"pos": [
+-2507.0,
+-3617.0
+],
+"gps": "Marabunta Grande Hobo"
+},
+"arma-jack-sheep": {
+"pos": [
+-3290.0,
+4245.0
+],
+"gps": "Jack Sheepe H&L .38"
+},
+"arma-brontasaurus-bat": {
+"pos": [
+-4452.0,
+3899.0
+],
+"gps": "Buntosaurus Bat"
+},
+"arma-nipper-mahi": {
+"pos": [
+-2140.0,
+-5540.0
+],
+"gps": "Mahi Nipper .38"
+},
+"arma-vatra-kolt": {
+"pos": [
+-6501.0,
+3556.0
+],
+"gps": "Kolt & Associates Vatra"
+},
+"arma-kvga12-final": {
+"pos": [
+-3016.0,
+3955.0
+],
+"gps": "Final Chapter KVGA-12"
+},
+"arma-black-eagle-kalinga": {
+"pos": [
+-2610.0,
+1385.0
+],
+"gps": "Black Eagle Import Kalinga .50"
+},
+"arma-nightmare-kz59": {
+"pos": [
+-5959.0,
+4522.0
+],
+"gps": "Nightmare KZ-59"
+},
+"arma-basher-gorse": {
+"pos": [
+-6340.0,
+3374.0
+],
+"gps": "Basher Gorse 425"
+},
+"arma-shack-attack-w14": {
+"pos": [
+-5565.0,
+-1448.0
+],
+"gps": "Shack Attack W-14"
+},
+"arma-island-poacher-ff50": {
+"pos": [
+-2633.0,
+8757.0
+],
+"gps": "Island Poacher FF-50"
+},
+"arma-gun-nut-sms01": {
+"pos": [
+-2771.0,
+-6494.0
+],
+"gps": "Gun Nut SMS-01"
+},
+"arma-ej-k17": {
+"pos": [
+-4764.0,
+4901.0
+],
+"gps": "EJ's K17"
+},
+"arma-convict-kalinga": {
+"pos": [
+-4974.0,
+2087.0
+],
+"gps": "Convict Kalinga .50"
+},
+"arma-donnie-knife": {
+"pos": [
+-5144.0,
+-1810.0
+],
+"gps": "Donnie's Knife"
+},
+"veh-caracara-june": {
+"pos": [
+-6477.0,
+3562.0
+],
+"gps": "place page"
+},
+"veh-dominator-firebug": {
+"pos": [
+-6843.0,
+3972.0
+],
+"gps": "place page"
+},
+"veh-caracara-smuggler": {
+"pos": [
+-6562.0,
+4286.0
+],
+"gps": "place page"
+},
+"veh-teniente-manana": {
+"pos": [
+-2487.0,
+-3412.0
+],
+"gps": "place page"
+},
+"veh-buccaneer-verdant": {
+"pos": [
+-1378.0,
+7123.0
+],
+"gps": "place page"
+},
+"veh-kamacho-palmer": {
+"pos": [
+-4585.0,
+-2940.0
+],
+"gps": "place page"
+},
+"veh-kamacho-watson": {
+"pos": [
+-4585.0,
+-2940.0
+],
+"gps": "place page"
+},
+"veh-bobber-zombie": {
+"pos": [
+-1184.0,
+3741.0
+],
+"gps": "place page"
+},
+"veh-avarus-monarch": {
+"pos": [
+-2030.0,
+3930.0
+],
+"gps": "place page"
+},
+"veh-gauntlet-devils-rope": {
+"pos": [
+-2775.0,
+4076.0
+],
+"gps": "place page"
+},
+"veh-windsor-bourbon": {
+"pos": [
+-410.0,
+1930.0
+],
+"gps": "place page"
+},
+"veh-toros-charred": {
+"pos": [
+-764.0,
+1708.0
+],
+"gps": "place page"
+},
+"veh-tulip-pink-gin": {
+"pos": [
+-1270.0,
+1207.0
+],
+"gps": "place page"
+},
+"veh-chino-cherry": {
+"pos": [
+-1390.0,
+161.0
+],
+"gps": "place page"
+},
+"veh-schafter-nightlight": {
+"pos": [
+-1124.0,
+415.0
+],
+"gps": "place page"
+},
+"veh-sandking-cultivator": {
+"pos": [
+-5365.0,
+-1141.0
+],
+"gps": "place page"
+},
+"veh-phoenix-bloodbath": {
+"pos": [
+-1430.0,
+-1338.0
+],
+"gps": "place page"
+},
+"veh-kamacho-gunrunner": {
+"pos": [
+-2314.0,
+678.0
+],
+"gps": "place page"
+},
+"veh-emerus-purple": {
+"pos": [
+93.0,
+369.0
+],
+"gps": "place page"
+},
+"veh-emerus-ruby": {
+"pos": [
+503.0,
+1216.0
+],
+"gps": "place page"
+},
+"veh-thrax-node": {
+"pos": [
+820.0,
+427.0
+],
+"gps": "place page"
+},
+"veh-tempesta-gold-rush": {
+"pos": [
+1525.0,
+2624.0
+],
+"gps": "place page"
+},
+"veh-toros-lustrous": {
+"pos": [
+888.0,
+1289.0
+],
+"gps": "place page"
+},
+"veh-tempesta-valiant": {
+"pos": [
+1827.0,
+1483.0
+],
+"gps": "place page"
+},
+"veh-furia-big-cat": {
+"pos": [
+891.0,
+641.0
+],
+"gps": "place page"
+},
+"veh-rsx-dolce-vita": {
+"pos": [
+453.0,
+1377.0
+],
+"gps": "place page"
+},
+"veh-penumbra-ff": {
+"pos": [
+521.0,
+1283.0
+],
+"gps": "place page"
+},
+"veh-elegy-drifter": {
+"pos": [
+-6741.0,
+2510.0
+],
+"gps": "place page"
+},
+"veh-infernus-gold-rope": {
+"pos": [
+-2741.0,
+4552.0
+],
+"gps": "place page"
+},
+"veh-ruiner-turbo": {
+"pos": [
+-2228.0,
+-5860.0
+],
+"gps": "place page"
+},
+"veh-growler-vanessa": {
+"pos": [
+-983.0,
+1379.0
+],
+"gps": "place page"
+},
+"veh-parkland-ghosts": {
+"pos": [
+-6657.0,
+42.0
+],
+"gps": "place page"
+},
+"veh-comet-class-act": {
+"pos": [
+609.0,
+336.0
+],
+"gps": "place page"
+},
+"vz-port-gellhorn-busted-cheater-rebel": {
+"pos": [
+-6949.0,
+3698.0
+],
+"gps": "place page"
+},
+"vz-port-gellhorn-candyman-scorcher": {
+"pos": [
+-6542.0,
+3597.0
+],
+"gps": "place page"
+},
+"vz-port-gellhorn-cheshire-rebel": {
+"pos": [
+-5640.0,
+4488.0
+],
+"gps": "place page"
+},
+"vz-port-gellhorn-circles-of-hell-youga": {
+"pos": [
+-6350.0,
+4376.0
+],
+"gps": "place page"
+},
+"vz-port-gellhorn-driveshaft-marshall": {
+"pos": [
+-6362.0,
+4356.0
+],
+"gps": "place page"
+},
+"vz-port-gellhorn-fruit-outlet-walton": {
+"pos": [
+-6565.0,
+3613.0
+],
+"gps": "place page"
+},
+"vz-port-gellhorn-ghost-cruiser": {
+"pos": [
+-6299.0,
+3111.0
+],
+"gps": "place page"
+},
+"vz-port-gellhorn-mud-crasher-rancher": {
+"pos": [
+-6392.0,
+4424.0
+],
+"gps": "place page"
+},
+"vz-port-gellhorn-partytime-caddy": {
+"pos": [
+-6553.0,
+3598.0
+],
+"gps": "place page"
+},
+"vz-ambrosia-copperheads-gauntlet": {
+"pos": [
+-2577.0,
+4234.0
+],
+"gps": "place page"
+},
+"vz-ambrosia-emancipator-stallion": {
+"pos": [
+-3588.0,
+3991.0
+],
+"gps": "place page"
+},
+"vz-ambrosia-holdout-sungrazer": {
+"pos": [
+-3180.0,
+3752.0
+],
+"gps": "place page"
+},
+"vz-capri-bugstars-burrito": {
+"pos": [
+-6564.0,
+-44.0
+],
+"gps": "place page"
+},
+"vz-capri-citrus-ganado": {
+"pos": [
+-5679.0,
+-80.0
+],
+"gps": "place page"
+},
+"vz-capri-enforcer-coquette": {
+"pos": [
+-7043.0,
+168.0
+],
+"gps": "place page"
+},
+"vz-capri-gilf-windsor": {
+"pos": [
+-7411.0,
+558.0
+],
+"gps": "place page"
+},
+"vz-capri-party-girl-penumbra": {
+"pos": [
+-6638.0,
+214.0
+],
+"gps": "place page"
+},
+"vz-capri-red-hot-hustler": {
+"pos": [
+-7135.0,
+15.0
+],
+"gps": "place page"
+},
+"vz-capri-seaspray-emerus": {
+"pos": [
+-7447.0,
+609.0
+],
+"gps": "place page"
+},
+"vz-key-lento-cousin-carlo-s-akane": {
+"pos": [
+-3029.0,
+-6556.0
+],
+"gps": "place page"
+},
+"vz-key-lento-driveshaft-hustler": {
+"pos": [
+-2007.0,
+-5628.0
+],
+"gps": "place page"
+},
+"vz-key-lento-flower-child-woodland": {
+"pos": [
+-2968.0,
+-6505.0
+],
+"gps": "place page"
+},
+"vz-key-lento-rudolph-tao": {
+"pos": [
+-2759.0,
+-6151.0
+],
+"gps": "place page"
+},
+"vz-key-lento-shrimp-and-save-shifter": {
+"pos": [
+-2806.0,
+-6324.0
+],
+"gps": "place page"
+},
+"vz-key-lento-spiderweb-coquette": {
+"pos": [
+-1872.0,
+-5343.0
+],
+"gps": "place page"
+},
+"vz-key-lento-street-art-squalo": {
+"pos": [
+-2655.0,
+-5918.0
+],
+"gps": "place page"
+},
+"vz-key-lento-tropic-dawn-youga": {
+"pos": [
+-2083.0,
+-5676.0
+],
+"gps": "place page"
+},
+"vz-key-lento-twinstripe-vigero": {
+"pos": [
+-3237.0,
+-6550.0
+],
+"gps": "place page"
+},
+"vz-watson-bay-azalea-street-blazer": {
+"pos": [
+-4355.0,
+-3077.0
+],
+"gps": "place page"
+},
+"vz-watson-bay-magma-cliffhanger": {
+"pos": [
+-5002.0,
+-2921.0
+],
+"gps": "place page"
+},
+"vz-watson-bay-mountain-yosemite": {
+"pos": [
+-3916.0,
+-3041.0
+],
+"gps": "place page"
+},
+"vz-watson-bay-rocket-slamvan": {
+"pos": [
+-4574.0,
+-3229.0
+],
+"gps": "place page"
+},
+"vz-gellhorn-driveshaft-sovereign": {
+"pos": [
+-6771.0,
+842.0
+],
+"gps": "place page"
+},
+"vz-gellhorn-elven-queen-youga": {
+"pos": [
+-6775.0,
+850.0
+],
+"gps": "place page"
+},
+"vz-gellhorn-smush-ganado": {
+"pos": [
+-5610.0,
+898.0
+],
+"gps": "place page"
+},
+"vz-belville-bloodless-jugular": {
+"pos": [
+-1399.0,
+3049.0
+],
+"gps": "place page"
+},
+"vz-belville-hung-carbon-rs": {
+"pos": [
+-1865.0,
+3787.0
+],
+"gps": "place page"
+},
+"vz-la-perle-oubliette-coquette": {
+"pos": [
+-995.0,
+1326.0
+],
+"gps": "place page"
+},
+"vz-rialto-islands-bubblegum-growler": {
+"pos": [
+512.0,
+1163.0
+],
+"gps": "place page"
+},
+"vz-rialto-islands-princess-jubilee": {
+"pos": [
+295.0,
+1262.0
+],
+"gps": "place page"
+},
+"vz-starfish-island-burnished-alvino": {
+"pos": [
+835.0,
+451.0
+],
+"gps": "place page"
+},
+"vz-starfish-island-dante-s-vitello": {
+"pos": [
+607.0,
+372.0
+],
+"gps": "place page"
+},
+"vz-starfish-island-gilded-dubsta": {
+"pos": [
+599.0,
+462.0
+],
+"gps": "place page"
+},
+"vz-grayson-myways-manchez": {
+"pos": [
+-4445.0,
+7441.0
+],
+"gps": "place page"
+},
+"vz-millport-finns-reclaimer": {
+"pos": [
+-1212.0,
+7015.0
+],
+"gps": "place page"
+},
+"vz-millport-truther-burrito": {
+"pos": [
+-947.0,
+6231.0
+],
+"gps": "place page"
+},
+"vz-moreau-alpha-bison": {
+"pos": [
+-2502.0,
+7936.0
+],
+"gps": "place page"
+},
+"vz-moreau-grady-s-slamvan": {
+"pos": [
+-3600.0,
+8048.0
+],
+"gps": "place page"
+},
+"vz-moreau-nancy-s-crawler": {
+"pos": [
+-4539.0,
+7546.0
+],
+"gps": "place page"
+},
+"vz-mount-kalaga-flower-powered-rancher": {
+"pos": [
+-2432.0,
+6494.0
+],
+"gps": "place page"
+},
+"vz-vcia-love-fist-youga": {
+"pos": [
+-2488.0,
+-101.0
+],
+"gps": "place page"
+},
+"vz-buckskin-swamp-naughty-boy-airboat": {
+"pos": [
+-3777.0,
+1307.0
+],
+"gps": "place page"
+},
+"vz-hamlet-driveshaft-banshee": {
+"pos": [
+-2935.0,
+-3537.0
+],
+"gps": "place page"
+},
+"vz-hamlet-immortal-bmx": {
+"pos": [
+-2593.0,
+-3115.0
+],
+"gps": "place page"
+},
+"vz-hamlet-midnight-sun-avarus": {
+"pos": [
+-2819.0,
+-3331.0
+],
+"gps": "place page"
+},
+"vz-little-cuba-speedy-boomazoom": {
+"pos": [
+-1101.0,
+-42.0
+],
+"gps": "place page"
+},
+"vz-rockridge-emilio-s-lectro": {
+"pos": [
+-1102.0,
+719.0
+],
+"gps": "place page"
+},
+"vz-stockyard-vice-vinyl-coquette": {
+"pos": [
+633.0,
+1106.0
+],
+"gps": "place page"
+},
+"vz-bobcat-key-beach-candy-bobcat": {
+"pos": [
+-6556.0,
+-1215.0
+],
+"gps": "place page"
+},
+"vz-bobcat-key-stolen-valor-300-h": {
+"pos": [
+-5957.0,
+-2368.0
+],
+"gps": "place page"
+},
+"vz-bonanza-martha-s-vamos": {
+"pos": [
+-4002.0,
+8310.0
+],
+"gps": "place page"
+},
+"vz-bonanza-midsummer-erode": {
+"pos": [
+-4127.0,
+8162.0
+],
+"gps": "place page"
+},
+"vz-grassrivers-cherry-popper-boxville": {
+"pos": [
+-4058.0,
+-2530.0
+],
+"gps": "place page"
+},
+"vz-leaf-links-brimstone-golfer": {
+"pos": [
+876.0,
+2393.0
+],
+"gps": "place page"
+},
+"vz-north-mariana-county-caliente-picador": {
+"pos": [
+-3939.0,
+-2060.0
+],
+"gps": "place page"
+},
+"vz-north-mariana-county-royal-sanchez": {
+"pos": [
+-3926.0,
+-2068.0
+],
+"gps": "place page"
+},
+"vz-tequesta-mojito-tempesta": {
+"pos": [
+-355.0,
+-1217.0
+],
+"gps": "place page"
+},
+"vz-tequesta-ocean-pearl-cb69": {
+"pos": [
+-584.0,
+-1150.0
+],
+"gps": "place page"
+},
+"vz-wild-hog-point-beer-buggy-bandito": {
+"pos": [
+-7609.0,
+3437.0
+],
+"gps": "place page"
+},
+"vz-wild-hog-point-silver-bullet-mallard": {
+"pos": [
+-7215.0,
+3479.0
+],
+"gps": "place page"
+},
+"vz-balsero-anarchist-dominator": {
+"pos": [
+-443.0,
+1569.0
+],
+"gps": "place page"
+},
+"vz-downtown-dragonfly-volatus": {
+"pos": [
+-478.0,
+-246.0
+],
+"gps": "place page"
+},
+"vz-manifest-canyon-red-apple-orchard-rancher": {
+"pos": [
+-5825.0,
+5342.0
+],
+"gps": "place page"
+},
+"vz-north-leonard-county-driveshaft-devanity": {
+"pos": [
+-2459.0,
+5867.0
+],
+"gps": "place page"
+},
+"vz-peacock-estates-tsunami-zorrusso": {
+"pos": [
+-1053.0,
+-2673.0
+],
+"gps": "place page"
+},
+"vz-pelican-valley-dr-sheehan-s-airboat": {
+"pos": [
+-3924.0,
+-4102.0
+],
+"gps": "place page"
+},
+"salto-key-lento-bridge-east": {
+"pos": [
+-3650.0,
+-6962.0
+],
+"gps": "key-lento-bridge-east"
+},
+"salto-key-lento-bridge-west": {
+"pos": [
+-3796.0,
+-7045.0
+],
+"gps": "key-lento-bridge-west"
+},
+"caja-lot6": {
+"pos": [
+-458.0,
+1812.0
+],
+"gps": "pin-918511"
+},
+"caja-uncle-jack": {
+"pos": [
+-403.0,
+1270.0
+],
+"gps": "pin-918565"
+},
+"caja-jackson-tire": {
+"pos": [
+-2805.0,
+4507.0
+],
+"gps": "pin-918972"
+},
+"caja-boiled-peanuts": {
+"pos": [
+-4572.0,
+-3233.0
+],
+"gps": "pin-918564"
+},
+"caja-vc-segundo-piso": {
+"pos": [
+-365.0,
+-2629.0
+],
+"gps": "pin-918730"
+},
+"caja-mariposa": {
+"pos": [
+-2676.0,
+589.0
+],
+"gps": "pin-918973"
+},
+"caja-grill-seekers": {
+"pos": [
+-6499.0,
+3786.0
+],
+"gps": "pin-918822"
+},
+"caja-chihuahua-kl": {
+"pos": [
+-2243.0,
+-5641.0
+],
+"gps": "pin-917799"
+},
+"caja-acai-shed": {
+"pos": [
+2036.0,
+-502.0
+],
+"gps": "pin-919038"
+},
+"caja-chacey": {
+"pos": [
+-1848.0,
+-2888.0
+],
+"gps": "pin-918037"
+},
+"caja-karin-futo": {
+"pos": [
+-7661.0,
+4684.0
+],
+"gps": "pin-918971"
+},
+"caja-pns-gellhorn": {
+"pos": [
+-6536.0,
+3974.0
+],
+"gps": "pin-919036"
+},
+"caja-tumba-ssm": {
+"pos": [
+-3293.0,
+-1900.0
+],
+"gps": "pin-918512"
+},
+"caja-manatee-vr": {
+"pos": [
+-1939.0,
+-5443.0
+],
+"gps": "pin-917845"
+},
+"caja-castenburg": {
+"pos": [
+-2770.0,
+-6498.0
+],
+"gps": "pin-918825"
+},
+"caja-vespucci-armeria-1": {
+"pos": [
+484.0,
+1220.0
+],
+"gps": "pin-916266"
+},
+"caja-vespucci-armeria-2": {
+"pos": [
+477.0,
+1219.0
+],
+"gps": "pin-916267"
+},
+"caja-capri-villa": {
+"pos": [
+-6680.0,
+-359.0
+],
+"gps": "pin-919007"
+},
+"caja-mitchell": {
+"pos": [
+-5404.0,
+3679.0
+],
+"gps": "pin-919006"
+}
+}
