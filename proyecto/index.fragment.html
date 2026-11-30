@@ -389,6 +389,22 @@ button, input, select { font: inherit; color: inherit; }
 .route-req { list-style: none; margin: 0 0 10px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .route-req li { font-size: 12px; line-height: 1.3; padding: 3px 9px; border-radius: 99px; background: var(--panel); border: 1px solid var(--line); }
 .chip-route { margin: 0 0 8px; }
+.route-ctl { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 10px; }
+.seg { display: inline-flex; padding: 3px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); }
+.seg button { border: 0; border-radius: 999px; padding: 7px 12px; background: none; color: var(--muted); font: inherit; font-size: 13px; font-weight: 600; line-height: 1; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--chip-on-bg); color: var(--chip-on-fg); box-shadow: var(--glow); }
+.seg button:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+.chip-sp { font-size: 13px; }
+/* Summary view: the guide in a paragraph and a checklist of steps; the full view shows every instruction. */
+.route.full .route-guide, .route.brief .route-sum:not(.always) { display: none; }
+.route.brief .step-d, .route.brief .step-warn, .route.brief .step-opts, .route.brief .step-sp { display: none; }
+.step-sp { margin: 6px 0 0 24px; }
+.sp-btn { padding: 3px 10px; border: 1px dashed var(--line); border-radius: 999px; background: none; color: var(--muted); font: inherit; font-size: 12px; font-weight: 600; cursor: pointer; }
+.sp-btn:hover { border-color: var(--accent); color: var(--fg); }
+.sp-btn:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.sp-txt { display: none; margin: 6px 0 0; padding: 6px 8px; border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; background: color-mix(in srgb, var(--accent) 8%, transparent); font-size: 13px; line-height: 1.45; }
+.step-sp.open .sp-txt, .route.spoil-on .sp-txt { display: block; }
+.route.spoil-on .sp-btn { display: none; }
 .steps { list-style: none; margin: 0; padding: 0; }
 .step { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 10px; padding: 8px 6px; border-radius: 10px; position: relative; }
 .step::before { content: ""; position: absolute; left: 19px; top: 38px; bottom: -6px; width: 2px; background: var(--line); }

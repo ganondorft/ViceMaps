@@ -9,6 +9,8 @@ Where each step goes, in order of preference:
   lugar  gtadb landmark id                   -> "edificio"
   cerca  gtadb landmark the step is next to  -> "aprox"
   none   no fixed place; "zona" gives a hint in words
+"sp" holds what gives the story away (the page hides it behind a button); "guia" is the
+spoiler-free summary of the whole guide.
 A step with "grupo" ("fijo": in that order, "libre": any order) holds sub-steps in "pasos".
 Step ids (ruta/1, ruta/2.3) are what the page stores as done, so keep the order stable once published.
 """
@@ -34,7 +36,7 @@ for name in os.listdir(data_dir):
                 items[it["id"]] = it
 
 errors, no_place = [], []
-KEEP = ("t", "d", "cuando", "obtienes", "ojo", "parte", "zona", "etq", "opcional")
+KEEP = ("t", "d", "cuando", "obtienes", "ojo", "sp", "parte", "zona", "etq", "opcional")
 
 
 def place(step, where):
@@ -93,7 +95,7 @@ for r in src["rutas"]:
         elif "x" not in st and (s.get("zona") or s.get("lugar") or s.get("cerca")):
             no_place.append((r["nombre"], st["t"]))
         steps.append(st)
-    out = {k: r[k] for k in ("id", "ancla", "nombre", "resumen", "antes", "recompensa", "aviso", "fuentes") if k in r}
+    out = {k: r[k] for k in ("id", "ancla", "nombre", "resumen", "guia", "antes", "recompensa", "aviso", "fuentes") if k in r}
     out["incluye"] = r.get("incluye", [])
     out["pasos"] = steps
     routes.append(out)

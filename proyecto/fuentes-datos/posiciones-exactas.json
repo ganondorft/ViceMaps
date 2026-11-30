@@ -2056,5 +2056,26 @@
 4370.0
 ],
 "gps": "Bravado Circles of Hell Youga (outside the house)"
+},
+"veh-cheetah-1010": {
+"pos": [
+-1410.0,
+-1279.0
+],
+"gps": "Grotti 1010 Cheetah"
+},
+"ee-cool-dog": {
+"pos": [
+-1180.0,
+-4540.0
+],
+"gps": "Jet ski dog"
+},
+"puerta-manifest-hut": {
+"pos": [
+-4539.0,
+7546.0
+],
+"gps": "Canis Nancy's Crawler"
 }
 }

@@ -173,11 +173,14 @@
   allKeys.forEach((k) => { if (prefs.on && !prefs.known?.includes(k) && !offByDefault(k)) enabled.add(k); });
   const editions = Object.assign({ ultimate: true, reserva: true }, prefs.ed || {});
   const done = new Set(prefs.done || []);
+  // Routes open as a spoiler-free summary unless the viewer chose the full steps; story spoilers stay hidden until asked for.
+  let routeDetail = prefs.rd === "full" ? "full" : "brief";
+  let routeSpoil = !!prefs.rs;
   let spoilerCap = prefs.cap || 0;   // 0 = show every mission name
   let counters = Object.assign({}, prefs.cnt || {});
   let cloudShots = {};   // interior key -> [asset ids], kept in the viewer's claude.ai data
   const saveLocal = () => store.set({ on: [...enabled], known: allKeys, ed: editions, done: [...done], cap: spoilerCap,
-    cnt: counters, chap: missionChap, wcls: weaponCls, sheet: $("panel").dataset.sheet });
+    cnt: counters, chap: missionChap, wcls: weaponCls, sheet: $("panel").dataset.sheet, rd: routeDetail, rs: routeSpoil });
   const save = () => { saveLocal(); scheduleCloudSave(); };
   const hiddenName = (it) => it.tipo === "mision" && spoilerCap && it.capitulo && it.capitulo > spoilerCap;
   const itemName = (it) => hiddenName(it) ? `Misión del capítulo ${it.capitulo} (oculta)` : it.nombre;
@@ -1267,7 +1270,8 @@
         ${s.opciones ? `<ul class="step-opts">${s.opciones.map((o) => `<li><b>${esc(o.t)}.</b> ${esc(o.d)}</li>`).join("")}</ul>` : ""}
         ${s.obtienes ? `<p class="step-meta step-get"><b>Consigues</b> ${esc(s.obtienes)}</p>` : ""}
         ${s.ojo ? `<p class="step-warn">${esc(s.ojo)}</p>` : ""}
-        ${s.pasos ? `<p class="step-meta"><b>${s.grupo === "fijo" ? "En este orden" : "En cualquier orden"}</b> <span data-group-count="${esc(s.id)}">${subs}/${s.pasos.length}</span></p>
+        ${s.sp ? `<div class="step-sp"><button type="button" class="sp-btn" aria-expanded="false">Spoiler · mostrar</button><p class="sp-txt">${esc(s.sp)}</p></div>` : ""}
+        ${s.pasos ?`<p class="step-meta"><b>${s.grupo === "fijo" ? "En este orden" : "En cualquier orden"}</b> <span data-group-count="${esc(s.id)}">${subs}/${s.pasos.length}</span></p>
           <ol class="steps substeps">${s.pasos.map(stepRow).join("")}</ol>` : ""}
       </div></li>`;
   }
@@ -1282,10 +1286,17 @@
       return head + stepRow(s);
     }).join("");
     const link = (k) => sources[k] ? `<a href="${esc(sources[k].u)}" target="_blank" rel="noopener">${esc(sources[k].n)}</a>` : esc(k);
-    return `<section class="route" aria-label="Ruta paso a paso">
+    const spoilers = routeStops(r).some((s) => s.sp);
+    const seg = (k, label) => `<button type="button" data-rd="${k}" aria-pressed="${routeDetail === k}">${label}</button>`;
+    return `<section class="route ${routeDetail}${routeSpoil ? " spoil-on" : ""}" id="routeBox" aria-label="Ruta paso a paso">
       <div class="route-head"><h4>Ruta en ${r.pasos.length} pasos</h4><span class="route-count" id="routeCount">${n}/${total}</span></div>
       <div class="route-bar" aria-hidden="true"><i id="routeFill" style="width:${total ? Math.round(100 * n / total) : 0}%"></i></div>
-      ${r.resumen ? `<p class="para">${esc(r.resumen)}</p>` : ""}
+      <div class="route-ctl">
+        <div class="seg" role="group" aria-label="Nivel de detalle">${seg("brief", "Resumen")}${seg("full", "Paso a paso")}</div>
+        ${spoilers ? `<button type="button" class="chip chip-sp" id="routeSpoil" aria-pressed="${routeSpoil}">${routeSpoil ? "Ocultar spoilers" : "Mostrar spoilers"}</button>` : ""}
+      </div>
+      ${r.guia ? `<p class="para route-guide">${esc(r.guia)}</p>` : ""}
+      ${r.resumen ? `<p class="para route-sum${r.guia ? "" : " always"}">${esc(r.resumen)}</p>` : ""}
       ${r.antes && r.antes.length ? `<ul class="route-req">${r.antes.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>` : ""}
       ${pinned ? `<button class="chip chip-route" id="showRoute" aria-pressed="${on}">${on ? "Quitar la ruta del mapa" : "Ver la ruta en el mapa"}</button>` : ""}
       <ol class="steps">${rows}</ol>
@@ -1302,6 +1313,27 @@
       if (!routeView || routeView.route !== r) showRoute(r, b.dataset.go); else focusStop(b.dataset.go, true);
     }));
     box.querySelectorAll("[data-step-done]").forEach((cb) => cb.addEventListener("change", () => toggleStep(r, cb.dataset.stepDone, cb.checked)));
+    const sec = $("routeBox");
+    box.querySelectorAll("[data-rd]").forEach((b) => b.addEventListener("click", () => {
+      routeDetail = b.dataset.rd;
+      sec.classList.toggle("brief", routeDetail === "brief");
+      sec.classList.toggle("full", routeDetail === "full");
+      box.querySelectorAll("[data-rd]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      saveLocal();
+    }));
+    const sp = $("routeSpoil");
+    if (sp) sp.addEventListener("click", () => {
+      routeSpoil = !routeSpoil;
+      sec.classList.toggle("spoil-on", routeSpoil);
+      sp.setAttribute("aria-pressed", String(routeSpoil));
+      sp.textContent = routeSpoil ? "Ocultar spoilers" : "Mostrar spoilers";
+      saveLocal();
+    });
+    box.querySelectorAll(".sp-btn").forEach((b) => b.addEventListener("click", () => {
+      const open = b.parentElement.classList.toggle("open");
+      b.setAttribute("aria-expanded", String(open));
+      b.textContent = open ? "Spoiler · ocultar" : "Spoiler · mostrar";
+    }));
   }
   function toggleStep(r, id, on) {
     if (on) done.add(id); else done.delete(id);

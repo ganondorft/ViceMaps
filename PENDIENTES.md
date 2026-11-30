@@ -3,7 +3,7 @@
 Registro de lo que falta por completar o comprobar, para revisarlo en búsquedas posteriores.
 Las cifras salen de los datos (`herramientas/pendientes.py`); las pistas de búsqueda están en ese script.
 
-**Última revisión:** 30-11-2026 — rutas de secretos de varias partes; posiciones corregidas del laboratorio alienígena, el puesto del cangrejo, el portal y el sitio negro de Big Pine
+**Última revisión:** 30-11-2026 — resumen sin spoilers en las rutas y 14 rutas nuevas (26 en total)
 
 ## 1. Posiciones
 
@@ -13,8 +13,8 @@ Las cifras salen de los datos (`herramientas/pendientes.py`); las pistas de bús
 | Armas únicas | 112 | 3 | 16 | 93 |
 | Cajas fuertes y puertas | 73 | 0 | 25 | 48 |
 | Escondites de bandas | 39 | 0 | 19 | 20 |
-| Secretos y easter eggs | 67 | 0 | 27 | 40 |
-| Vehículos especiales | 74 | 0 | 19 | 55 |
+| Secretos y easter eggs | 68 | 0 | 25 | 43 |
+| Vehículos especiales | 74 | 0 | 18 | 56 |
 | Vehículos destacados por zona | 189 | 7 | 106 | 76 |
 | Ultimate y bonus de reserva | 20 | 7 | 3 | 10 |
 | Saltos acrobáticos | 130 | 0 | 122 | 8 |
@@ -70,7 +70,7 @@ catálogo de GTA6 GPS (`/vehicles`). Rehacer con `build_vehicle_photos.py`, `bui
 - **Cajas:** 9 con guías en conflicto (Sunrise RV Park — caseta del muelle; Farm Fix Meth Lab; Saber Shipping Facility; Watson Bay Safehouse; Palmer Fishing Warehouse; The Thirsty Wolf — escondite de The Final Chapter; Marbelle Hotel; Pecio de Belpoint; Código de la misión First Impressions); 37 con una sola fuente.
 - **Armas:** 8 con guías en conflicto (Backdoor Hobo; Kingfishers W-22; Gutterball Moreland 850; Brontasaurus Bat; Kingfishers Akulus; Nipper .38 «Mahi»; KVGA-12 «Final Chapter»; Dazzler DQ-9); 76 con una sola fuente.
 - **Vehículos:** 17 con guías en conflicto (Progen Emerus «Royal Ruby»; Desguace de Wyman (recogida de los clásicos); '67 Transgressor — resto 1 de 3; '64 Mamba GT — resto 3 de 4; '64 Mamba GT — resto 4 de 4; Reynolds Kit Car — resto 1 de 5; Reynolds Kit Car — resto 3 de 5; Deviant (premio de la colección de Wyman); Truffade Thrax en el remolque de Boone Speedway; Superdeportivo dorado de Crimson Palms…); 42 con una sola fuente.
-- **Secretos:** 9 con guías en conflicto (OVNI y rescate alienígena; Cangrejo gigante del puesto de investigación; Skunk Ape y la cacería de Kirk; Ascensor de Pennywise; Portal a la Vice City de 2002; Sombrero de Arthur Morgan; Bloque y gorras de los fontaneros; La Llorona; Barco fantasma y cuchillo maldito); 40 con una sola fuente.
+- **Secretos:** 9 con guías en conflicto (OVNI y rescate alienígena; Cangrejo gigante del puesto de investigación; Skunk Ape y la cacería de Kirk; Ascensor de Pennywise; Portal a la Vice City de 2002; Sombrero de Arthur Morgan; Bloque y gorras de los fontaneros; La Llorona; Barco fantasma y cuchillo maldito); 41 con una sola fuente.
 - **Escondites:** 6 con guías en conflicto (Fishing Shacks; Manatee Motel; La Cascara Motel; Palmer Fishing Warehouse; Watson Bay Safehouse; Farm Fix Meth Lab); 20 con una sola fuente.
 
 **Dónde buscar:** comparar con GTA6 GPS (lista `safes`, que da códigos), RaidDex y Space4Games; si dos fuentes
@@ -82,17 +82,23 @@ nuevas coinciden, cambiar la fiabilidad a «confirmado».
 
 ## 6. Rutas de secretos de varias partes
 
-12 rutas con sus pasos en orden (`fuentes-datos/rutas.json`, `herramientas/build_rutas.py`).
+26 rutas con sus pasos en orden (`fuentes-datos/rutas.json`, `herramientas/build_rutas.py`).
 
 - **The Final Flush (QR del aseo de Corsair Key)** — aproximados: Póster «Stop! Don't Flush»; Epílogo: búnker de Frampton Islands.
 - **Thrax de Andrew Node (pintadas de los No Flushers)** — sin punto: Las 10 pintadas de váter azules: Junto a Podium Sports (este) (Ocean Beach); Las 10 pintadas de váter azules: Venus Fitness (Vice Beach); Las 10 pintadas de váter azules: Gran parque de Vice Beach (Vice Beach); Las 10 pintadas de váter azules: Junto a Podium Sports (oeste) (Ocean Beach); Las 10 pintadas de váter azules: Marshal's Jewelry (Vice Beach); Las 10 pintadas de váter azules: Cruce de Oldby Island (Vice Beach) · aproximados: Las 10 pintadas de váter azules: Punta sur de Ocean Beach; Las 10 pintadas de váter azules: Puente a Waxman Island; Las 10 pintadas de váter azules: Bar Banana Hole; Las 10 pintadas de váter azules: Banco Shorefront.
-- **Asesino en serie de Port Gellhorn** — sin punto: Los tres cuerpos: Coche hundido · Donald Miller (Wild Hog Point); Los tres cuerpos: Caravana azul · Patrick Murray (Norte de Port Gellhorn); Los tres cuerpos: Coche rosa PRTYGRL · Susanne Keeble (Gellhorn Ave); La mina (Lummox County) · aproximados: Almacén frente al garaje de Moses.
 - **Karen de Lake Bonner** — sin punto: Las cuatro víctimas (Lake Bonner).
 - **Los metaleros y el círculo del infierno** — sin punto: La hoguera (Bosque del norte de Kelly County).
 - **Kyle, el «Red Hulk»** — sin punto: Recoge los químicos (Leonard County).
 - **Skunk Ape y la cacería de Kirk** — sin punto: Search for Tree Effigies (Pelican Valley).
 - **Búnkeres del presidente y lavado de cerebro** — sin punto: Veterano en el memorial (Catalan Blvd, Downtown Vice City); Piso de Jose (NW 4th Avenue, Little Cuba) · aproximados: Escotilla de Big Pine (085355); Bucle de la oficina.
 - **Cementerio de mascotas y gato fantasma** — sin punto: Las tumbas (Bosque al sur de Grayson, junto a la SR-73).
+- **Emisoras de radio secretas** — sin punto: Los cuatro carteles: Aunt Zola's Soul Food (La Perle) · aproximados: Los cuatro carteles: Twa Ponya Tattoo.
+- **Torres de vigilancia y el «Gliding Man»** — sin punto: Torre de Switchback (Sureste de Mount Kalaga); Torre de Kalaga (Centro del parque); Torre quemada de Moreau (Bosque quemado de Moreau, al norte del parque).
+- **Apartamento de Dexter Morgan** — sin punto: El garaje de Surfside Drive (Surfside Drive).
+- **El loro que habla y el dinero escondido** — aproximados: Licorería Three Sheets.
+- **Murales 1010 y el Cheetah escondido** — sin punto: Los cinco murales: Loophole Architecture (Rockridge); Los cinco murales: Extraction Service (Downtown); Los cinco murales: You Signed the Terms & Conditions (Crosstown) · aproximados: Los cinco murales: Privatized Pains Socialized Gains.
+- **El portátil del piso de Bayside y el Growler** — sin punto: Las tres pistas del piso (Bayside, apartamento 201).
+- **Los Backrooms del lago Tallaloko** — aproximados: El contenedor de la excavación.
 
 **Dónde buscar:** páginas `/map/places/` de GTA6 GPS (crecen con el tiempo; el portal ya tiene sus 12 subestaciones),
 las guías dedicadas de GTAScoop (`/guides/gta-6-...`) y vídeos de las guías para situar pintadas, cuerpos y efigies.

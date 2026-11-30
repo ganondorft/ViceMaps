@@ -1,288 +1,1688 @@
 {
-  "nota": "Secretos de varias partes como rutas con pasos. Texto propio resumido de las guías citadas. Posición de cada paso: pos (coordenadas de GTA6 GPS; aprox=true si es orientativa), lugar (edificio de gtadb), cerca (junto a un edificio de gtadb, aproximada), ref (un punto que ya está en el atlas) o ninguna (sin lugar fijo; zona da una pista en texto). grupo: fijo = en ese orden, libre = en cualquier orden.",
-  "fuentes": {
-    "gta6gps-portal": {"n": "GTA6 GPS (guía del portal a Vice City)", "u": "https://gta6gps.com/guides/vice-city-portal"},
-    "gta6gps-alien1": {"n": "GTA6 GPS (OVNI)", "u": "https://gta6gps.com/map/places/alien-easter-egg-1-the-ufo"},
-    "gta6gps-alien2": {"n": "GTA6 GPS (base subterránea)", "u": "https://gta6gps.com/map/places/alien-easter-egg-2-the-underground-base"},
-    "gta6gps-ee": {"n": "GTA6 GPS (easter eggs)", "u": "https://gta6gps.com/map/game/easter-eggs"},
-    "gtascoop-ufo": {"n": "GTAScoop (OVNI)", "u": "https://gtascoop.com/guides/gta-6-ufo-location/"},
-    "gtascoop-alien": {"n": "GTAScoop (alienígena de South Point)", "u": "https://gtascoop.com/guides/gta-6-alien-location/"},
-    "gtascoop-portal": {"n": "GTAScoop (portal a Vice City)", "u": "https://gtascoop.com/guides/gta-6-vice-city-portal/"},
-    "gtascoop-flush": {"n": "GTAScoop (The Final Flush)", "u": "https://gtascoop.com/guides/gta-6-final-flush/"},
-    "gtascoop-thrax": {"n": "GTAScoop (Thrax de Andrew Node)", "u": "https://gtascoop.com/guides/gta-6-andrew-node-thrax/"},
-    "gtascoop-gellhorn": {"n": "GTAScoop (asesino de Port Gellhorn)", "u": "https://gtascoop.com/guides/gta-6-port-gellhorn-serial-killer/"},
-    "gtascoop-karen": {"n": "GTAScoop (Karen de Lake Bonner)", "u": "https://gtascoop.com/guides/gta-6-lake-bonner-serial-killer/"},
-    "gtascoop-satan": {"n": "GTAScoop (pelea contra Satán)", "u": "https://gtascoop.com/guides/gta-6-satan-boss-fight/"},
-    "gtascoop-outpost": {"n": "GTAScoop (puesto de Pelican Valley)", "u": "https://gtascoop.com/guides/gta-6-pelican-valley-outpost-puzzle/"},
-    "gtascoop-hulk": {"n": "GTAScoop (Red Hulk)", "u": "https://gtascoop.com/guides/gta-6-red-hulk/"},
-    "gtascoop-skunk": {"n": "GTAScoop (Skunk Ape)", "u": "https://gtascoop.com/guides/gta-6-skunk-ape-bigfoot/"},
-    "gtascoop-bunker": {"n": "GTAScoop (búnker del presidente)", "u": "https://gtascoop.com/guides/gta-6-president-bunker/"},
-    "gtascoop-brainwash": {"n": "GTAScoop (lavado de cerebro)", "u": "https://gtascoop.com/guides/gta-6-brainwashing-puzzle/"},
-    "gtascoop-cemetery": {"n": "GTAScoop (cementerio de mascotas)", "u": "https://gtascoop.com/guides/gta-6-pet-cemetery-ghost-cat/"}
+ "nota": "Secretos de varias partes como rutas con pasos. Texto propio resumido de las guías citadas. Posición de cada paso: pos (coordenadas de GTA6 GPS; aprox=true si es orientativa), lugar (edificio de gtadb), cerca (junto a un edificio de gtadb, aproximada), ref (un punto que ya está en el atlas) o ninguna (sin lugar fijo; zona da una pista en texto). grupo: fijo = en ese orden, libre = en cualquier orden. guia: resumen de la guía sin spoilers de la trama. sp: lo que revela la historia; la página lo oculta tras un botón. Las opciones (decisiones) solo dicen el premio; lo que pasa en cada una va en sp.",
+ "fuentes": {
+  "gta6gps-portal": {
+   "n": "GTA6 GPS (guía del portal a Vice City)",
+   "u": "https://gta6gps.com/guides/vice-city-portal"
   },
-  "rutas": [
+  "gta6gps-alien1": {
+   "n": "GTA6 GPS (OVNI)",
+   "u": "https://gta6gps.com/map/places/alien-easter-egg-1-the-ufo"
+  },
+  "gta6gps-alien2": {
+   "n": "GTA6 GPS (base subterránea)",
+   "u": "https://gta6gps.com/map/places/alien-easter-egg-2-the-underground-base"
+  },
+  "gta6gps-ee": {
+   "n": "GTA6 GPS (easter eggs)",
+   "u": "https://gta6gps.com/map/game/easter-eggs"
+  },
+  "gtascoop-ufo": {
+   "n": "GTAScoop (OVNI)",
+   "u": "https://gtascoop.com/guides/gta-6-ufo-location/"
+  },
+  "gtascoop-alien": {
+   "n": "GTAScoop (alienígena de South Point)",
+   "u": "https://gtascoop.com/guides/gta-6-alien-location/"
+  },
+  "gtascoop-portal": {
+   "n": "GTAScoop (portal a Vice City)",
+   "u": "https://gtascoop.com/guides/gta-6-vice-city-portal/"
+  },
+  "gtascoop-flush": {
+   "n": "GTAScoop (The Final Flush)",
+   "u": "https://gtascoop.com/guides/gta-6-final-flush/"
+  },
+  "gtascoop-thrax": {
+   "n": "GTAScoop (Thrax de Andrew Node)",
+   "u": "https://gtascoop.com/guides/gta-6-andrew-node-thrax/"
+  },
+  "gtascoop-gellhorn": {
+   "n": "GTAScoop (asesino de Port Gellhorn)",
+   "u": "https://gtascoop.com/guides/gta-6-port-gellhorn-serial-killer/"
+  },
+  "gtascoop-karen": {
+   "n": "GTAScoop (Karen de Lake Bonner)",
+   "u": "https://gtascoop.com/guides/gta-6-lake-bonner-serial-killer/"
+  },
+  "gtascoop-satan": {
+   "n": "GTAScoop (pelea contra Satán)",
+   "u": "https://gtascoop.com/guides/gta-6-satan-boss-fight/"
+  },
+  "gtascoop-outpost": {
+   "n": "GTAScoop (puesto de Pelican Valley)",
+   "u": "https://gtascoop.com/guides/gta-6-pelican-valley-outpost-puzzle/"
+  },
+  "gtascoop-hulk": {
+   "n": "GTAScoop (Red Hulk)",
+   "u": "https://gtascoop.com/guides/gta-6-red-hulk/"
+  },
+  "gtascoop-skunk": {
+   "n": "GTAScoop (Skunk Ape)",
+   "u": "https://gtascoop.com/guides/gta-6-skunk-ape-bigfoot/"
+  },
+  "gtascoop-bunker": {
+   "n": "GTAScoop (búnker del presidente)",
+   "u": "https://gtascoop.com/guides/gta-6-president-bunker/"
+  },
+  "gtascoop-brainwash": {
+   "n": "GTAScoop (lavado de cerebro)",
+   "u": "https://gtascoop.com/guides/gta-6-brainwashing-puzzle/"
+  },
+  "gtascoop-cemetery": {
+   "n": "GTAScoop (cementerio de mascotas)",
+   "u": "https://gtascoop.com/guides/gta-6-pet-cemetery-ghost-cat/"
+  },
+  "gtascoop-radio": {
+   "n": "GTAScoop (emisoras secretas)",
+   "u": "https://gtascoop.com/guides/gta-6-secret-radio-stations/"
+  },
+  "gtascoop-saw": {
+   "n": "GTAScoop (cacería de Hyde Island)",
+   "u": "https://gtascoop.com/guides/gta-6-saw-killer-hunt/"
+  },
+  "gtascoop-mandy": {
+   "n": "GTAScoop (pistas de Mandy)",
+   "u": "https://gtascoop.com/guides/gta-6-mandy-serial-killer/"
+  },
+  "gtascoop-hotel": {
+   "n": "GTAScoop (hotel embrujado)",
+   "u": "https://gtascoop.com/guides/gta-6-haunted-hotel/"
+  },
+  "gtascoop-firewatch": {
+   "n": "GTAScoop (cobertizo de la torre)",
+   "u": "https://gtascoop.com/guides/gta-6-firewatch-tower-shed-code/"
+  },
+  "gtascoop-gliding": {
+   "n": "GTAScoop (Gliding Man)",
+   "u": "https://gtascoop.com/guides/gta-6-gliding-man/"
+  },
+  "gtascoop-celltower": {
+   "n": "GTAScoop (antena y garaje de Nancy)",
+   "u": "https://gtascoop.com/guides/gta-6-cell-tower-code/"
+  },
+  "gtascoop-tenebrae": {
+   "n": "GTAScoop (Tenebrae Lux)",
+   "u": "https://gtascoop.com/guides/gta-6-tenebrae-lux/"
+  },
+  "gtascoop-dexter": {
+   "n": "GTAScoop (apartamento de Dexter)",
+   "u": "https://gtascoop.com/guides/gta-6-dexter-apartment/"
+  },
+  "gtascoop-ghostship": {
+   "n": "GTAScoop (barco fantasma)",
+   "u": "https://gtascoop.com/guides/gta-6-ghost-ship-lighthouse/"
+  },
+  "gtascoop-parrot": {
+   "n": "GTAScoop (loro que habla)",
+   "u": "https://gtascoop.com/guides/gta-6-talking-parrot-money/"
+  },
+  "gtascoop-1010": {
+   "n": "GTAScoop (murales 1010)",
+   "u": "https://gtascoop.com/guides/gta-6-1010-murals/"
+  },
+  "gtascoop-laptop": {
+   "n": "GTAScoop (portátil y Growler)",
+   "u": "https://gtascoop.com/guides/gta-6-laptop-password/"
+  },
+  "gtascoop-backrooms": {
+   "n": "GTAScoop (Backrooms)",
+   "u": "https://gtascoop.com/guides/gta-6-backrooms/"
+  },
+  "gtascoop-pentagram": {
+   "n": "GTAScoop (ritual del pentagrama)",
+   "u": "https://gtascoop.com/guides/gta-6-demon-pentagram-ritual/"
+  },
+  "gta6gps-nancy": {
+   "n": "GTA6 GPS (Crawler de Nancy)",
+   "u": "https://gta6gps.com/map/places/canis-nancys-crawler"
+  },
+  "gta6gps-1010": {
+   "n": "GTA6 GPS (Cheetah 1010)",
+   "u": "https://gta6gps.com/map/places/grotti-1010-cheetah"
+  },
+  "gta6gps-growler": {
+   "n": "GTA6 GPS (Growler de Vanessa)",
+   "u": "https://gta6gps.com/map/places/vanessas-growler"
+  }
+ },
+ "rutas": [
+  {
+   "id": "ruta-ovni",
+   "ancla": "ee-ufo",
+   "incluye": [
+    "ee-alien-lab"
+   ],
+   "nombre": "OVNI y rescate alienígena",
+   "resumen": "Tres partes que van seguidas: te abduce un OVNI en Kelly County, sueñas con la nave (ahí sale el código) y rescatas al alienígena del laboratorio de South Point Airfield.",
+   "antes": [
+    "Desde el capítulo 2",
+    "Solo, sin acompañantes",
+    "Jason o Lucia (la parte 2 y 3 con el mismo personaje)"
+   ],
+   "recompensa": "Trofeo «The Truth Is Out There» y salud, resistencia y Focus al máximo para siempre",
+   "fuentes": [
+    "gta6gps-alien1",
+    "gta6gps-alien2",
+    "gtascoop-ufo",
+    "gtascoop-alien"
+   ],
+   "pasos": [
     {
-      "id": "ruta-ovni",
-      "ancla": "ee-ufo",
-      "incluye": ["ee-alien-lab"],
-      "nombre": "OVNI y rescate alienígena",
-      "resumen": "Tres partes que van seguidas: te abduce un OVNI en Kelly County, sueñas con la nave (ahí sale el código) y rescatas al alienígena del laboratorio de South Point Airfield.",
-      "antes": ["Desde el capítulo 2", "Solo, sin acompañantes", "Jason o Lucia (la parte 2 y 3 con el mismo personaje)"],
-      "recompensa": "Trofeo «The Truth Is Out There» y salud, resistencia y Focus al máximo para siempre",
-      "fuentes": ["gta6gps-alien1", "gta6gps-alien2", "gtascoop-ufo", "gtascoop-alien"],
-      "pasos": [
-        {"parte": "Parte 1 · La abducción", "t": "Coche abandonado", "pos": [-5624, 3600], "cuando": "De noche; lo más fiable, después de las 2:00",
-         "d": "En las carreteras secundarias junto al Starlet Motel aparece un coche con las luces parpadeando, las puertas abiertas y ropa por el suelo. Sale al azar: si no está, vete y vuelve otra noche.",
-         "ojo": "Una guía lo pone al noroeste del motel; mira en las dos direcciones."},
-        {"t": "Sigue el rastro hasta la luz", "d": "Enciende la linterna y sigue el rastro por el bosque hasta un claro con niebla y luz azul. El OVNI suelta a una persona desnuda y se va."},
-        {"t": "Ayuda a la persona abducida", "d": "Te ataca y se desploma. Elige ayudarla: habla de «ellos» y te pide que le traigas su coche."},
-        {"t": "Vuelve al coche: te toca a ti", "d": "De camino al coche vuelve el OVNI y te lleva. Despiertas tres días después.", "obtienes": "Trofeo de bronce «The Truth Is Out There»"},
-        {"parte": "Parte 2 · El sueño", "t": "Duerme con el mismo personaje", "d": "El sueño sale al azar: haz otras cosas y duerme varias veces. En la nave, cruza la puerta negra, pasa la sala de huevos agachado y por la izquierda (si revientan muchos, te atrapa un tentáculo) y toca el orbe del planetario."},
-        {"t": "Apunta tu código", "d": "Encima del teclado hay grupos de rayas: cuenta cada grupo. Son las cifras 1, 2, 3 y 4 en un orden que cambia en cada partida.", "obtienes": "El código de 4 cifras de tu partida",
-         "ojo": "Las guías han visto 2341, 2134 y 2314: usa el de tu sueño."},
-        {"t": "Panel de luces y las tres puertas", "d": "Pulsa los cuatro botones hasta que coincidan las luces y baja la palanca (una guía lo resolvió con 4, 3, 4, 3, 1). Evita la puerta del centro: coge la leche de la sala de la izquierda y échala en la máquina de la derecha. Despiertas en la cama."},
-        {"parte": "Parte 3 · El rescate", "t": "Entra en South Point Airfield", "ref": "ee-alien-lab", "d": "Recinto vallado al sur de Hamlet. Embiste la verja o trepa por la izquierda; entra por la doble puerta del edificio o por la trampilla del tejado. Abajo, teclea tu código y baja en el ascensor."},
-        {"t": "Repite el panel y la leche", "d": "Mismo panel que en el sueño. Salta la sala del centro (radiación) y lleva la leche de la mesa de la izquierda a la máquina de la derecha: se abre una cápsula con el alienígena vivo."},
-        {"t": "Sácalo al exterior", "d": "Al cogerlo suelta gas tóxico: llévalo al ascensor y sal. El OVNI se lo lleva, acaba con los agentes que llegan y se despide en morse.", "obtienes": "Salud, resistencia y Focus al máximo para siempre",
-         "ojo": "GTA6 GPS lo describe como unos restos al final de un túnel que te llevas fuera; el final es el mismo."}
-      ]
+     "parte": "Parte 1 · La abducción",
+     "t": "Coche abandonado",
+     "pos": [
+      -5624,
+      3600
+     ],
+     "cuando": "De noche; lo más fiable, después de las 2:00",
+     "d": "En las carreteras secundarias junto al Starlet Motel aparece un coche con las luces parpadeando, las puertas abiertas y ropa por el suelo. Sale al azar: si no está, vete y vuelve otra noche.",
+     "ojo": "Una guía lo pone al noroeste del motel; mira en las dos direcciones."
     },
     {
-      "id": "ruta-portal",
-      "ancla": "ee-vc-portal",
-      "nombre": "Portal a la Vice City de 2002",
-      "resumen": "Una torre de radio en Key Lento, doce subestaciones de LPL en el orden del truco LIFEISPASSINGMEBY y, de noche, el portal del Reactor 2.",
-      "antes": ["Juega con Jason y no cambies de personaje", "No uses el viaje rápido: reinicia la secuencia", "Mejor desde el capítulo 3, con todo el mapa abierto; un helicóptero ahorra mucho"],
-      "recompensa": "Camisa hawaiana de Tommy Vercetti y su moto",
-      "aviso": "GTA6 GPS dice que cambiar a Lucia reinicia todo; otros jugadores cuentan que Lucia también puede hacerlo si va sola. Hay quien no ve el portal aun habiendo hecho todo: repasa que usaste solo el mando de la tabla.",
-      "fuentes": ["gta6gps-portal", "gtascoop-portal"],
-      "pasos": [
-        {"t": "Torre de radio de Badger R&D", "pos": [-2653, -6031], "d": "En Key Lento, junto a Nifty Threads Island Wear. Sube a la sala de arriba, enciende el interruptor y pulsa el botón junto a la tele: suena un efecto de Vice City y sale el logo del club Malibu."},
-        {"t": "Las 12 subestaciones, en orden", "grupo": "fijo",
-         "d": "En cada subestación de LPL busca el mando de la tabla: hay otros botones y palancas que no cuentan. Las letras de las paredes forman LIFEISPASSINGMEBY, así compruebas que estás en la buena (Hamlet tiene tres y Port Gellhorn dos). Los botones siguen el truco de PS2: D es círculo, A cuadrado, W triángulo y el punto, L1.",
-         "pasos": [
-           {"t": "Downtown Vice City", "etq": "L", "pos": [-945, -645], "d": "Cerca de Zenith. Pulsa el botón D."},
-           {"t": "Balsero", "etq": "IF", "pos": [-2712, 978], "d": "Cerca de la gasolinera Ron. Pulsa el botón D."},
-           {"t": "Key Lento", "etq": "EI", "pos": [-2058, -5621], "d": "Cerca de Chuck's Tackle & Shot. Pulsa el botón del punto."},
-           {"t": "Norte de Vice Beach", "etq": "S", "pos": [1043, 2264], "d": "Pulsa el botón A."},
-           {"t": "La Perle (norte de Vice City)", "etq": "P", "pos": [-599, 1548], "d": "Cerca de Quick Buck. Baja la palanca del punto."},
-           {"t": "Port Gellhorn", "etq": "A", "pos": [-6489, 3476], "d": "Cerca de June Warehouse. Baja la palanca A."},
-           {"t": "Hamlet", "etq": "SS", "pos": [-2194, -3391], "d": "Cerca de Payline Loans 247. Pulsa el botón A."},
-           {"t": "Gloriana Key", "etq": "IN", "pos": [726, -1357], "d": "Pulsa el botón A."},
-           {"t": "Oeste de Hamlet", "etq": "G", "pos": [-2998, -3167], "d": "Cerca del puesto Tropical Juice. Baja la palanca del punto."},
-           {"t": "Este de Port Gellhorn", "etq": "ME", "pos": [-6485, 2729], "d": "Cerca de Dirt Merchants. Baja la palanca W."},
-           {"t": "Hamlet (tercera)", "etq": "B", "pos": [-2830, -3587], "d": "Cerca de Globe Oil. Baja la palanca D."},
-           {"t": "Breakwater Quarry", "etq": "Y", "pos": [-3761, -1702], "d": "Al suroeste del aeropuerto. Baja la palanca W."}
-         ]},
-        {"t": "Espera el mensaje", "d": "Tras la duodécima llega un mensaje de un número desconocido: «U-235 REACTOR2 19-06»."},
-        {"t": "Reactor 2 de la central Tortoise Head", "pos": [-1586, -3609], "cuando": "De 19:00 a 6:00", "d": "Al este de Hamlet. Abre la puerta metálica del Reactor 2 y entra en el portal brillante."},
-        {"t": "El club Malibu de 2002", "d": "Jason se vuelve de polígonos, como en PS2, y Kent Paul habla con él. Para volver, sube por la escalera de atrás hacia Kent Paul: el portal de regreso sale solo.", "obtienes": "Camisa hawaiana de Tommy Vercetti y su moto (citada como Western Malibu Zombie Bobber)"}
-      ]
+     "t": "Sigue el rastro hasta la luz",
+     "d": "Enciende la linterna y sigue el rastro por el bosque hasta un claro con niebla y luz azul. El OVNI suelta a una persona desnuda y se va."
     },
     {
-      "id": "ruta-flush",
-      "ancla": "ee-toilet-qr",
-      "nombre": "The Final Flush (QR del aseo de Corsair Key)",
-      "resumen": "Un código QR en un váter te mete en la secta de los No Flushers: cena con el Dr. Merle, sigue su localizador hasta la depuradora de Hamlet y tírate por la cadena.",
-      "antes": ["Desde el capítulo 1", "La cita con Merle es de noche"],
-      "recompensa": "Más resistencia máxima para siempre",
-      "fuentes": ["gtascoop-flush"],
-      "pasos": [
-        {"t": "Póster «Stop! Don't Flush»", "cerca": "L1825", "d": "En el aseo de hombres de la única caseta de Corsair Key, al noreste de Key Lento. Escanéalo con la app WAiNK It (la cámara normal no lee QR) y responde TRUTH.",
-         "ojo": "Hay jugadores que lo encontraron también en otros aseos, como el del Nine1Nine."},
-        {"t": "Dr. Merle en Frank's Waffles", "pos": [-1210, -1222], "cuando": "De noche (de día la misión sale con candado)", "d": "En Tequesta. Siéntate con él y elige el código del mensaje (00-00-02). Se traga un localizador y os vais en su furgoneta."},
-        {"t": "Sigue el localizador", "lugar": "L263", "d": "Conduce según sus indicaciones hasta la depuradora de Hamlet. Aparca en la marca bajo el puente y síguelo a pie."},
-        {"t": "Entra sin que te vean", "d": "Con el conductor elige Defuse (estás arreglando la verja) y con los obreros, Lie. Los guardias solo vigilan la izquierda del edificio: entra por la derecha."},
-        {"t": "Panel de control", "d": "Pulsa los botones de las dos luces rojas para que las tres queden en verde y baja la palanca: se abre una escalera oculta."},
-        {"t": "Tira de la cadena y salta", "d": "Pulsa el botón rojo para enviar a Merle y salta tú a la cámara (si te vas sin saltar, no hay premio). Despiertas en casa.", "obtienes": "Resistencia máxima permanente"},
-        {"t": "Epílogo: búnker de Frampton Islands", "ref": "ee-frampton-bunker", "opcional": true, "d": "Merle reaparece después sin recordarte. Con el código 3612, el búnker guarda tres cuerpos: Merle, tu personaje y un hombre calvo."}
-      ]
+     "t": "Ayuda a la persona abducida",
+     "d": "Te ataca y se desploma. Elige ayudarla: te pide que le traigas su coche."
     },
     {
-      "id": "ruta-thrax",
-      "ancla": "veh-thrax-node",
-      "nombre": "Thrax de Andrew Node (pintadas de los No Flushers)",
-      "resumen": "Diez pintadas de váter por Vice Beach llevan al escondite de los No Flushers y de ahí a la mansión de Andrew Node, con su Thrax sin localizador.",
-      "antes": ["Desde el capítulo 2 según una guía; casi todos lo hicieron en el 3", "La app WAiNK"],
-      "recompensa": "Truffade Thrax sin localizador (registrarlo cuesta 70.000 $)",
-      "fuentes": ["gtascoop-thrax"],
-      "pasos": [
-        {"t": "Las 10 pintadas de váter azules", "grupo": "libre", "zona": "Vice Beach",
-         "d": "Son pequeños váteres azules pintados en la acera; escanéalos con WAiNK. Tras el primero, el grupo te pregunta algo: responde Yes (a un jugador se le atascó con No). Las posiciones son orientativas: si no está, mira las aceras de alrededor.",
-         "pasos": [
-           {"t": "Punta sur de Ocean Beach", "cerca": "L4838", "d": "Lado oeste de la calle, al sureste de Nola."},
-           {"t": "Junto a Podium Sports (este)", "zona": "Ocean Beach", "d": "Al este de la tienda."},
-           {"t": "Puente a Waxman Island", "cerca": "L3064", "d": "Extremo este del puente, acera sur, al oeste de la gasolinera LTD."},
-           {"t": "Venus Fitness", "zona": "Vice Beach", "d": "Al norte del gimnasio y al este de la tienda Aural Expert."},
-           {"t": "Bar Banana Hole", "cerca": "L43", "d": "Delante de la puerta."},
-           {"t": "Gran parque de Vice Beach", "zona": "Vice Beach", "d": "Extremo sur, al oeste de la calle de abajo."},
-           {"t": "Junto a Podium Sports (oeste)", "zona": "Ocean Beach", "d": "En la calle de la rotonda."},
-           {"t": "Banco Shorefront", "cerca": "L4853", "d": "Al este del banco y al sur de Easy Electronics."},
-           {"t": "Marshal's Jewelry", "zona": "Vice Beach", "d": "Al norte de la joyería, en el extremo este del gran aparcamiento de la playa."},
-           {"t": "Cruce de Oldby Island", "zona": "Vice Beach", "d": "En la calle del norte, frente a la gasolinera Ron."}
-         ]},
-        {"t": "Escondite de los No Flushers", "d": "Tras la décima te mandan su ubicación. Da la vuelta a la nota junto al garaje: el código es 8554013 (el teclado no muestra las cifras, ve despacio).", "obtienes": "Código del garaje: 8554013"},
-        {"t": "Lee las pruebas", "d": "El tablón con el mapa y los correos del portátil señalan la mansión de Andrew Node en Starfish Island."},
-        {"t": "Mansión de Starfish Island", "ref": "veh-thrax-node", "d": "La entrada tiene guardia: llega en barco desde los muelles del oeste o salta la valla y noquéalo. Es la casa en forma de L con embarcadero, al sur del anillo; la persiana blanca del garaje está a la izquierda y se sube a mano. Sales sin alarma ni nivel de búsqueda.", "obtienes": "Truffade Thrax sin localizador"}
-      ]
+     "t": "Vuelve al coche: te toca a ti",
+     "d": "De camino al coche vuelve el OVNI y te lleva. Despiertas tres días después.",
+     "obtienes": "Trofeo de bronce «The Truth Is Out There»"
     },
     {
-      "id": "ruta-gellhorn",
-      "ancla": "ee-serial-killer",
-      "nombre": "Asesino en serie de Port Gellhorn",
-      "resumen": "Carteles de turistas desaparecidos, el almacén del asesino, tres cuerpos y un final en una mina.",
-      "antes": ["Capítulo 2 (con Jason se puede adelantar algo en el 1)", "Mejor de noche: da más miedo"],
-      "recompensa": "Gafas únicas del asesino (cuentan para el 100 %) y relación de Jason y Lucia al máximo",
-      "fuentes": ["gtascoop-gellhorn"],
-      "pasos": [
-        {"t": "Carteles de desaparecidos", "lugar": "L304", "d": "En la recepción del Starlet Motel. Mira uno de cerca: se añade al teléfono una línea de pistas (nadie contesta todavía)."},
-        {"t": "Almacén frente al garaje de Moses", "pos": [-6444, 3287], "aprox": true, "d": "Nave larga y destartalada al otro lado de la calle del garaje de Moses. La persiana se cierra sola: rodea por la derecha y entra por un hueco de la pared."},
-        {"t": "Fotografía las taquillas", "d": "Sigue la luz hasta el cuarto rojo del fondo y saca una foto de cada una de las tres fotos: quedan en la galería como «Creepy Photos»."},
-        {"t": "Los tres cuerpos", "grupo": "libre", "d": "Tras examinar cada cuerpo, llama a la línea de pistas (Triángulo/Y). A partir del segundo contesta un «investigador».",
-         "pasos": [
-           {"t": "Coche hundido · Donald Miller", "zona": "Wild Hog Point", "d": "En una ensenada en U de Borrachero Sound, al sureste del hangar de Wild Hog Point, al oeste del garaje de Moses. Cuidado con los caimanes."},
-           {"t": "Caravana azul · Patrick Murray", "zona": "Norte de Port Gellhorn", "d": "Bajo el suelo de la única caravana con puerta del parque abandonado al norte del depósito de agua, al oeste de Hank's Waffles."},
-           {"t": "Coche rosa PRTYGRL · Susanne Keeble", "zona": "Gellhorn Ave", "d": "En el maletero, medio enterrado en el desguace junto al Pay 'n' Spray, frente al autocine."}
-         ]},
-        {"t": "Vuelve al almacén", "d": "La voz del teléfono te manda a una quinta taquilla con una foto de Jason y Lucia, y te duerme con cloroformo. Ve solo y armado."},
-        {"t": "La mina", "zona": "Lummox County", "d": "Con el otro personaje, sigue los mensajes hasta la mina (una guía la sitúa al norte-noroeste de la presa de Dawson). Quita las rocas de la caja, pelea con Alvin West y persíguelo cuesta abajo: no se le puede detener."},
-        {"t": "Gafas del asesino", "d": "Cógelas antes de irte.", "obtienes": "Gafas únicas y relación al máximo"}
-      ]
+     "parte": "Parte 2 · El sueño",
+     "t": "Duerme con el mismo personaje",
+     "d": "El sueño sale al azar: haz otras cosas y duerme varias veces. En la nave, cruza la puerta negra, pasa la sala de huevos agachado y por la izquierda (si revientan muchos, te atrapa un tentáculo) y toca el orbe del planetario."
     },
     {
-      "id": "ruta-karen",
-      "ancla": "ee-karen",
-      "nombre": "Karen de Lake Bonner",
-      "resumen": "Una vecina obsesionada con las normas de la comunidad: cuatro víctimas con su tarjeta y una nota que la hace salir.",
-      "antes": ["Después de medianoche", "La cortadora del capítulo 3 para la última víctima"],
-      "recompensa": "Ninguna: solo la historia",
-      "fuentes": ["gtascoop-karen"],
-      "pasos": [
-        {"t": "Barrio de Lake Bonner", "ref": "ee-karen", "cuando": "Después de medianoche", "d": "De día no hay nada. Cada cuerpo tiene una tarjeta con la «norma» que rompió."},
-        {"t": "Las cuatro víctimas", "grupo": "libre", "zona": "Lake Bonner", "d": "Examínalas todas: la historia no avanza hasta ver las cuatro.",
-         "pasos": [
-           {"t": "White Wash", "d": "Junto a la valla pintada."},
-           {"t": "Garden Waste", "d": "Dentro de un garaje."},
-           {"t": "Pool Fornicator", "d": "Fuera, junto a una piscina."},
-           {"t": "Noise Pollution", "d": "Dentro de un contenedor: corta el candado con la cortadora."}
-         ]},
-        {"t": "Casa del noroeste", "d": "Su puerta lateral está abierta. Entra, gira a la izquierda y lee la nota de la mesa: Karen te ataca con espray de pimienta y un cuchillo. Lleva un arma y la salud llena."}
-      ]
+     "t": "Apunta tu código",
+     "d": "Encima del teclado hay grupos de rayas: cuenta cada grupo. Son las cifras 1, 2, 3 y 4 en un orden que cambia en cada partida.",
+     "obtienes": "El código de 4 cifras de tu partida",
+     "ojo": "Las guías han visto 2341, 2134 y 2314: usa el de tu sueño."
     },
     {
-      "id": "ruta-satan",
-      "ancla": "ee-satan",
-      "nombre": "Los metaleros y el círculo del infierno",
-      "resumen": "Dos metaleros te llevan a una hoguera en el bosque y acabas peleando contra Satán al estilo Doom.",
-      "antes": ["Entre las 0:00 y las 4:00", "Jason o Lucia; sin capítulo mínimo conocido"],
-      "recompensa": "Escopeta Hellspawn Comshot 12, tatuaje y camiseta de Circles of Hell y más salud máxima",
-      "aviso": "GTA6 GPS lo describe como una pareja satánica con un juego de disparar a demonios: el premio es el mismo.",
-      "fuentes": ["gtascoop-satan", "gta6gps-ee"],
-      "pasos": [
-        {"t": "Casa de Circles of Hell", "ref": "ee-satan", "cuando": "De 0:00 a 4:00", "d": "Garaje abierto con rock a todo volumen en el norte de Port Gellhorn. Habla con Beelzebub y Dave y elige «Rock On» (o sé amable si las frases cambian)."},
-        {"t": "La furgoneta de Steve", "d": "Esperan a su amigo Steve the Serpent: cuando llega, súbete atrás."},
-        {"t": "La hoguera", "zona": "Bosque del norte de Kelly County", "d": "Mantén el botón de apuntar mirando al fuego. Si te desmayas, ve al trono y come lo que hay encima."},
-        {"t": "Pelea contra Satán", "d": "Con su barra en negro no le haces nada: mata a los que explotan, se pone roja y entonces dispárale. Muévete en círculos y aléjate de las cabras."},
-        {"t": "El trono", "d": "Despiertas en el trono tallado hacia las 9:00; la escopeta está debajo.", "obtienes": "Hellspawn Comshot 12, tatuaje, camiseta y más salud máxima"}
-      ]
+     "t": "Panel de luces y las tres puertas",
+     "d": "Pulsa los cuatro botones hasta que coincidan las luces y baja la palanca (una guía lo resolvió con 4, 3, 4, 3, 1). Evita la puerta del centro: coge la leche de la sala de la izquierda y échala en la máquina de la derecha. Despiertas en la cama."
     },
     {
-      "id": "ruta-cangrejo",
-      "ancla": "ee-giant-crab",
-      "nombre": "Puesto de investigación del cangrejo gigante",
-      "resumen": "Luz, contraseña, un cangrejo mutante y dos códigos hasta la caseta del muelle.",
-      "antes": ["Sin capítulo mínimo conocido"],
-      "recompensa": "Subfusil Crabshack VF5, unos 1.085 $ y una bolsa de billetes marcados",
-      "fuentes": ["gtascoop-outpost"],
-      "pasos": [
-        {"t": "Caja de fusibles", "ref": "ee-giant-crab", "d": "Por detrás y por el lateral de la casa principal: enciéndela."},
-        {"t": "Contraseña en el suelo", "d": "Entra, a la derecha, puerta roja y otra vez a la derecha: en el suelo del dormitorio hay palabras rayadas y solo CLEAVES queda sin tachar.", "obtienes": "Contraseña CLEAVES"},
-        {"t": "El ordenador", "d": "Elige CLEAVES (el orden de las opciones cambia) y lee el diario: el código de la caja es «el doble del éxito»."},
-        {"t": "El cangrejo gigante", "d": "Al cerrar sesión te salta encima: pulsa el botón rápido para quitártelo."},
-        {"t": "Caja fuerte 0072", "ref": "caja-pelican-outpost", "d": "En el laboratorio de fuera, la tablilla marca el espécimen 0036 como el bueno: el doble es 0072. La caja está junto al ordenador.", "obtienes": "Unos 1.085 $ y la nota «Emergency Go Protocol 0212»"},
-        {"t": "Caseta del muelle 0212", "ref": "arma-crabshack-vf5", "d": "Sal por detrás, cruza la verja hacia el sur y baja por el muelle. Dentro hay una moto de agua para irte.", "obtienes": "Crabshack VF5 y billetes marcados"}
-      ]
+     "parte": "Parte 3 · El rescate",
+     "t": "Entra en South Point Airfield",
+     "ref": "ee-alien-lab",
+     "d": "Recinto vallado al sur de Hamlet. Embiste la verja o trepa por la izquierda; entra por la doble puerta del edificio o por la trampilla del tejado. Abajo, teclea tu código y baja en el ascensor."
     },
     {
-      "id": "ruta-hulk",
-      "ancla": "ee-red-hulk",
-      "nombre": "Kyle, el «Red Hulk»",
-      "resumen": "Tres encargos de Kyle McKittrick: sus fresas químicas lo acaban convirtiendo en un mutante rojo.",
-      "antes": ["Capítulo 2 para empezar; el final, en el capítulo 3"],
-      "recompensa": "Hasta 6.400 $, resistencia máxima (la primera fresa) y su avioneta Mallard",
-      "fuentes": ["gtascoop-hulk"],
-      "pasos": [
-        {"t": "Cartel de Kyle", "lugar": "L304", "d": "En la pared de fuera de la recepción del Starlet Motel. Empieza «Check Out McKittrick Farm»."},
-        {"t": "Fumiga el campo", "lugar": "L4397", "d": "Vuela su avioneta fumigadora sobre un campo de la granja.", "obtienes": "400 $"},
-        {"t": "Recoge los químicos", "zona": "Leonard County", "d": "Al día siguiente llega su mensaje: trae una furgoneta de químicos de la banda Final Chapter, pagando 5.000 $ o a tiros. Acepta y cómete la primera fresa que te ofrece.", "obtienes": "1.000 $ y resistencia máxima permanente (solo esa primera fresa)"},
-        {"t": "Espera al capítulo 3", "d": "Su último mensaje puede tardar varias semanas de juego."},
-        {"t": "«Buddy? (Check on Kyle)»", "lugar": "L4397", "d": "La policía ha rodeado la granja y Kyle sale del granero transformado.",
-         "opciones": [["Con la policía", "Di que eres su amigo, entra en el granero con traje y pelea con Kyle. 5.000 $. No intentes coger el cuerpo: te aplasta."],
-                      ["No te metas", "No hables con el jefe de policía y escóndete. Sin dinero, pero luego puedes hablar con Kyle y abrazarlo (cuesta algo de salud)."]],
-         "obtienes": "Su avioneta Mallard al acabar"}
-      ]
+     "t": "Repite el panel y la leche",
+     "d": "Mismo panel que en el sueño. Salta la sala del centro (radiación) y lleva la leche de la mesa de la izquierda a la máquina de la derecha: se abre una cápsula con el alienígena vivo."
     },
     {
-      "id": "ruta-skunk",
-      "ancla": "ee-skunk-ape",
-      "nombre": "Skunk Ape y la cacería de Kirk",
-      "resumen": "Un avistamiento en Gambit Bay, un cartel en Hamlet y los tres trabajos de Kirk por los pantanos.",
-      "antes": ["Primer trabajo desde el capítulo 1; el último, solo con Lucia desde el capítulo 2"],
-      "recompensa": "Hasta 11.000 $ y el rifle tranquilizante Mister Mangrove Laird 350",
-      "fuentes": ["gtascoop-skunk"],
-      "pasos": [
-        {"t": "Avistamiento en Gambit Bay", "lugar": "L3450", "d": "Con la lancha de Jason, cruza la bahía hasta la carretera sin salida del lado oeste de la península. Usa Focus con los ruidos, persigue a la criatura e inspecciona la efigie del árbol: el gas te deja K.O."},
-        {"t": "Cartel de Kirk", "lugar": "L4719", "d": "En el bar Skeeter's de Hamlet (hay más en Key Lento). Léelo para tener a Kirk en el teléfono y llámalo después del avistamiento."},
-        {"t": "Search for the Skunk Ape", "lugar": "L3448", "cuando": "De noche", "d": "Sigue su dron con la linterna, mira el comedero y las marcas de garras, persigue a la criatura e inspecciona la efigie. Cuando cargue el jabalí, corre a la camioneta sin disparar.", "obtienes": "1.000 $"},
-        {"t": "Search for Tree Effigies", "grupo": "libre", "zona": "Pelican Valley", "cuando": "De día", "d": "Kirk escribe días después. Fotografía tres efigies dentro del círculo (el minimapa se apaga: usa el mapa grande).",
-         "pasos": [
-           {"t": "Efigie del oeste", "d": "En el borde oeste del círculo."},
-           {"t": "Efigie del sur", "d": "Al sur del icono de Kirk, bajo el nombre de Pelican Valley."},
-           {"t": "Efigie del noreste", "d": "Al otro lado del agua."}
-         ]},
-        {"t": "Help Kirk Find Mr. Mangrove", "ref": "ee-skunk-ape", "cuando": "Solo Lucia, de noche", "d": "Empieza en Cottonmouth Lake. Caza desde el helicóptero con el rifle tranquilizante, entra en la cabaña de la derecha y juega el sueño de rana y mosca. Guarda antes: no se puede repetir.",
-         "opciones": [["Dispara a Mr. Mangrove", "Lo suben al helicóptero para venderlo, despierta y lo derriba. 10.000 $."], ["Dispara a Kirk", "Mr. Mangrove se lo lleva al pantano. Sin dinero."], ["No dispares", "Mr. Mangrove mata a Kirk y desaparece. Sin dinero."]],
-         "obtienes": "Rifle Mister Mangrove Laird 350"}
-      ]
-    },
-    {
-      "id": "ruta-bunker",
-      "ancla": "ee-brainwash",
-      "nombre": "Búnkeres del presidente y lavado de cerebro",
-      "resumen": "Un veterano de Downtown lleva al búnker del presidente, su caja da el código de un sitio negro de la IAA y allí está el programa de lavado de cerebro.",
-      "antes": ["Sin capítulo mínimo conocido", "Empieza de día", "Lleva linterna: los búnkeres están a oscuras"],
-      "recompensa": "Pistolas Russo's 1922 y Brainwasher 1922, fusil Cold War 556, un tanque y Focus permanente",
-      "fuentes": ["gtascoop-bunker", "gtascoop-brainwash"],
-      "pasos": [
-        {"parte": "El rastro del presidente", "t": "Veterano en el memorial", "zona": "Catalan Blvd, Downtown Vice City", "cuando": "De día", "d": "Junto al memorial Friends of Freedom hay un anciano: pregúntale qué pasó de verdad. Es Jose Bermudez y te cita en Little Cuba."},
-        {"t": "Piso de Jose", "zona": "NW 4th Avenue, Little Cuba", "d": "Edificio rosa con banderas cubanas. Mira el plano del refugio, escucha entera la grabación de la mesa (números de radio) y fíjate en la fecha de la foto «Sharktooth Island»."},
-        {"t": "Búnker del presidente (010317)", "ref": "puerta-bunker-presidente", "d": "En una isla al norte de Waning Sands: ve en barco. Por el túnel, primera a la derecha para dar la luz. Sobre una mesa, una foto del presidente con un alienígena en 1962."},
-        {"t": "Caja del despacho (2975)", "ref": "caja-bunker-presidente", "d": "Siéntate, abre el cajón y habla por el teléfono: escucha la radio hasta «Protocol #2». Un documento da ese protocolo como 2341: si 2975 no abre, ordena así los números de la radio.", "obtienes": "Pistola Russo's 1922 y una foto con «OBSESS» detrás (= 085355)"},
-        {"parte": "El sitio negro de la IAA", "t": "Escotilla de Big Pine (085355)", "ref": "puerta-bunker-escotilla", "d": "En la carretera al sur de la Ammu-Nation del norte de Mariana County: no el edificio cerrado, sino la escotilla del suelo con el teclado en un árbol. Abajo, da la luz al fondo a la izquierda y abre la puerta principal desde la sala de control."},
-        {"t": "Hangar", "ref": "arma-cold-war-556", "d": "En el hangar principal.", "obtienes": "Fusil Cold War 556 y un tanque Hauners Ridgway (vuelve a aparecer si lo pierdes)"},
-        {"parte": "El lavado de cerebro", "t": "La silla del monitor", "d": "En la sala de control pulsa el otro botón; vuelve al pasillo por la izquierda: la puerta cerrada se ha abierto. Siéntate frente al monitor encendido."},
-        {"t": "Bucle de la oficina", "ref": "puerta-bunker-lavado", "d": "El reloj de recepción te lleva del pasado (limpio) al futuro (en ruinas). Contesta los teléfonos rojos: el de tu sala, el de la oficina con el cristal roto (futuro) y el de la puerta con teclado 090607 (pasado). En el ordenador, «President Russo 0612» y elige «Find the Source»; contesta el teléfono del laboratorio.", "obtienes": "Códigos 090607 y President Russo 0612"},
-        {"t": "Pistola del laboratorio", "d": "En el futuro, mira la foto del laboratorio y acércate hasta que la pantalla se ponga roja: la pistola está en la vitrina de abajo.", "obtienes": "Brainwasher 1922"},
-        {"t": "Break the Cycle", "d": "Vuelve al pasado y elige «Break the Cycle» en el ordenador. Cruza las puertas rojas: Russo huye por el pasillo y tienes que matarlo (herirlo no vale; apunta a la cabeza). Si escapa, el bucle se reinicia.", "obtienes": "Focus permanente"}
-      ]
-    },
-    {
-      "id": "ruta-cementerio",
-      "ancla": "ee-pet-cemetery",
-      "nombre": "Cementerio de mascotas y gato fantasma",
-      "resumen": "Un gato negro aparece dos veces en Grayson; después se abre un edificio con una revista y el gato te lleva a las tumbas.",
-      "antes": ["Con Jason (el tatuaje es suyo)", "De día: de noche el gato casi no se ve"],
-      "recompensa": "Tatuaje Zombie Deer y la curiosidad «Pet Cemetery» de WAiNK",
-      "fuentes": ["gtascoop-cemetery", "gta6gps-ee"],
-      "pasos": [
-        {"t": "El gato negro, dos veces", "grupo": "libre", "d": "Acércate: se desvanece con un maullido triste. Uno está junto a la tienda de cebos y otro cerca de la tienda de bicis. Si no sale, vete a dormir y vuelve.",
-         "pasos": [
-           {"t": "Primer avistamiento", "pos": [-5768, 6706], "d": "Uno de los dos sitios que marca GTA6 GPS."},
-           {"t": "Segundo avistamiento", "pos": [-5497, 6973], "d": "El otro sitio."}
-         ]},
-        {"t": "El edificio cerrado", "d": "Al noreste de la tienda de cebos, la puerta que siempre está cerrada se abre y el gato espera dentro. Escanea con WAiNK la revista bajo la mesa.", "obtienes": "Tatuaje Zombie Deer"},
-        {"t": "Las tumbas", "zona": "Bosque al sur de Grayson, junto a la SR-73", "d": "Sigue al gato hasta el claro de las lápidas y escanea el altar.", "obtienes": "Curiosidad «Pet Cemetery»"}
-      ]
+     "t": "Sácalo al exterior",
+     "d": "Al cogerlo suelta gas tóxico: llévalo al ascensor y sal al exterior.",
+     "obtienes": "Salud, resistencia y Focus al máximo para siempre",
+     "ojo": "GTA6 GPS lo describe como unos restos al final de un túnel que te llevas fuera; el final es el mismo.",
+     "sp": "El OVNI se lo lleva, acaba con los agentes que llegan y se despide en morse."
     }
-  ]
+   ],
+   "guia": "Desde el capítulo 2 y de noche, busca un coche abandonado en las carreteras junto al Starlet Motel y sigue el rastro hasta el OVNI: te abduce y salta el trofeo. Después, duerme con el mismo personaje hasta soñar con la nave; allí apuntas el código del teclado (cambia en cada partida) y aprendes el puzle de las luces y la leche. Con eso, entra en South Point Airfield, repite el puzle y saca al alienígena: el premio es salud, resistencia y Focus al máximo."
+  },
+  {
+   "id": "ruta-portal",
+   "ancla": "ee-vc-portal",
+   "nombre": "Portal a la Vice City de 2002",
+   "resumen": "Una torre de radio en Key Lento, doce subestaciones de LPL en el orden del truco LIFEISPASSINGMEBY y, de noche, el portal del Reactor 2.",
+   "antes": [
+    "Juega con Jason y no cambies de personaje",
+    "No uses el viaje rápido: reinicia la secuencia",
+    "Mejor desde el capítulo 3, con todo el mapa abierto; un helicóptero ahorra mucho"
+   ],
+   "recompensa": "Camisa hawaiana de Tommy Vercetti y su moto",
+   "aviso": "GTA6 GPS dice que cambiar a Lucia reinicia todo; otros jugadores cuentan que Lucia también puede hacerlo si va sola. Hay quien no ve el portal aun habiendo hecho todo: repasa que usaste solo el mando de la tabla.",
+   "fuentes": [
+    "gta6gps-portal",
+    "gtascoop-portal"
+   ],
+   "pasos": [
+    {
+     "t": "Torre de radio de Badger R&D",
+     "pos": [
+      -2653,
+      -6031
+     ],
+     "d": "En Key Lento, junto a Nifty Threads Island Wear. Sube a la sala de arriba, enciende el interruptor y pulsa el botón junto a la tele: suena un efecto de Vice City y sale el logo del club Malibu."
+    },
+    {
+     "t": "Las 12 subestaciones, en orden",
+     "grupo": "fijo",
+     "d": "En cada subestación de LPL busca el mando de la tabla: hay otros botones y palancas que no cuentan. Las letras de las paredes forman LIFEISPASSINGMEBY, así compruebas que estás en la buena (Hamlet tiene tres y Port Gellhorn dos). Los botones siguen el truco de PS2: D es círculo, A cuadrado, W triángulo y el punto, L1.",
+     "pasos": [
+      {
+       "t": "Downtown Vice City",
+       "etq": "L",
+       "pos": [
+        -945,
+        -645
+       ],
+       "d": "Cerca de Zenith. Pulsa el botón D."
+      },
+      {
+       "t": "Balsero",
+       "etq": "IF",
+       "pos": [
+        -2712,
+        978
+       ],
+       "d": "Cerca de la gasolinera Ron. Pulsa el botón D."
+      },
+      {
+       "t": "Key Lento",
+       "etq": "EI",
+       "pos": [
+        -2058,
+        -5621
+       ],
+       "d": "Cerca de Chuck's Tackle & Shot. Pulsa el botón del punto."
+      },
+      {
+       "t": "Norte de Vice Beach",
+       "etq": "S",
+       "pos": [
+        1043,
+        2264
+       ],
+       "d": "Pulsa el botón A."
+      },
+      {
+       "t": "La Perle (norte de Vice City)",
+       "etq": "P",
+       "pos": [
+        -599,
+        1548
+       ],
+       "d": "Cerca de Quick Buck. Baja la palanca del punto."
+      },
+      {
+       "t": "Port Gellhorn",
+       "etq": "A",
+       "pos": [
+        -6489,
+        3476
+       ],
+       "d": "Cerca de June Warehouse. Baja la palanca A."
+      },
+      {
+       "t": "Hamlet",
+       "etq": "SS",
+       "pos": [
+        -2194,
+        -3391
+       ],
+       "d": "Cerca de Payline Loans 247. Pulsa el botón A."
+      },
+      {
+       "t": "Gloriana Key",
+       "etq": "IN",
+       "pos": [
+        726,
+        -1357
+       ],
+       "d": "Pulsa el botón A."
+      },
+      {
+       "t": "Oeste de Hamlet",
+       "etq": "G",
+       "pos": [
+        -2998,
+        -3167
+       ],
+       "d": "Cerca del puesto Tropical Juice. Baja la palanca del punto."
+      },
+      {
+       "t": "Este de Port Gellhorn",
+       "etq": "ME",
+       "pos": [
+        -6485,
+        2729
+       ],
+       "d": "Cerca de Dirt Merchants. Baja la palanca W."
+      },
+      {
+       "t": "Hamlet (tercera)",
+       "etq": "B",
+       "pos": [
+        -2830,
+        -3587
+       ],
+       "d": "Cerca de Globe Oil. Baja la palanca D."
+      },
+      {
+       "t": "Breakwater Quarry",
+       "etq": "Y",
+       "pos": [
+        -3761,
+        -1702
+       ],
+       "d": "Al suroeste del aeropuerto. Baja la palanca W."
+      }
+     ]
+    },
+    {
+     "t": "Espera el mensaje",
+     "d": "Tras la duodécima llega un mensaje de un número desconocido: «U-235 REACTOR2 19-06»."
+    },
+    {
+     "t": "Reactor 2 de la central Tortoise Head",
+     "pos": [
+      -1586,
+      -3609
+     ],
+     "cuando": "De 19:00 a 6:00",
+     "d": "Al este de Hamlet. Abre la puerta metálica del Reactor 2 y entra en el portal brillante."
+    },
+    {
+     "t": "El club Malibu de 2002",
+     "d": "El portal te lleva al club Malibu de 2002, con el aspecto del juego original. Para volver, sube por la escalera de atrás: el portal de regreso sale solo.",
+     "obtienes": "Camisa hawaiana de Tommy Vercetti y su moto (citada como Western Malibu Zombie Bobber)",
+     "sp": "Jason se vuelve de polígonos, como en PS2, y Kent Paul habla con él."
+    }
+   ],
+   "guia": "Con Jason, sin cambiar de personaje ni usar el viaje rápido: enciende la sala de la torre Badger R&D de Key Lento, recorre las 12 subestaciones de LPL en orden usando solo el mando indicado en cada una (las letras de las paredes forman LIFEISPASSINGMEBY) y, tras el mensaje del Reactor 2, entra de noche en el portal de la central Tortoise Head. Vuelves con la camisa de Tommy Vercetti y su moto."
+  },
+  {
+   "id": "ruta-flush",
+   "ancla": "ee-toilet-qr",
+   "nombre": "The Final Flush (QR del aseo de Corsair Key)",
+   "resumen": "Un código QR en un váter te mete en la secta de los No Flushers: cena con el Dr. Merle, sigue su localizador hasta la depuradora de Hamlet y tírate por la cadena.",
+   "antes": [
+    "Desde el capítulo 1",
+    "La cita con Merle es de noche"
+   ],
+   "recompensa": "Más resistencia máxima para siempre",
+   "fuentes": [
+    "gtascoop-flush"
+   ],
+   "pasos": [
+    {
+     "t": "Póster «Stop! Don't Flush»",
+     "cerca": "L1825",
+     "d": "En el aseo de hombres de la única caseta de Corsair Key, al noreste de Key Lento. Escanéalo con la app WAiNK It (la cámara normal no lee QR) y responde TRUTH.",
+     "ojo": "Hay jugadores que lo encontraron también en otros aseos, como el del Nine1Nine."
+    },
+    {
+     "t": "Dr. Merle en Frank's Waffles",
+     "pos": [
+      -1210,
+      -1222
+     ],
+     "cuando": "De noche (de día la misión sale con candado)",
+     "d": "En Tequesta. Siéntate con él y elige el código del mensaje (00-00-02). Se traga un localizador y os vais en su furgoneta."
+    },
+    {
+     "t": "Sigue el localizador",
+     "lugar": "L263",
+     "d": "Conduce según sus indicaciones hasta la depuradora de Hamlet. Aparca en la marca bajo el puente y síguelo a pie."
+    },
+    {
+     "t": "Entra sin que te vean",
+     "d": "Con el conductor elige Defuse (estás arreglando la verja) y con los obreros, Lie. Los guardias solo vigilan la izquierda del edificio: entra por la derecha."
+    },
+    {
+     "t": "Panel de control",
+     "d": "Pulsa los botones de las dos luces rojas para que las tres queden en verde y baja la palanca: se abre una escalera oculta."
+    },
+    {
+     "t": "Tira de la cadena y salta",
+     "d": "Pulsa el botón rojo para enviar a Merle y salta tú a la cámara (si te vas sin saltar, no hay premio). Despiertas en casa.",
+     "obtienes": "Resistencia máxima permanente"
+    },
+    {
+     "t": "Epílogo: búnker de Frampton Islands",
+     "ref": "ee-frampton-bunker",
+     "opcional": true,
+     "d": "Más adelante merece la pena abrir el búnker de Frampton Islands (código 3612).",
+     "sp": "Merle reaparece después sin recordarte, y en el búnker hay tres cuerpos: Merle, tu personaje y un hombre calvo."
+    }
+   ],
+   "guia": "Escanea con WAiNK el póster del aseo de Corsair Key y responde TRUTH. De noche, cita en Frank's Waffles con el Dr. Merle (código 00-00-02), síguelo hasta la depuradora de Hamlet sin que te vean, abre la escalera con el panel (las tres luces en verde) y salta a la cámara después de él: así se gana la resistencia."
+  },
+  {
+   "id": "ruta-thrax",
+   "ancla": "veh-thrax-node",
+   "nombre": "Thrax de Andrew Node (pintadas de los No Flushers)",
+   "resumen": "Diez pintadas de váter por Vice Beach llevan al escondite de los No Flushers y de ahí a la mansión de Andrew Node, con su Thrax sin localizador.",
+   "antes": [
+    "Desde el capítulo 2 según una guía; casi todos lo hicieron en el 3",
+    "La app WAiNK"
+   ],
+   "recompensa": "Truffade Thrax sin localizador (registrarlo cuesta 70.000 $)",
+   "fuentes": [
+    "gtascoop-thrax"
+   ],
+   "pasos": [
+    {
+     "t": "Las 10 pintadas de váter azules",
+     "grupo": "libre",
+     "zona": "Vice Beach",
+     "d": "Son pequeños váteres azules pintados en la acera; escanéalos con WAiNK. Tras el primero, el grupo te pregunta algo: responde Yes (a un jugador se le atascó con No). Las posiciones son orientativas: si no está, mira las aceras de alrededor.",
+     "pasos": [
+      {
+       "t": "Punta sur de Ocean Beach",
+       "cerca": "L4838",
+       "d": "Lado oeste de la calle, al sureste de Nola."
+      },
+      {
+       "t": "Junto a Podium Sports (este)",
+       "zona": "Ocean Beach",
+       "d": "Al este de la tienda."
+      },
+      {
+       "t": "Puente a Waxman Island",
+       "cerca": "L3064",
+       "d": "Extremo este del puente, acera sur, al oeste de la gasolinera LTD."
+      },
+      {
+       "t": "Venus Fitness",
+       "zona": "Vice Beach",
+       "d": "Al norte del gimnasio y al este de la tienda Aural Expert."
+      },
+      {
+       "t": "Bar Banana Hole",
+       "cerca": "L43",
+       "d": "Delante de la puerta."
+      },
+      {
+       "t": "Gran parque de Vice Beach",
+       "zona": "Vice Beach",
+       "d": "Extremo sur, al oeste de la calle de abajo."
+      },
+      {
+       "t": "Junto a Podium Sports (oeste)",
+       "zona": "Ocean Beach",
+       "d": "En la calle de la rotonda."
+      },
+      {
+       "t": "Banco Shorefront",
+       "cerca": "L4853",
+       "d": "Al este del banco y al sur de Easy Electronics."
+      },
+      {
+       "t": "Marshal's Jewelry",
+       "zona": "Vice Beach",
+       "d": "Al norte de la joyería, en el extremo este del gran aparcamiento de la playa."
+      },
+      {
+       "t": "Cruce de Oldby Island",
+       "zona": "Vice Beach",
+       "d": "En la calle del norte, frente a la gasolinera Ron."
+      }
+     ]
+    },
+    {
+     "t": "Escondite de los No Flushers",
+     "d": "Tras la décima te mandan su ubicación. Da la vuelta a la nota junto al garaje: el código es 8554013 (el teclado no muestra las cifras, ve despacio).",
+     "obtienes": "Código del garaje: 8554013"
+    },
+    {
+     "t": "Lee las pruebas",
+     "d": "El tablón con el mapa y los correos del portátil señalan la mansión de Andrew Node en Starfish Island."
+    },
+    {
+     "t": "Mansión de Starfish Island",
+     "ref": "veh-thrax-node",
+     "d": "La entrada tiene guardia: llega en barco desde los muelles del oeste o salta la valla y noquéalo. Es la casa en forma de L con embarcadero, al sur del anillo; la persiana blanca del garaje está a la izquierda y se sube a mano. Sales sin alarma ni nivel de búsqueda.",
+     "obtienes": "Truffade Thrax sin localizador"
+    }
+   ],
+   "guia": "Escanea con WAiNK las diez pintadas de váteres azules de Vice Beach, en cualquier orden (al primer mensaje, responde Yes). Te mandan al escondite de los No Flushers: el garaje se abre con 8554013 y sus pruebas señalan la mansión de Andrew Node en Starfish Island, de donde sacas su Thrax sin localizador."
+  },
+  {
+   "id": "ruta-gellhorn",
+   "ancla": "ee-serial-killer",
+   "nombre": "Asesino en serie de Port Gellhorn",
+   "resumen": "Carteles de turistas desaparecidos, el almacén del asesino, tres cuerpos y un final en una mina.",
+   "antes": [
+    "Capítulo 2 (con Jason se puede adelantar algo en el 1)",
+    "Mejor de noche: da más miedo"
+   ],
+   "recompensa": "Gafas únicas del asesino (cuentan para el 100 %) y relación de Jason y Lucia al máximo",
+   "fuentes": [
+    "gtascoop-gellhorn"
+   ],
+   "pasos": [
+    {
+     "t": "Carteles de desaparecidos",
+     "lugar": "L304",
+     "d": "En la recepción del Starlet Motel. Mira uno de cerca: se añade al teléfono una línea de pistas (nadie contesta todavía)."
+    },
+    {
+     "t": "Almacén frente al garaje de Moses",
+     "d": "Nave larga y destartalada al otro lado de la calle del garaje de Moses. La persiana se cierra sola: rodea por la derecha y entra por un hueco de la pared.",
+     "ref": "turista-917811"
+    },
+    {
+     "t": "Fotografía las taquillas",
+     "d": "Sigue la luz hasta el cuarto rojo del fondo y saca una foto de cada una de las tres fotos: quedan en la galería como «Creepy Photos»."
+    },
+    {
+     "t": "Los tres cuerpos",
+     "grupo": "libre",
+     "d": "Cada foto lleva a un sitio. Examina lo que encuentres y llama a la línea de pistas (Triángulo/Y) después de cada uno.",
+     "pasos": [
+      {
+       "t": "Coche hundido · Donald Miller",
+       "d": "En una ensenada en U de Borrachero Sound, al sureste del hangar de Wild Hog Point, al oeste del garaje de Moses. Cuidado con los caimanes.",
+       "ref": "turista-917810"
+      },
+      {
+       "t": "Caravana azul · Patrick Murray",
+       "d": "Bajo el suelo de la única caravana con puerta del parque abandonado al norte del depósito de agua, al oeste de Hank's Waffles.",
+       "ref": "turista-917813"
+      },
+      {
+       "t": "Coche rosa PRTYGRL · Susanne Keeble",
+       "d": "En el maletero, medio enterrado en el desguace junto al Pay 'n' Spray, frente al autocine.",
+       "ref": "turista-917850"
+      }
+     ],
+     "ojo": "Los puntos son los de GTA6 GPS para esta historia; qué cuerpo va en cada punto lo hemos deducido de las guías.",
+     "sp": "Son los cuerpos de los tres turistas; a partir del segundo, en la línea contesta un «investigador»."
+    },
+    {
+     "t": "Vuelve al almacén",
+     "d": "Cuando acabes con los tres, vuelve al almacén, mejor solo y armado.",
+     "sp": "La voz del teléfono te manda a una quinta taquilla con una foto de Jason y Lucia y te duerme con cloroformo."
+    },
+    {
+     "t": "La mina",
+     "d": "Sigue los mensajes con el otro personaje hasta una mina de Lummox County, al norte-noroeste de la presa de Dawson.",
+     "ref": "turista-918956",
+     "sp": "Tu pareja está encerrada en una caja bajo unas rocas. El asesino es Alvin West, la voz de la línea de pistas: pelea con él y persíguelo cuesta abajo; no se le puede detener."
+    },
+    {
+     "t": "Gafas del asesino",
+     "d": "Cógelas antes de irte.",
+     "obtienes": "Gafas únicas y relación al máximo"
+    }
+   ],
+   "guia": "Desde el capítulo 2, mira los carteles de desaparecidos del Starlet Motel, entra en el almacén frente al garaje de Moses por un hueco lateral y fotografía las tres fotos de las taquillas. Cada foto lleva a un sitio de Port Gellhorn: examina lo que hay y llama a la línea de pistas cada vez. La historia sigue sola hasta un final con pelea; no te vayas sin recoger las gafas."
+  },
+  {
+   "id": "ruta-karen",
+   "ancla": "ee-karen",
+   "nombre": "Karen de Lake Bonner",
+   "resumen": "Una vecina obsesionada con las normas de la comunidad: cuatro víctimas con su tarjeta y una nota que la hace salir.",
+   "antes": [
+    "Después de medianoche",
+    "La cortadora del capítulo 3 para la última víctima"
+   ],
+   "recompensa": "Ninguna: solo la historia",
+   "fuentes": [
+    "gtascoop-karen"
+   ],
+   "pasos": [
+    {
+     "t": "Barrio de Lake Bonner",
+     "ref": "ee-karen",
+     "cuando": "Después de medianoche",
+     "d": "De día no hay nada. Cada cuerpo tiene una tarjeta con la «norma» que rompió."
+    },
+    {
+     "t": "Las cuatro víctimas",
+     "grupo": "libre",
+     "zona": "Lake Bonner",
+     "d": "Examínalas todas: la historia no avanza hasta ver las cuatro.",
+     "pasos": [
+      {
+       "t": "White Wash",
+       "d": "Junto a la valla pintada."
+      },
+      {
+       "t": "Garden Waste",
+       "d": "Dentro de un garaje."
+      },
+      {
+       "t": "Pool Fornicator",
+       "d": "Fuera, junto a una piscina."
+      },
+      {
+       "t": "Noise Pollution",
+       "d": "Dentro de un contenedor: corta el candado con la cortadora."
+      }
+     ]
+    },
+    {
+     "t": "Casa del noroeste",
+     "d": "Su puerta lateral está abierta. Entra, gira a la izquierda y lee la nota de la mesa. Ve con un arma y la salud llena.",
+     "sp": "Al dejar la nota, Karen te ataca con espray de pimienta y un cuchillo. No hay recompensa."
+    }
+   ],
+   "guia": "Después de medianoche, recorre Lake Bonner hasta ver las cuatro víctimas (la última está en un contenedor: hace falta la cortadora del capítulo 3). Luego se abre la puerta lateral de la casa del noroeste: lee la nota de la mesa con un arma a mano."
+  },
+  {
+   "id": "ruta-satan",
+   "ancla": "ee-satan",
+   "nombre": "Los metaleros y el círculo del infierno",
+   "resumen": "Dos metaleros te llevan a una hoguera en el bosque y acabas peleando contra Satán al estilo Doom.",
+   "antes": [
+    "Entre las 0:00 y las 4:00",
+    "Jason o Lucia; sin capítulo mínimo conocido"
+   ],
+   "recompensa": "Escopeta Hellspawn Comshot 12, tatuaje y camiseta de Circles of Hell y más salud máxima",
+   "aviso": "GTA6 GPS lo describe como una pareja satánica con un juego de disparar a demonios: el premio es el mismo.",
+   "fuentes": [
+    "gtascoop-satan",
+    "gta6gps-ee"
+   ],
+   "pasos": [
+    {
+     "t": "Casa de Circles of Hell",
+     "ref": "ee-satan",
+     "cuando": "De 0:00 a 4:00",
+     "d": "Garaje abierto con rock a todo volumen en el norte de Port Gellhorn. Habla con Beelzebub y Dave y elige «Rock On» (o sé amable si las frases cambian)."
+    },
+    {
+     "t": "La furgoneta de Steve",
+     "d": "Esperan a su amigo Steve the Serpent: cuando llega, súbete atrás."
+    },
+    {
+     "t": "La hoguera",
+     "zona": "Bosque del norte de Kelly County",
+     "d": "Mantén el botón de apuntar mirando al fuego. Si te desmayas, ve al trono y come lo que hay encima."
+    },
+    {
+     "t": "Pelea contra Satán",
+     "d": "Con su barra en negro no le haces nada: mata a los que explotan, se pone roja y entonces dispárale. Muévete en círculos y aléjate de las cabras."
+    },
+    {
+     "t": "El trono",
+     "d": "Despiertas en el trono tallado hacia las 9:00; la escopeta está debajo.",
+     "obtienes": "Hellspawn Comshot 12, tatuaje, camiseta y más salud máxima"
+    }
+   ],
+   "guia": "Entre medianoche y las 4:00, ve al garaje con rock a todo volumen del norte de Port Gellhorn, sé amable con los dos metaleros y súbete a su furgoneta. En la hoguera del bosque, mira fijamente al fuego. Viene una pelea al estilo Doom: el jefe solo recibe daño cuando su barra se pone roja. Al despertar, la escopeta está bajo el trono."
+  },
+  {
+   "id": "ruta-cangrejo",
+   "ancla": "ee-giant-crab",
+   "nombre": "Puesto de investigación del cangrejo gigante",
+   "resumen": "Luz, contraseña, un cangrejo mutante y dos códigos hasta la caseta del muelle.",
+   "antes": [
+    "Sin capítulo mínimo conocido"
+   ],
+   "recompensa": "Subfusil Crabshack VF5, unos 1.085 $ y una bolsa de billetes marcados",
+   "fuentes": [
+    "gtascoop-outpost"
+   ],
+   "pasos": [
+    {
+     "t": "Caja de fusibles",
+     "ref": "ee-giant-crab",
+     "d": "Por detrás y por el lateral de la casa principal: enciéndela."
+    },
+    {
+     "t": "Contraseña en el suelo",
+     "d": "Entra, a la derecha, puerta roja y otra vez a la derecha: en el suelo del dormitorio hay palabras rayadas y solo CLEAVES queda sin tachar.",
+     "obtienes": "Contraseña CLEAVES"
+    },
+    {
+     "t": "El ordenador",
+     "d": "Elige CLEAVES (el orden de las opciones cambia) y lee el diario: el código de la caja es «el doble del éxito»."
+    },
+    {
+     "t": "El cangrejo gigante",
+     "d": "Al cerrar sesión te salta encima: pulsa el botón rápido para quitártelo."
+    },
+    {
+     "t": "Caja fuerte 0072",
+     "ref": "caja-pelican-outpost",
+     "d": "En el laboratorio de fuera, la tablilla marca el espécimen 0036 como el bueno: el doble es 0072. La caja está junto al ordenador.",
+     "obtienes": "Unos 1.085 $ y la nota «Emergency Go Protocol 0212»"
+    },
+    {
+     "t": "Caseta del muelle 0212",
+     "ref": "arma-crabshack-vf5",
+     "d": "Sal por detrás, cruza la verja hacia el sur y baja por el muelle. Dentro hay una moto de agua para irte.",
+     "obtienes": "Crabshack VF5 y billetes marcados"
+    }
+   ],
+   "guia": "Enciende el puesto (caja de fusibles), saca la contraseña CLEAVES del suelo del dormitorio y entra en el ordenador; al cerrar sesión llega el susto. El código de la caja es el doble del espécimen bueno (0036 → 0072) y su nota da el de la caseta del muelle (0212), donde está el Crabshack VF5."
+  },
+  {
+   "id": "ruta-hulk",
+   "ancla": "ee-red-hulk",
+   "nombre": "Kyle, el «Red Hulk»",
+   "resumen": "Tres encargos de Kyle McKittrick: sus fresas químicas lo acaban convirtiendo en un mutante rojo.",
+   "antes": [
+    "Capítulo 2 para empezar; el final, en el capítulo 3"
+   ],
+   "recompensa": "Hasta 6.400 $, resistencia máxima (la primera fresa) y su avioneta Mallard",
+   "fuentes": [
+    "gtascoop-hulk"
+   ],
+   "pasos": [
+    {
+     "t": "Cartel de Kyle",
+     "lugar": "L304",
+     "d": "En la pared de fuera de la recepción del Starlet Motel. Empieza «Check Out McKittrick Farm»."
+    },
+    {
+     "t": "Fumiga el campo",
+     "lugar": "L4397",
+     "d": "Vuela su avioneta fumigadora sobre un campo de la granja.",
+     "obtienes": "400 $"
+    },
+    {
+     "t": "Recoge los químicos",
+     "zona": "Leonard County",
+     "d": "Al día siguiente llega su mensaje: trae una furgoneta de químicos de la banda Final Chapter, pagando 5.000 $ o a tiros. Acepta y cómete la primera fresa que te ofrece.",
+     "obtienes": "1.000 $ y resistencia máxima permanente (solo esa primera fresa)"
+    },
+    {
+     "t": "Espera al capítulo 3",
+     "d": "Su último mensaje puede tardar varias semanas de juego."
+    },
+    {
+     "t": "«Buddy? (Check on Kyle)»",
+     "lugar": "L4397",
+     "d": "La policía ha rodeado la granja. Elige qué hacer:",
+     "opciones": [
+      [
+       "Con la policía",
+       "Di que eres su amigo y entra en el granero con el traje. 5.000 $."
+      ],
+      [
+       "No te metas",
+       "No hables con el jefe de policía y escóndete. Sin dinero, pero luego puedes hablar con Kyle (y abrazarlo cuesta algo de salud)."
+      ]
+     ],
+     "obtienes": "Su avioneta Mallard al acabar",
+     "sp": "Kyle sale del granero convertido en un mutante rojo."
+    }
+   ],
+   "guia": "Desde el capítulo 2, lee el cartel de Kyle en el Starlet Motel y haz sus dos primeros encargos: fumigar con su avioneta y traerle unos químicos (cómete la primera fresa: da resistencia para siempre). Su último mensaje llega en el capítulo 3; al volver a la granja tendrás que elegir bando."
+  },
+  {
+   "id": "ruta-skunk",
+   "ancla": "ee-skunk-ape",
+   "nombre": "Skunk Ape y la cacería de Kirk",
+   "resumen": "Un avistamiento en Gambit Bay, un cartel en Hamlet y los tres trabajos de Kirk por los pantanos.",
+   "antes": [
+    "Primer trabajo desde el capítulo 1; el último, solo con Lucia desde el capítulo 2"
+   ],
+   "recompensa": "Hasta 11.000 $ y el rifle tranquilizante Mister Mangrove Laird 350",
+   "fuentes": [
+    "gtascoop-skunk"
+   ],
+   "pasos": [
+    {
+     "t": "Avistamiento en Gambit Bay",
+     "lugar": "L3450",
+     "d": "Con la lancha de Jason, cruza la bahía hasta la carretera sin salida del lado oeste de la península. Usa Focus con los ruidos, persigue a la criatura e inspecciona la efigie del árbol: el gas te deja K.O."
+    },
+    {
+     "t": "Cartel de Kirk",
+     "lugar": "L4719",
+     "d": "En el bar Skeeter's de Hamlet (hay más en Key Lento). Léelo para tener a Kirk en el teléfono y llámalo después del avistamiento."
+    },
+    {
+     "t": "Search for the Skunk Ape",
+     "lugar": "L3448",
+     "cuando": "De noche",
+     "d": "Sigue su dron con la linterna, mira el comedero y las marcas de garras, persigue a la criatura e inspecciona la efigie. Cuando cargue el jabalí, corre a la camioneta sin disparar.",
+     "obtienes": "1.000 $"
+    },
+    {
+     "t": "Search for Tree Effigies",
+     "grupo": "libre",
+     "zona": "Pelican Valley",
+     "cuando": "De día",
+     "d": "Kirk escribe días después. Fotografía tres efigies dentro del círculo (el minimapa se apaga: usa el mapa grande).",
+     "pasos": [
+      {
+       "t": "Efigie del oeste",
+       "d": "En el borde oeste del círculo."
+      },
+      {
+       "t": "Efigie del sur",
+       "d": "Al sur del icono de Kirk, bajo el nombre de Pelican Valley."
+      },
+      {
+       "t": "Efigie del noreste",
+       "d": "Al otro lado del agua."
+      }
+     ]
+    },
+    {
+     "t": "Help Kirk Find Mr. Mangrove",
+     "ref": "ee-skunk-ape",
+     "cuando": "Solo Lucia, de noche",
+     "d": "Empieza en Cottonmouth Lake. Caza desde el helicóptero con el rifle tranquilizante, entra en la cabaña de la derecha y juega el sueño de rana y mosca. Guarda antes: no se puede repetir.",
+     "opciones": [
+      [
+       "Dispara a Mr. Mangrove",
+       "10.000 $."
+      ],
+      [
+       "Dispara a Kirk",
+       "Sin dinero."
+      ],
+      [
+       "No dispares",
+       "Sin dinero."
+      ]
+     ],
+     "obtienes": "Rifle Mister Mangrove Laird 350",
+     "sp": "Si disparas a Mr. Mangrove, lo suben al helicóptero para venderlo, despierta y lo derriba. Si disparas a Kirk, Mr. Mangrove se lo lleva al pantano. Si no disparas, Mr. Mangrove mata a Kirk y desaparece."
+    }
+   ],
+   "guia": "Primero hay que verlo: cruza Gambit Bay con la lancha de Jason y sigue los ruidos con Focus. Después lee un cartel de Kirk (en Skeeter's, Hamlet) y haz sus tres trabajos: una búsqueda nocturna, fotos de tres efigies de día y la cacería final, solo con Lucia, en la que eliges el final."
+  },
+  {
+   "id": "ruta-bunker",
+   "ancla": "ee-brainwash",
+   "nombre": "Búnkeres del presidente y lavado de cerebro",
+   "resumen": "Un veterano de Downtown lleva al búnker del presidente, su caja da el código de un sitio negro de la IAA y allí está el programa de lavado de cerebro.",
+   "antes": [
+    "Sin capítulo mínimo conocido",
+    "Empieza de día",
+    "Lleva linterna: los búnkeres están a oscuras"
+   ],
+   "recompensa": "Pistolas Russo's 1922 y Brainwasher 1922, fusil Cold War 556, un tanque y Focus permanente",
+   "fuentes": [
+    "gtascoop-bunker",
+    "gtascoop-brainwash"
+   ],
+   "pasos": [
+    {
+     "parte": "El rastro del presidente",
+     "t": "Veterano en el memorial",
+     "zona": "Catalan Blvd, Downtown Vice City",
+     "cuando": "De día",
+     "d": "Junto al memorial Friends of Freedom hay un anciano: pregúntale qué pasó de verdad. Es Jose Bermudez y te cita en Little Cuba."
+    },
+    {
+     "t": "Piso de Jose",
+     "zona": "NW 4th Avenue, Little Cuba",
+     "d": "Edificio rosa con banderas cubanas. Mira el plano del refugio, escucha entera la grabación de la mesa (números de radio) y fíjate en la fecha de la foto «Sharktooth Island»."
+    },
+    {
+     "t": "Búnker del presidente (010317)",
+     "ref": "puerta-bunker-presidente",
+     "d": "En una isla al norte de Waning Sands: ve en barco. Por el túnel, primera a la derecha para dar la luz; luego a la izquierda, al búnker.",
+     "sp": "Sobre una mesa hay una foto del presidente con un alienígena en 1962."
+    },
+    {
+     "t": "Caja del despacho (2975)",
+     "ref": "caja-bunker-presidente",
+     "d": "Siéntate, abre el cajón y habla por el teléfono: escucha la radio hasta «Protocol #2». Un documento da ese protocolo como 2341: si 2975 no abre, ordena así los números de la radio.",
+     "obtienes": "Pistola Russo's 1922 y una foto con «OBSESS» detrás (= 085355)"
+    },
+    {
+     "parte": "El sitio negro de la IAA",
+     "t": "Escotilla de Big Pine (085355)",
+     "ref": "puerta-bunker-escotilla",
+     "d": "En la carretera al sur de la Ammu-Nation del norte de Mariana County: no el edificio cerrado, sino la escotilla del suelo con el teclado en un árbol. Abajo, da la luz al fondo a la izquierda y abre la puerta principal desde la sala de control."
+    },
+    {
+     "t": "Hangar",
+     "ref": "arma-cold-war-556",
+     "d": "En el hangar principal.",
+     "obtienes": "Fusil Cold War 556 y un tanque Hauners Ridgway (vuelve a aparecer si lo pierdes)"
+    },
+    {
+     "parte": "El lavado de cerebro",
+     "t": "La silla del monitor",
+     "d": "En la sala de control pulsa el otro botón; vuelve al pasillo por la izquierda: la puerta cerrada se ha abierto. Siéntate frente al monitor encendido."
+    },
+    {
+     "t": "Bucle de la oficina",
+     "ref": "puerta-bunker-lavado",
+     "d": "El reloj de recepción te lleva del pasado (limpio) al futuro (en ruinas). Contesta los teléfonos rojos: el de tu sala, el de la oficina con el cristal roto (futuro) y el de la puerta con teclado 090607 (pasado). En el ordenador, «President Russo 0612» y elige «Find the Source»; contesta el teléfono del laboratorio.",
+     "obtienes": "Códigos 090607 y President Russo 0612"
+    },
+    {
+     "t": "Pistola del laboratorio",
+     "d": "En el futuro, mira la foto del laboratorio y acércate hasta que la pantalla se ponga roja: la pistola está en la vitrina de abajo.",
+     "obtienes": "Brainwasher 1922"
+    },
+    {
+     "t": "Break the Cycle",
+     "d": "Vuelve al pasado y elige «Break the Cycle» en el ordenador. Cruza las puertas rojas con la pistola en la mano: tienes que acabar con quien huye por el pasillo antes de que escape (herirlo no vale). Si escapa, el bucle se reinicia.",
+     "obtienes": "Focus permanente",
+     "sp": "Es el presidente Russo: el programa te ha preparado para ser su asesino."
+    }
+   ],
+   "guia": "Habla de día con el veterano del memorial de Downtown y visita su piso en Little Cuba (escucha la grabación entera). En barco, abre el búnker del presidente al norte de Waning Sands (010317) y su caja (2975; si no abre, ordena los números de la radio según el «Protocol #2»). La foto de la caja da 085355: la escotilla de un sitio negro en Big Pine con un fusil, un tanque y una silla que te mete en un puzle de bucles (090607 y «President Russo 0612»)."
+  },
+  {
+   "id": "ruta-cementerio",
+   "ancla": "ee-pet-cemetery",
+   "nombre": "Cementerio de mascotas y gato fantasma",
+   "resumen": "Un gato negro aparece dos veces en Grayson; después se abre un edificio con una revista y el gato te lleva a las tumbas.",
+   "antes": [
+    "Con Jason (el tatuaje es suyo)",
+    "De día: de noche el gato casi no se ve"
+   ],
+   "recompensa": "Tatuaje Zombie Deer y la curiosidad «Pet Cemetery» de WAiNK",
+   "fuentes": [
+    "gtascoop-cemetery",
+    "gta6gps-ee"
+   ],
+   "pasos": [
+    {
+     "t": "El gato negro, dos veces",
+     "grupo": "libre",
+     "d": "Acércate: se desvanece con un maullido triste. Uno está junto a la tienda de cebos y otro cerca de la tienda de bicis. Si no sale, vete a dormir y vuelve.",
+     "pasos": [
+      {
+       "t": "Primer avistamiento",
+       "pos": [
+        -5768,
+        6706
+       ],
+       "d": "Uno de los dos sitios que marca GTA6 GPS."
+      },
+      {
+       "t": "Segundo avistamiento",
+       "pos": [
+        -5497,
+        6973
+       ],
+       "d": "El otro sitio."
+      }
+     ]
+    },
+    {
+     "t": "El edificio cerrado",
+     "d": "Al noreste de la tienda de cebos, la puerta que siempre está cerrada se abre y el gato espera dentro. Escanea con WAiNK la revista bajo la mesa.",
+     "obtienes": "Tatuaje Zombie Deer"
+    },
+    {
+     "t": "Las tumbas",
+     "zona": "Bosque al sur de Grayson, junto a la SR-73",
+     "d": "Sigue al gato hasta el claro de las lápidas y escanea el altar.",
+     "obtienes": "Curiosidad «Pet Cemetery»"
+    }
+   ],
+   "guia": "Con Jason y de día, ve a Grayson y acércate al gato negro en sus dos sitios (tienda de cebos y tienda de bicis). Después se abre un edificio al noreste de la tienda de cebos con una revista que da un tatuaje, y el gato te lleva a las tumbas del bosque."
+  },
+  {
+   "id": "ruta-radio",
+   "ancla": "ee-radio-posters",
+   "nombre": "Emisoras de radio secretas",
+   "resumen": "Dos emisoras ocultas que se desbloquean escaneando carteles con WAiNK: uno para The Vault y cuatro para The Sniper of La Perle.",
+   "guia": "Con la app WAiNK, escanea el cartel rojo de la entrada del club The Vault (Downtown) para la emisora de DJ Pretzel. Para la de Kodak Black, escanea cuatro carteles: tres en tiendas de La Perle (Aunt Zola's, Twa Ponya Tattoo y Drip Drops) y uno arriba, en el estudio de Jack of Hearts (Crosstown). El juego no marca cuáles llevas.",
+   "antes": [
+    "Sin capítulo mínimo: basta con llegar a Vice City",
+    "La app WAiNK (flecha arriba para la cámara)"
+   ],
+   "recompensa": "Emisoras The Vault Radio y The Sniper of La Perle (cuentan para las playlists del 100 %)",
+   "fuentes": [
+    "gtascoop-radio"
+   ],
+   "pasos": [
+    {
+     "parte": "The Vault Radio",
+     "t": "Cartel de The Vault",
+     "lugar": "L556",
+     "d": "En la entrada del club, en Downtown: un cartel rojo con una máscara de gas.",
+     "obtienes": "The Vault Radio (24 temas de house y techno)"
+    },
+    {
+     "parte": "The Sniper of La Perle",
+     "t": "Los cuatro carteles",
+     "grupo": "libre",
+     "d": "Tres en La Perle y uno en Crosstown, al lado: se hacen en un solo viaje.",
+     "pasos": [
+      {
+       "t": "Aunt Zola's Soul Food",
+       "zona": "La Perle",
+       "d": "Dentro del restaurante, junto a la caja."
+      },
+      {
+       "t": "Twa Ponya Tattoo",
+       "cerca": "L2398",
+       "d": "En la mesa junto a la puerta del estudio de tatuajes."
+      },
+      {
+       "t": "Drip Drops",
+       "ref": "caja-drip-drops",
+       "d": "En el mostrador de la tienda de ropa, junto al dependiente."
+      },
+      {
+       "t": "Jack of Hearts",
+       "lugar": "L172",
+       "d": "Sube a la segunda planta y entra en la cabina de grabación del lado este: está apoyado en una caja. Es el que más se pasa por alto."
+      }
+     ],
+     "obtienes": "The Sniper of La Perle (22 temas)"
+    }
+   ]
+  },
+  {
+   "id": "ruta-hyde",
+   "ancla": "ee-hyde-hunt",
+   "nombre": "Cacería de Hyde Island",
+   "resumen": "Explora sola o solo una isla del norte y acabas siendo la presa de un cazador.",
+   "guia": "Ve en barco a Hyde Island, sin acompañantes, y recórrela a pie hasta que pase algo. A partir de ahí es una cacería: sal corriendo hacia las luces, junta armas por los puntos iluminados, no te quedes quieto por el perro y derriba al cazador con una escopeta antes de rematarlo. Se sale por el cobertizo de las barcas, donde está tu equipo.",
+   "antes": [
+    "Solo, sin acompañantes",
+    "Un barco: la isla está en el mar"
+   ],
+   "recompensa": "Fusil de francotirador Island Poacher FF-50 y dinero",
+   "aviso": "Solo una guía lo describe con detalle y no da el punto exacto de inicio (se habla del suroeste de la isla).",
+   "fuentes": [
+    "gtascoop-saw"
+   ],
+   "pasos": [
+    {
+     "t": "Explora Hyde Island",
+     "ref": "ee-hyde-hunt",
+     "d": "Camina por la isla un buen rato.",
+     "sp": "Te disparan un dardo en el cuello y despiertas en un contenedor con un collar explosivo: si sales de la isla, explota."
+    },
+    {
+     "t": "Corre hacia las luces",
+     "d": "Tienes diez segundos de ventaja. En la mesa iluminada hay una pistola Nipper con solo dos balas."
+    },
+    {
+     "t": "Junta armas",
+     "d": "Los puntos con luz esconden armas y munición. Muévete sin parar: si el perro se acerca, te encuentra."
+    },
+    {
+     "t": "El cazador",
+     "d": "Lleva visión nocturna, un fusil potente y armadura completa: de frente no cae. Un disparo de escopeta lo tumba y entonces puedes rematarlo cuerpo a cuerpo."
+    },
+    {
+     "t": "Sal por el cobertizo de las barcas",
+     "ref": "arma-island-poacher-ff50",
+     "d": "Recoge allí tu equipo. No intentes rodear la valla nadando: el collar sigue activo.",
+     "obtienes": "Island Poacher FF-50 y dinero"
+    }
+   ]
+  },
+  {
+   "id": "ruta-mandy",
+   "ancla": "ee-mandy",
+   "nombre": "Las rarezas de la casa de Mandy",
+   "resumen": "Durante la misión Pipework, la casa de Mandy esconde detalles inquietantes. El juego nunca los explica.",
+   "guia": "En la misión Pipework (capítulo 1), cuando arregles el fregadero de Mandy, fíjate en lo que sale de la tubería. Antes de irte, mira el despacho, el patio de atrás junto a los cubos y el maletero del coche verde de la entrada, y no olvides la caja de puros que es el premio de la misión. Al final del capítulo 1, con Lucia, escucha a la policía.",
+   "antes": [
+    "Capítulo 1, misión Pipework (la pista del fregadero solo sale ahí)"
+   ],
+   "recompensa": "Ninguna aparte de la misión (caja de puros Macizo)",
+   "fuentes": [
+    "gtascoop-mandy"
+   ],
+   "pasos": [
+    {
+     "t": "El fregadero",
+     "ref": "ee-mandy",
+     "d": "Coge el desatascador del baño, trabaja el fregadero y después la llave inglesa en la tubería de abajo. Fíjate en lo que la atascaba.",
+     "sp": "Es un dedo humano cortado: Mandy te lo quita de la mano y lo hace desaparecer."
+    },
+    {
+     "t": "El despacho",
+     "d": "Mira el escritorio junto al ordenador.",
+     "sp": "Hay una foto de Jason."
+    },
+    {
+     "t": "El patio de atrás",
+     "d": "Junto a los cubos de basura.",
+     "sp": "Ácido, lejía y productos de limpieza, y al lado un rectángulo de tierra recién removida, como una tumba."
+    },
+    {
+     "t": "El maletero del coche verde",
+     "d": "Ábrelo al salir: es la pista que más se pasa.",
+     "sp": "Un cuchillo de carnicero, lejía, cinta americana, alambre y tijeras de podar."
+    },
+    {
+     "t": "La caja de puros",
+     "d": "Mandy la tira a la calle: es el premio de la misión.",
+     "obtienes": "Caja de puros Macizo"
+    },
+    {
+     "t": "Final del capítulo 1, con Lucia",
+     "opcional": true,
+     "d": "Cuando Lucia escapa de la casa de Jason, quédate escondida cerca de la policía y escucha.",
+     "sp": "Mandy declara lo cerca que estaba de Jason y que muchas veces quiso quemarle la casa; hay quien sospecha de ella por el incendio, pero el juego no lo dice."
+    }
+   ]
+  },
+  {
+   "id": "ruta-marbelle",
+   "ancla": "ee-silent-hill",
+   "nombre": "Marbelle Hotel embrujado",
+   "resumen": "Un hotel abandonado de Crosstown que, al subir, hunde la ciudad en niebla hasta que abres su caja fuerte.",
+   "guia": "Entra por la puerta trasera del Marbelle Hotel (sur de Crosstown); la caja fuerte de la planta baja aún no se abre. Coge la carta del armario frente a la escalera, sube y cruza la puerta que se abre sola. Espera a que vuelva la luz, sube a la azotea y lee la nota vieja: su número abre la caja de abajo y quita la niebla.",
+   "antes": [
+    "Sin capítulo ni hora: el hotel trae la noche consigo"
+   ],
+   "recompensa": "Unos miles de dólares, el reloj Crowex Ambassador «Breakfast» y una carta coleccionable de Ratface",
+   "fuentes": [
+    "gtascoop-hotel"
+   ],
+   "pasos": [
+    {
+     "t": "Puerta trasera",
+     "ref": "ee-silent-hill",
+     "d": "Rodea el edificio tapiado con el cartel de «For Sale» y entra por detrás. En una esquina de la planta baja hay una caja fuerte: déjala para luego."
+    },
+    {
+     "t": "La carta del armario",
+     "d": "Antes de subir, en el armario frente a la escalera hay una carta morada de Ratface («Death of Swallow»).",
+     "obtienes": "Carta coleccionable"
+    },
+    {
+     "t": "Sube y cruza la puerta",
+     "d": "Arriba hay maniquíes y una tubería de plomo. Cruza la puerta que se abre sola en lo alto de la escalera y espera: te quedas encerrado un rato.",
+     "sp": "Se apagan las luces, unas marcas rojas cubren paredes y techo y se oyen susurros. No te ataca nada."
+    },
+    {
+     "t": "La azotea",
+     "d": "Cuando vuelve la luz se abre la puerta de la azotea (si sigue cerrada, baja y vuelve a subir). La ciudad está a oscuras y con niebla. En el suelo está la «nota vieja».",
+     "obtienes": "Código 955214"
+    },
+    {
+     "t": "Abre la caja fuerte",
+     "ref": "caja-marbelle",
+     "d": "Baja y teclea 955214 (a veces no sale la ayuda en pantalla: escríbelo tú). La niebla desaparece al abrirla.",
+     "obtienes": "Dinero y el reloj Crowex Ambassador «Breakfast»"
+    }
+   ]
+  },
+  {
+   "id": "ruta-gliding",
+   "ancla": "ee-firewatch",
+   "nombre": "Torres de vigilancia y el «Gliding Man»",
+   "resumen": "Cuatro torres de vigilancia de Mount Kalaga cuentan, con sus diarios, una historia que nadie ha resuelto.",
+   "guia": "Empieza por la torre de Stone Hills: sube a la cabina, apunta el código del pósit morado (69185) y abre el cobertizo de abajo para leer el diario. Sigue con los diarios de las cabinas de las torres de Switchback y Kalaga, y termina en la torre quemada de Moreau, donde no hay diario pero la radio suena de noche. No hay premio conocido: es un misterio.",
+   "antes": [
+    "Sin capítulo ni personaje",
+    "Un helicóptero ayuda mucho: las torres asoman sobre los árboles",
+    "Guarda antes de subir: una caída mata"
+   ],
+   "recompensa": "Ninguna conocida (dicen que suena un aviso al leer el último diario)",
+   "aviso": "Solo la torre de Stone Hills y su código salen en una guía grande; el resto viene de jugadores y no tiene posiciones publicadas.",
+   "fuentes": [
+    "gtascoop-firewatch",
+    "gtascoop-gliding"
+   ],
+   "pasos": [
+    {
+     "t": "Torre de Stone Hills",
+     "ref": "ee-firewatch",
+     "d": "Sube por la escalera hasta la cabina. En el tablón hay un pósit morado para el cobertizo.",
+     "obtienes": "Código 69185 (alguna guía da 691865)"
+    },
+    {
+     "t": "Cobertizo y primer diario",
+     "ref": "caja-firewatch",
+     "d": "Baja, teclea 69185 y lee el diario de la mesa: el dibujo está en las primeras páginas.",
+     "sp": "Entre notas de rutina aparece el dibujo de una figura alta y delgada que nadie explica."
+    },
+    {
+     "t": "Torre de Switchback",
+     "zona": "Sureste de Mount Kalaga",
+     "d": "El diario está en la cabina de arriba."
+    },
+    {
+     "t": "Torre de Kalaga",
+     "zona": "Centro del parque",
+     "d": "El diario está en la cabina de arriba."
+    },
+    {
+     "t": "Torre quemada de Moreau",
+     "zona": "Bosque quemado de Moreau, al norte del parque",
+     "cuando": "Hacia las 22:00",
+     "d": "No tiene diario, pero su radio aún suena.",
+     "sp": "Los diarios hablan de una tormenta, la red de teléfono caída, llamadas extrañas por radio y una figura que flota a la que llaman «Gliding Man», hasta un incendio."
+    }
+   ]
+  },
+  {
+   "id": "ruta-nancy",
+   "ancla": "ee-manifest-hut",
+   "nombre": "La antena de Manifest Canyon y el garaje de Nancy",
+   "resumen": "Una antena vigilada en Manifest Canyon da, en una segunda visita, el código de un garaje junto al río en Moreau.",
+   "guia": "Entra en el recinto de la antena de Manifest Canyon y deja que suene la llamada de advertencia. Deja pasar unos días de juego (duerme dos veces o más) y vuelve: la caseta ya está abierta y el monitor muestra el código 6156. Con él abres el garaje de Nancy, junto a una caravana en la costa oeste de Moreau, donde está su Crawler.",
+   "antes": [
+    "Sin capítulo ni personaje: el código es el mismo en todas las partidas"
+   ],
+   "recompensa": "El Canis '82 Crawler de Nancy, gratis",
+   "fuentes": [
+    "gtascoop-celltower",
+    "gta6gps-nancy"
+   ],
+   "pasos": [
+    {
+     "t": "Primera visita a la antena",
+     "ref": "ee-manifest-hut",
+     "d": "Entra en el recinto vallado. Una voz te echa por un altavoz y luego te llama al teléfono. La caseta sigue cerrada: es normal. Arriba de la torre hay un paracaídas y cerca, una carta coleccionable.",
+     "sp": "La mujer del teléfono recita el historial de tu personaje: sabe demasiado de ti."
+    },
+    {
+     "t": "Deja pasar unos días",
+     "d": "Duerme dos veces o más en un piso franco, o sigue jugando y vuelve más tarde."
+    },
+    {
+     "t": "Segunda visita: el monitor",
+     "d": "La caseta ya está abierta: dentro hay botiquines, una escopeta y un monitor con el código.",
+     "obtienes": "Código 6156"
+    },
+    {
+     "t": "Garaje de Nancy",
+     "pos": [
+      -4539,
+      7546
+     ],
+     "d": "En la costa oeste de Moreau, un garaje junto a una caravana. Teclea 6156.",
+     "obtienes": "Canis '82 Crawler de Nancy"
+    },
+    {
+     "t": "La caravana",
+     "opcional": true,
+     "d": "Antes de irte, entra en la casa de al lado.",
+     "sp": "Dentro está el cuerpo de Nancy y una grabación suya: cuenta que todas las antenas y líneas están pinchadas y que «ellos» escuchan siempre, hasta que se corta."
+    }
+   ]
+  },
+  {
+   "id": "ruta-tenebrae",
+   "ancla": "ee-tenebrae",
+   "nombre": "Tenebrae Lux y su final secreto",
+   "resumen": "El juego de arte en blanco y negro de la consola de Jason: cuatro fases de puzles y un final oculto.",
+   "guia": "Se juega en la consola bajo la tele de la casa de Jason (la primera vez, en Feng Shui, sal del juego). Tiene cuatro fases: tableros de piezas, un búnker en bucle con un código de teléfono de seis cifras que cambia en cada partida, un puente de símbolos guiado por un poema y un faro de siete puertas. El final secreto necesita las 11 notas escondidas y tres códigos más. Calcula dos o tres horas.",
+   "antes": [
+    "Consola de la casa de Jason; disponible del todo desde el capítulo 3",
+    "Unas 2 o 3 horas la primera vez"
+   ],
+   "recompensa": "Trofeo «Stick Fiddler» si no lo tienes (y abrirlo una vez cuenta para el 100 %)",
+   "fuentes": [
+    "gtascoop-tenebrae"
+   ],
+   "pasos": [
+    {
+     "t": "La consola de Jason",
+     "ref": "ee-jason-house",
+     "d": "En el salón, bajo la tele; el mando está en la mesita. En la misión Feng Shui las puertas están cerradas: sal del juego y sigue."
+    },
+    {
+     "t": "Fase 1: los tableros",
+     "d": "Las torres eliminan las piezas planas a las que llegan; las de pinchos y las triples arrasan lo que tocan. En el primero: torre de abajo a la izquierda hacia arriba, la del medio hacia abajo y la de arriba a la derecha hacia abajo (reinicia si ya moviste algo)."
+    },
+    {
+     "t": "Fase 2: el código del búnker",
+     "d": "La sala se repite y el calendario marca un día de octubre distinto cada vez (11, 14, 20, 23, 27 y 30). En cada día hay una cosa rara que da una cifra (números romanos del cuadro, la lámpara en morse, el disco…). Ordénalas por fecha y márcalas en el teléfono con #.",
+     "ojo": "Las rarezas cambian en cada partida: un código copiado de otro no sirve."
+    },
+    {
+     "t": "Fase 3: el puente de símbolos",
+     "d": "Cada verso del poema señala un objeto de la ruina y cada objeto, un símbolo: oro = trofeo, calor = brasero, luna = escultura de la luna, agua = fuente, sol = reloj de sol, tierra = maceta, bosque = árbol. Pisa los símbolos en el orden del poema e ignora «The Eternal March»: tres fallos reinician el puente."
+    },
+    {
+     "t": "Fase 4: el faro de las puertas",
+     "d": "Mira por qué puerta entra la figura y elige la más alejada de ella; cuando hay varias, la más alejada de todas."
+    },
+    {
+     "t": "Final secreto",
+     "opcional": true,
+     "d": "Hay 11 notas: nueve repartidas en 17 sitios posibles (cuatro siempre fijos), la décima tras una puerta cerrada del búnker y la undécima al final. Con ellas y tres códigos de teléfono más se abre una puerta del muelle.",
+     "ojo": "No se conoce premio extra por el final secreto."
+    }
+   ]
+  },
+  {
+   "id": "ruta-dexter",
+   "ancla": "ee-dexter",
+   "nombre": "Apartamento de Dexter Morgan",
+   "resumen": "El bloque de Trinity Apartments en Washington Island, con guiños a la serie en la puerta, la azotea, el muelle y un garaje aparte.",
+   "guia": "Ve a Trinity Apartments, al norte de Washington Island. Sube por la escalera exterior del lado sur hasta la puerta de la esquina que da al agua (no se puede entrar), trepa la escalera metálica a la azotea para ver el kit y baja al muelle del oeste, donde está su lancha. Hay además un garaje preparado en Surfside Drive.",
+   "antes": [
+    "Desde el final del prólogo"
+   ],
+   "recompensa": "Ninguna; puedes llevarte la lancha",
+   "aviso": "Las guías no coinciden en todo lo que hay en el kit y una no lo encontró: mira bien por la azotea.",
+   "fuentes": [
+    "gtascoop-dexter"
+   ],
+   "pasos": [
+    {
+     "t": "Trinity Apartments",
+     "ref": "ee-dexter",
+     "d": "Bloque blanco de dos plantas con barandillas verdes, entre el Pay 'n' Spray y la tienda de drones del norte de Washington Island."
+    },
+    {
+     "t": "La puerta de Dexter",
+     "d": "Sube por la escalera exterior del lado sur y sigue el pasillo hacia el oeste hasta la puerta de la esquina que mira al agua."
+    },
+    {
+     "t": "La azotea",
+     "d": "Desde lo alto de la escalera, junto a la escalera redonda, sube por la escalerilla metálica.",
+     "sp": "Hay un kit de asesino como el de la serie: cuchillo, cinta americana, cuerda, jeringuilla y guantes (algunos citan plástico y esposas)."
+    },
+    {
+     "t": "La lancha del muelle",
+     "d": "En el muelle del oeste hay una Lure Predator L35P como la «Slice of Life» de la serie, sin el nombre. Puedes llevártela."
+    },
+    {
+     "t": "El garaje de Surfside Drive",
+     "zona": "Surfside Drive",
+     "opcional": true,
+     "d": "Un garaje preparado como en la serie: plástico en todas las paredes y una mesa en el centro."
+    }
+   ]
+  },
+  {
+   "id": "ruta-barco",
+   "ancla": "ee-ghost-ship",
+   "nombre": "Barco fantasma y cuchillo maldito",
+   "resumen": "Un faro con fantasmas, un diario en una casa en ruinas y un pecio en alta mar que guarda un cuchillo legendario.",
+   "guia": "De noche (de 22:00 a 4:00), sube al faro St. Lucia de Little Hardin Island y deja que pase la escena de arriba. Recoge la foto al pie de la escalera, lee el diario de la casa en ruinas del islote del oeste y coge la barca de su muelle, que lleva equipo de buceo. Ve hacia el este del faro hasta que se cale el motor y bucea justo debajo: allí está el cuchillo. Antes del amanecer, vuelve arriba del faro con prismáticos.",
+   "antes": [
+    "De noche: llega hacia medianoche",
+    "Equipo de buceo (está en la barca); detector de metales y prismáticos ayudan"
+   ],
+   "recompensa": "Cuchillo maldito (arma cuerpo a cuerpo legendaria)",
+   "fuentes": [
+    "gtascoop-ghostship"
+   ],
+   "pasos": [
+    {
+     "t": "Sube al faro St. Lucia",
+     "ref": "ee-ghost-ship",
+     "cuando": "De 22:00 a 4:00",
+     "d": "Llega en lancha, moto de agua o helicóptero. Deja que termine la escena de arriba.",
+     "sp": "Dos fareros fantasmas discuten y pelean hasta caer por la barandilla."
+    },
+    {
+     "t": "La foto",
+     "d": "Al pie de la escalera hay una foto de los dos fareros: dale la vuelta."
+    },
+    {
+     "t": "El diario de la casa en ruinas",
+     "d": "En el islote al oeste del faro. Rompe la puerta, sube y gira a la derecha: el diario azul cae de la chimenea."
+    },
+    {
+     "t": "La barca del muelle",
+     "d": "Está frente a la casa y lleva el equipo de buceo."
+    },
+    {
+     "t": "Al este del faro",
+     "d": "Navega en línea recta hacia el este, mar adentro. El punto es exacto: si no pasa nada, ve despacio por la zona. Cuando aciertes, llega la niebla y el motor se para."
+    },
+    {
+     "t": "Bucea bajo la barca",
+     "d": "El pecio está justo debajo de la proa; usa el detector de metales si no lo ves. El cuchillo brilla dentro.",
+     "obtienes": "Cuchillo maldito"
+    },
+    {
+     "t": "Vuelve al faro antes del amanecer",
+     "opcional": true,
+     "d": "Mira al mar con prismáticos desde arriba.",
+     "sp": "Un barco verde y brillante con las velas rotas cruza el horizonte."
+    }
+   ]
+  },
+  {
+   "id": "ruta-loro",
+   "ancla": "ee-parrot",
+   "nombre": "El loro que habla y el dinero escondido",
+   "resumen": "Un recado de la vecina de Jason lleva al patio de una licorería de Key Lento, donde un loro no para de hablar de dinero.",
+   "guia": "En el capítulo 1, cuando se abre Pipework, la vecina Shirley te pide ron: ve a la licorería Three Sheets y pregunta al dependiente por los ruidos de atrás. Entra en el patio (por el muro sin alambre o por la puerta de atrás) y despeja a los hombres armados. Habla con el loro rojo varias veces: repite «generador». El dinero está en una rejilla junto a su jaula, la caja fuerte de la oficina y la caja registradora.",
+   "antes": [
+    "Capítulo 1, desde que se abre Pipework"
+   ],
+   "recompensa": "Entre 2.300 y 2.500 $ en total",
+   "fuentes": [
+    "gtascoop-parrot"
+   ],
+   "pasos": [
+    {
+     "t": "El ron de Shirley",
+     "lugar": "L3044",
+     "d": "Pasa junto a casa de Jason en Peach Palm Drive: Shirley, la vecina de la esquina, te pide ron («Get Shirley's Rum»)."
+    },
+    {
+     "t": "Licorería Three Sheets",
+     "ref": "esc-exotic-animals",
+     "d": "En la Sunbelt Highway de Key Lento. Guarda el arma, habla con el dependiente y pregunta por los ruidos de animales: no te deja pasar y empieza «Exotic Animals Front»."
+    },
+    {
+     "t": "Entra en el patio",
+     "d": "Por el muro a la derecha de la entrada (el tramo sin alambre), con unos cuatro hombres armados, o por la puerta de atrás: uno dentro y tres más después; el último, de camisa roja, va armado."
+    },
+    {
+     "t": "Escucha al loro",
+     "d": "El loro rojo de la jaula central habla durante la pelea. Háblale varias veces: repite «generador»."
+    },
+    {
+     "t": "El dinero",
+     "grupo": "libre",
+     "d": "Tres sitios:",
+     "pasos": [
+      {
+       "t": "Rejilla junto al generador",
+       "d": "En el murete al lado de la jaula, al fondo a la izquierda mirando al loro. Es la que más se pasa.",
+       "obtienes": "1.300 a 1.400 $"
+      },
+      {
+       "t": "Caja fuerte",
+       "d": "En la oficina de atrás.",
+       "obtienes": "900 a 1.100 $ y objetos de valor"
+      },
+      {
+       "t": "Caja registradora",
+       "d": "En el mostrador.",
+       "obtienes": "Unos 100 $"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ruta-1010",
+   "ancla": "veh-cheetah-1010",
+   "nombre": "Murales 1010 y el Cheetah escondido",
+   "resumen": "Cinco murales del artista 1010 en Vice City, fotografiados desde su marca, llevan a un garaje con un Cheetah pintado por él.",
+   "guia": "Fotografía con la cámara del teléfono (no con WAiNK) los cinco murales de 1010 desde su marca; casi todas están en azoteas. Al tener los cinco te llega una foto del escondite: el garaje Southside Storage, en la punta sur de Salton, que se abre con 1010. El Cheetah no es tuyo hasta que lo registres.",
+   "antes": [
+    "Desde el capítulo 3, con la publicación de 1010 en Snapmatic (según GTA6 GPS)",
+    "Un helicóptero para la azotea del Piker Financial Center"
+   ],
+   "recompensa": "Grotti Cheetah '95 con la pintura de 1010 (hay que pagar su registro)",
+   "fuentes": [
+    "gtascoop-1010",
+    "gta6gps-1010"
+   ],
+   "pasos": [
+    {
+     "t": "Los cinco murales",
+     "grupo": "libre",
+     "d": "Ponte en la marca, abre la cámara del teléfono y haz la foto. Se apuntan en Progreso > Colecciones > 1010 Murals.",
+     "pasos": [
+      {
+       "t": "Loophole Architecture",
+       "zona": "Rockridge",
+       "d": "Desde la azotea de Parlor Apartments (Northbrook Dr con Santiago Ave; ascensor del vestíbulo), fotografía el edificio redondo del oeste."
+      },
+      {
+       "t": "Compliance Theater",
+       "lugar": "L222",
+       "d": "Desde lo alto de la antena sur del Piker Financial Center (Downtown), la azotea pintada de abajo. Mejor en helicóptero."
+      },
+      {
+       "t": "Extraction Service",
+       "zona": "Downtown",
+       "d": "Desde la esquina noroeste de la azotea de New Quay Plaza (SE 1st Ave), la azotea del oeste."
+      },
+      {
+       "t": "Privatized Pains Socialized Gains",
+       "cerca": "L104",
+       "d": "Desde la acera de Barlow St, al noroeste del bar Effluvia (Ocean Beach), los bajos pintados del aparcamiento del sureste."
+      },
+      {
+       "t": "You Signed the Terms & Conditions",
+       "zona": "Crosstown",
+       "d": "Desde la acera de NE 2nd Ave, al sur de la estación de Mule City Line: el tren pintado, solo cuando está parado."
+      }
+     ]
+    },
+    {
+     "t": "La foto del escondite",
+     "d": "Te llega una imagen: edificios claros de tejado plano, un solar con maleza y una autopista elevada con carteles verdes."
+    },
+    {
+     "t": "Southside Storage",
+     "ref": "veh-cheetah-1010",
+     "d": "En la punta sur de Salton, al norte del robo de Slator Towing. Teclea 1010.",
+     "obtienes": "Grotti Cheetah «1010»"
+    }
+   ]
+  },
+  {
+   "id": "ruta-growler",
+   "ancla": "veh-growler-vanessa",
+   "nombre": "El portátil del piso de Bayside y el Growler",
+   "resumen": "Tres pistas en el piso del capítulo 3 dan la contraseña de un portátil, y sus mensajes, el código de un garaje en La Perle.",
+   "guia": "En el piso de Bayside del capítulo 3, junta las tres pistas de la contraseña: el nombre del perro de la foto (Muffins), el dibujo del cuaderno (Queen) y el dorso del mismo cuaderno (15). En el portátil del dormitorio, lee los mensajes de «Unknown»: dan el garaje junto a Auntie's Place (La Perle) y su código, 92665. Hazlo antes de mudarte del piso.",
+   "antes": [
+    "Capítulo 3, mientras vivís en el piso de Bayside (se pierde al mudaros)"
+   ],
+   "recompensa": "Pfister Growler rosa de Vanessa, gratis",
+   "aviso": "Es perdible: el piso y el portátil desaparecen cuando Jason y Lucia dejan Bayside.",
+   "fuentes": [
+    "gtascoop-laptop",
+    "gta6gps-growler"
+   ],
+   "pasos": [
+    {
+     "t": "Las tres pistas del piso",
+     "grupo": "libre",
+     "zona": "Bayside, apartamento 201",
+     "d": "El piso que os deja Boobie Ike al empezar el capítulo 3.",
+     "pasos": [
+      {
+       "t": "La foto del perro",
+       "d": "En la mesita redonda de fuera del dormitorio: el marco dice «Muffins» (en plural)."
+      },
+      {
+       "t": "El dibujo",
+       "d": "Cuaderno del tocador del dormitorio: un perro con corona en un sillón como un trono («Queen»)."
+      },
+      {
+       "t": "El dorso del cuaderno",
+       "d": "Una nota de reunión de la «Class of '15» («15»)."
+      }
+     ]
+    },
+    {
+     "t": "El portátil",
+     "d": "En el escritorio junto a la ventana del dormitorio. Introduce Muffins, Queen y 15, en ese orden, y lee el chat de «Unknown» en WhatUp.",
+     "obtienes": "Código 92665"
+    },
+    {
+     "t": "El garaje de La Perle",
+     "ref": "puerta-auntie",
+     "d": "Frente a Twa Ponya Tattoo, cruza la calle y pasa al aparcamiento de detrás. Al fondo, un garaje gris con un lazo rosa pintado: el teclado está debajo."
+    },
+    {
+     "t": "El Growler",
+     "ref": "veh-growler-vanessa",
+     "d": "Es tuyo sin pagar.",
+     "obtienes": "Pfister Growler rosa"
+    }
+   ]
+  },
+  {
+   "id": "ruta-backrooms",
+   "ancla": "ee-backrooms",
+   "nombre": "Los Backrooms del lago Tallaloko",
+   "resumen": "Un contenedor en una excavación junto al lago Tallaloko te mete en un laberinto que no acaba donde parece.",
+   "guia": "Ve a la excavación de la orilla este del lago Tallaloko, al norte de Millport, entra en el contenedor abierto y usa el objeto «???» de la mesa. El laberinto es lineal: sigue hacia delante por los contenedores, cruza los troncos flotantes, desconfía de la salida falsa, bucea rápido por el pasillo inundado, pasa entre las llamas y salta cuando te lo pida al final.",
+   "antes": [
+    "Poco después del prólogo",
+    "Mejor con Jason (una guía dice que Lucia también puede)",
+    "Unos minutos: la puerta se cierra detrás de ti"
+   ],
+   "recompensa": "Más resistencia máxima y un tatuaje («Mind Maze», según una guía)",
+   "fuentes": [
+    "gtascoop-backrooms"
+   ],
+   "pasos": [
+    {
+     "t": "El contenedor de la excavación",
+     "ref": "ee-backrooms",
+     "d": "En una curva de la carretera de la orilla este, con luces de obra. Al fondo, en una mesa con un farol, está el objeto «???»: úsalo."
+    },
+    {
+     "t": "El bucle de contenedores",
+     "d": "Cada «salida» lleva a otro contenedor: sigue adelante hasta un cuadro eléctrico que cambia la luz y abre un pasillo."
+    },
+    {
+     "t": "La sala rosa y los troncos",
+     "d": "Sal por el hueco azul y salta entre troncos y contenedores flotantes."
+    },
+    {
+     "t": "La salida falsa",
+     "d": "La puerta que parece la salida acaba en un pasillo con agua."
+    },
+    {
+     "t": "El pasillo inundado",
+     "d": "Nada sin pararte: el aire se acaba."
+    },
+    {
+     "t": "El túnel de fuego",
+     "d": "Sigue la luz que parpadea y mide tus pasos entre las llamas."
+    },
+    {
+     "t": "La última cornisa",
+     "d": "Cuando aparezca el aviso para saltar, acéptalo. Vuelves a la mesa y habrá pasado mucho más tiempo del que parece.",
+     "sp": "Desde la cornisa ves abajo una figura que una guía describe como el doble de Jason.",
+     "obtienes": "Resistencia máxima y tatuaje"
+    }
+   ]
+  },
+  {
+   "id": "ruta-pentagrama",
+   "ancla": "ee-pentagram",
+   "nombre": "Ritual del pentagrama",
+   "resumen": "Un edificio abandonado de Capri con un pentagrama de sangre: dejar a alguien encima desata una escena de terror que solo el fuego termina.",
+   "guia": "En el edificio abandonado del lado izquierdo del lago Tortoise (Capri), deja a una persona inconsciente (no muerta) sobre el pentagrama. Enciende la linterna, sube cuando oigas gritos y vuelve abajo. Lo que aparece no cae con balas ni explosivos: usa los cócteles molotov y la lata de gasolina del edificio. Guarda antes: la escena es larga.",
+   "antes": [
+    "Sin capítulo ni hora conocidos",
+    "Lleva cócteles molotov de reserva"
+   ],
+   "recompensa": "Ninguna: es un easter egg de terror",
+   "fuentes": [
+    "gtascoop-pentagram"
+   ],
+   "pasos": [
+    {
+     "t": "El edificio del pentagrama",
+     "ref": "ee-pentagram",
+     "d": "El bloque abandonado del sur, en el lado izquierdo del lago, junto a una obra. Dentro hay un altar y un pentagrama pintado con sangre."
+    },
+    {
+     "t": "Busca a alguien",
+     "d": "Deja inconsciente (sin matarlo) a alguien de la obra de al lado y llévalo dentro."
+    },
+    {
+     "t": "Sobre el pentagrama",
+     "d": "Suéltalo o lánzalo en el centro. Se apagan las luces y se encienden las velas: enciende la linterna."
+    },
+    {
+     "t": "Sube",
+     "d": "Tu pareja grita pidiendo ayuda desde un cuarto tapiado del piso de arriba.",
+     "sp": "Allí pasa una escena inquietante y aparece también Cal."
+    },
+    {
+     "t": "Vuelve abajo y usa el fuego",
+     "d": "Hay dos cócteles molotov en la esquina del fondo a la derecha de la sala, otro en los cajones del cuarto de arriba y una lata de gasolina para rodear el altar. No te precipites: la escena tiene más.",
+     "sp": "El cuerpo se ha levantado convertido en un demonio; si esperas, llega a poseerte y a hacer que tu personaje se apunte a la cabeza."
+    }
+   ]
+  }
+ ]
 }

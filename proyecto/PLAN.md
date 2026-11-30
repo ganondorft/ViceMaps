@@ -160,3 +160,13 @@ Una página web en español con:
   partida; se quitó el duplicado «Búnker de South Point»), puesto del cangrejo, portal en el Reactor 2, escotilla y
   lavado de cerebro en el sitio negro de Big Pine (no en el búnker del presidente), casa de los metaleros, The Final
   Flush empieza en Corsair Key; nuevo código del garaje de los No Flushers (8554013).
+
+## Estado (30-11-2026, rutas: resumen sin spoilers y 14 rutas más)
+- Cada ruta tiene un resumen de la guía sin spoilers de la trama (`guia`) y la ficha abre en vista «Resumen» (ese texto y
+  la lista de pasos para marcar); «Paso a paso» muestra todas las instrucciones. Lo que revela la historia va aparte
+  (`sp`) y se ve con «Spoiler · mostrar» o con «Mostrar spoilers»; las dos elecciones se recuerdan en el dispositivo.
+- 14 rutas nuevas (26 en total): emisoras de radio secretas, cacería de Hyde Island, casa de Mandy (secreto nuevo),
+  Marbelle Hotel, torres del «Gliding Man», antena de Manifest Canyon y garaje de Nancy, Tenebrae Lux, apartamento de
+  Dexter, barco fantasma, loro de Three Sheets, murales 1010, portátil de Bayside y Growler, Backrooms y pentagrama.
+- Posiciones nuevas: los pasos del asesino de Port Gellhorn usan los puntos de GTA6 GPS de los turistas; garaje del
+  Cheetah 1010, perro de la moto de agua y garaje de Nancy (antes «Caseta de la antena», que solo muestra el código).
