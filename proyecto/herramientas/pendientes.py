@@ -125,7 +125,33 @@ lines += ["", "**Dónde buscar:** comparar con GTA6 GPS (lista `safes`, que da c
 no_stats = [it["nombre"] for it in load("armas.json") if "v" not in stats["armas"].get(it["id"], {})]
 lines += ["## 5. Estadísticas de armas", "",
           "- Sin estadísticas: " + ("; ".join(no_stats) if no_stats else "ninguna") + " (armas cuerpo a cuerpo: el juego no muestra estas barras).",
-          "", "## 6. Otros", "",
+          ""]
+
+# 6. Multi-part secrets: steps that a guide places but that have no point on the map yet.
+rutas = load("rutas.json")["rutas"] if os.path.exists(os.path.join(D, "rutas.json")) else []
+lines += ["## 6. Rutas de secretos de varias partes", "",
+          "%d rutas con sus pasos en orden (`fuentes-datos/rutas.json`, `herramientas/build_rutas.py`)." % len(rutas), ""]
+for r in rutas:
+    vague, rough = [], []
+    for s in r["pasos"]:
+        subs_listed = any((x.get("x") is None and x.get("zona")) or x.get("prec") in ("aprox", "zona") for x in s.get("pasos", []))
+        for x in ([] if subs_listed else [s]) + s.get("pasos", []):
+            label = (s["t"] + ": " + x["t"]) if x is not s else x["t"]
+            if x.get("x") is None and x.get("zona"):
+                vague.append(label + " (" + x["zona"] + ")")
+            elif x.get("prec") in ("aprox", "zona"):
+                rough.append(label)
+    if vague or rough:
+        bits = []
+        if vague:
+            bits.append("sin punto: " + "; ".join(vague))
+        if rough:
+            bits.append("aproximados: " + "; ".join(rough))
+        lines.append("- **%s** — %s." % (r["nombre"], " · ".join(bits)))
+lines += ["", "**Dónde buscar:** páginas `/map/places/` de GTA6 GPS (crecen con el tiempo; el portal ya tiene sus 12 subestaciones),",
+          "las guías dedicadas de GTAScoop (`/guides/gta-6-...`) y vídeos de las guías para situar pintadas, cuerpos y efigies.",
+          "Las posiciones nuevas se escriben en el paso (`pos`) y se rehace con `build_rutas.py`.", "",
+          "## 7. Otros", "",
           "- Vespucci Island: ancla aproximada (x 520, y 1330), deducida de una carta.",
           "- Interiores: planos esquemáticos propios, no del juego.",
           "- Misiones sin lugar: se agrupan por zona del capítulo; faltan sus puntos de inicio.",

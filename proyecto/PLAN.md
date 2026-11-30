@@ -145,3 +145,18 @@ Una página web en español con:
   resolve.py salvo si hay edificio de gtadb): armas, cajas, escondites, secretos, misiones, vehículos y saltos.
 - Nuevos: 8 armas únicas (con foto y estadísticas de GTABase) y 19 cajas fuertes; foto y estadísticas del revólver Morgan.
 - Las listas de coleccionables de GTA6 GPS no habían cambiado respecto al 29-11.
+
+## Estado (30-11-2026, secretos de varias partes)
+- Rutas paso a paso para 12 secretos de varias partes (`fuentes-datos/rutas.json` → `herramientas/build_rutas.py` →
+  `data/rutas.json`, después de resolve.py): OVNI y rescate alienígena (unidos en una sola ficha), portal a la Vice City
+  de 2002 (torre de radio, las 12 subestaciones en orden con sus letras y botones, Reactor 2), The Final Flush, Thrax de
+  Andrew Node, asesino de Port Gellhorn, Karen, metaleros y Satán, cangrejo gigante, Red Hulk, Skunk Ape, búnkeres del
+  presidente con el lavado de cerebro y cementerio de mascotas.
+- En la ficha: pasos numerados por partes, grupos «en este orden» o «en cualquier orden», decisiones, requisitos y lo
+  que se consigue; cada paso tiene su casilla (se guarda como `ruta/n` en las marcas) y la ruta completa marca el
+  secreto. «Ver la ruta en el mapa» dibuja puntos numerados con una línea y flechas, atenúa el resto y abre una barra
+  para ir paso a paso. Filtro «Varias partes» en Buscar, fila en Progreso y enlace directo `#ruta-<id>`.
+- Correcciones de la investigación: laboratorio alienígena y su teclado en la base de GTA6 GPS (el código cambia en cada
+  partida; se quitó el duplicado «Búnker de South Point»), puesto del cangrejo, portal en el Reactor 2, escotilla y
+  lavado de cerebro en el sitio negro de Big Pine (no en el búnker del presidente), casa de los metaleros, The Final
+  Flush empieza en Corsair Key; nuevo código del garaje de los No Flushers (8554013).

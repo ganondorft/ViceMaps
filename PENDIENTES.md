@@ -3,7 +3,7 @@
 Registro de lo que falta por completar o comprobar, para revisarlo en búsquedas posteriores.
 Las cifras salen de los datos (`herramientas/pendientes.py`); las pistas de búsqueda están en ese script.
 
-**Última revisión:** 30-11-2026 — listas de coleccionables de GTA6 GPS sin cambios; posiciones exactas nuevas para 292 elementos (armas, cajas, escondites, secretos, misiones, vehículos, saltos); 8 armas y 19 cajas fuertes nuevas; foto y estadísticas del revólver Morgan
+**Última revisión:** 30-11-2026 — rutas de secretos de varias partes; posiciones corregidas del laboratorio alienígena, el puesto del cangrejo, el portal y el sitio negro de Big Pine
 
 ## 1. Posiciones
 
@@ -11,7 +11,7 @@ Las cifras salen de los datos (`herramientas/pendientes.py`); las pistas de bús
 |---|---|---|---|---|
 | Misiones | 119 | 71 | 12 | 36 |
 | Armas únicas | 112 | 3 | 16 | 93 |
-| Cajas fuertes y puertas | 73 | 0 | 24 | 49 |
+| Cajas fuertes y puertas | 73 | 0 | 25 | 48 |
 | Escondites de bandas | 39 | 0 | 19 | 20 |
 | Secretos y easter eggs | 67 | 0 | 27 | 40 |
 | Vehículos especiales | 74 | 0 | 19 | 55 |
@@ -66,11 +66,11 @@ catálogo de GTA6 GPS (`/vehicles`). Rehacer con `build_vehicle_photos.py`, `bui
 
 ## 4. Códigos y datos dudosos
 
-- **Cajas o puertas sin código fijo:** Búnker de South Point Airfield; Drip Drops — caja de la trastienda; Carter Mining Boathouse; Caja de la misión Safe Word; Avery Pawn; Garaje del camping de caravanas (Mariposa Bar); Caja junto a Grill Seekers Bar & Grill (Port Gellhorn); Almacén junto a Chihuahua Hotdogs (Key Lento); Cobertizo del parque junto a Acai Dreams (Vice Beach); Caja junto a Chacey's (Southside); Almacén del robo del Karin Futo — oficina; Caja junto al Pay 'n' Spray (Port Gellhorn); Caja enterrada bajo la lápida «SSM»; Casa junto a Manatee's Rest (Key Lento); Dormitorio del segundo piso junto al Castenburg Hotel; Vespucci Mansion — armería 1; Vespucci Mansion — armería 2; Garaje de una villa del sur de Capri; Oficina de Mitchell Auto Center (Kelly County).
-- **Cajas:** 10 con guías en conflicto (Sunrise RV Park — caseta del muelle; Farm Fix Meth Lab; Saber Shipping Facility; Watson Bay Safehouse; Palmer Fishing Warehouse; The Thirsty Wolf — escondite de The Final Chapter; Marbelle Hotel; Pecio de Belpoint; Código de la misión First Impressions; Laboratorio alienígena de South Point (rescate)); 37 con una sola fuente.
+- **Cajas o puertas sin código fijo:** Drip Drops — caja de la trastienda; Carter Mining Boathouse; Caja de la misión Safe Word; Avery Pawn; Teclado del laboratorio alienígena (South Point Airfield); Garaje del camping de caravanas (Mariposa Bar); Caja junto a Grill Seekers Bar & Grill (Port Gellhorn); Almacén junto a Chihuahua Hotdogs (Key Lento); Cobertizo del parque junto a Acai Dreams (Vice Beach); Caja junto a Chacey's (Southside); Almacén del robo del Karin Futo — oficina; Caja junto al Pay 'n' Spray (Port Gellhorn); Caja enterrada bajo la lápida «SSM»; Casa junto a Manatee's Rest (Key Lento); Dormitorio del segundo piso junto al Castenburg Hotel; Vespucci Mansion — armería 1; Vespucci Mansion — armería 2; Garaje de una villa del sur de Capri; Oficina de Mitchell Auto Center (Kelly County).
+- **Cajas:** 9 con guías en conflicto (Sunrise RV Park — caseta del muelle; Farm Fix Meth Lab; Saber Shipping Facility; Watson Bay Safehouse; Palmer Fishing Warehouse; The Thirsty Wolf — escondite de The Final Chapter; Marbelle Hotel; Pecio de Belpoint; Código de la misión First Impressions); 37 con una sola fuente.
 - **Armas:** 8 con guías en conflicto (Backdoor Hobo; Kingfishers W-22; Gutterball Moreland 850; Brontasaurus Bat; Kingfishers Akulus; Nipper .38 «Mahi»; KVGA-12 «Final Chapter»; Dazzler DQ-9); 76 con una sola fuente.
 - **Vehículos:** 17 con guías en conflicto (Progen Emerus «Royal Ruby»; Desguace de Wyman (recogida de los clásicos); '67 Transgressor — resto 1 de 3; '64 Mamba GT — resto 3 de 4; '64 Mamba GT — resto 4 de 4; Reynolds Kit Car — resto 1 de 5; Reynolds Kit Car — resto 3 de 5; Deviant (premio de la colección de Wyman); Truffade Thrax en el remolque de Boone Speedway; Superdeportivo dorado de Crimson Palms…); 42 con una sola fuente.
-- **Secretos:** 10 con guías en conflicto (OVNI: «The Truth Is Out There»; Rescate del alienígena (laboratorio de South Point); Cangrejo gigante del puesto de investigación; Skunk Ape y la cacería de Kirk; Ascensor de Pennywise; Portal a la Vice City de 2002; Sombrero de Arthur Morgan; Bloque y gorras de los fontaneros; La Llorona; Barco fantasma y cuchillo maldito); 40 con una sola fuente.
+- **Secretos:** 9 con guías en conflicto (OVNI y rescate alienígena; Cangrejo gigante del puesto de investigación; Skunk Ape y la cacería de Kirk; Ascensor de Pennywise; Portal a la Vice City de 2002; Sombrero de Arthur Morgan; Bloque y gorras de los fontaneros; La Llorona; Barco fantasma y cuchillo maldito); 40 con una sola fuente.
 - **Escondites:** 6 con guías en conflicto (Fishing Shacks; Manatee Motel; La Cascara Motel; Palmer Fishing Warehouse; Watson Bay Safehouse; Farm Fix Meth Lab); 20 con una sola fuente.
 
 **Dónde buscar:** comparar con GTA6 GPS (lista `safes`, que da códigos), RaidDex y Space4Games; si dos fuentes
@@ -80,7 +80,25 @@ nuevas coinciden, cambiar la fiabilidad a «confirmado».
 
 - Sin estadísticas: Bae-Luxe's Bat; Brontasaurus Bat; Soldier's Combat Knife; Shark Knife; Explorer's Knife; Tallaloko Knife; Donnie's Knife (armas cuerpo a cuerpo: el juego no muestra estas barras).
 
-## 6. Otros
+## 6. Rutas de secretos de varias partes
+
+12 rutas con sus pasos en orden (`fuentes-datos/rutas.json`, `herramientas/build_rutas.py`).
+
+- **The Final Flush (QR del aseo de Corsair Key)** — aproximados: Póster «Stop! Don't Flush»; Epílogo: búnker de Frampton Islands.
+- **Thrax de Andrew Node (pintadas de los No Flushers)** — sin punto: Las 10 pintadas de váter azules: Junto a Podium Sports (este) (Ocean Beach); Las 10 pintadas de váter azules: Venus Fitness (Vice Beach); Las 10 pintadas de váter azules: Gran parque de Vice Beach (Vice Beach); Las 10 pintadas de váter azules: Junto a Podium Sports (oeste) (Ocean Beach); Las 10 pintadas de váter azules: Marshal's Jewelry (Vice Beach); Las 10 pintadas de váter azules: Cruce de Oldby Island (Vice Beach) · aproximados: Las 10 pintadas de váter azules: Punta sur de Ocean Beach; Las 10 pintadas de váter azules: Puente a Waxman Island; Las 10 pintadas de váter azules: Bar Banana Hole; Las 10 pintadas de váter azules: Banco Shorefront.
+- **Asesino en serie de Port Gellhorn** — sin punto: Los tres cuerpos: Coche hundido · Donald Miller (Wild Hog Point); Los tres cuerpos: Caravana azul · Patrick Murray (Norte de Port Gellhorn); Los tres cuerpos: Coche rosa PRTYGRL · Susanne Keeble (Gellhorn Ave); La mina (Lummox County) · aproximados: Almacén frente al garaje de Moses.
+- **Karen de Lake Bonner** — sin punto: Las cuatro víctimas (Lake Bonner).
+- **Los metaleros y el círculo del infierno** — sin punto: La hoguera (Bosque del norte de Kelly County).
+- **Kyle, el «Red Hulk»** — sin punto: Recoge los químicos (Leonard County).
+- **Skunk Ape y la cacería de Kirk** — sin punto: Search for Tree Effigies (Pelican Valley).
+- **Búnkeres del presidente y lavado de cerebro** — sin punto: Veterano en el memorial (Catalan Blvd, Downtown Vice City); Piso de Jose (NW 4th Avenue, Little Cuba) · aproximados: Escotilla de Big Pine (085355); Bucle de la oficina.
+- **Cementerio de mascotas y gato fantasma** — sin punto: Las tumbas (Bosque al sur de Grayson, junto a la SR-73).
+
+**Dónde buscar:** páginas `/map/places/` de GTA6 GPS (crecen con el tiempo; el portal ya tiene sus 12 subestaciones),
+las guías dedicadas de GTAScoop (`/guides/gta-6-...`) y vídeos de las guías para situar pintadas, cuerpos y efigies.
+Las posiciones nuevas se escriben en el paso (`pos`) y se rehace con `build_rutas.py`.
+
+## 7. Otros
 
 - Vespucci Island: ancla aproximada (x 520, y 1330), deducida de una carta.
 - Interiores: planos esquemáticos propios, no del juego.

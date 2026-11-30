@@ -272,6 +272,11 @@
   let items = [];
   const itemsById = {};
   let sources = {};
+  // Multi-part secrets (data/rutas.json): steps in order, each with its own "done" mark.
+  let routes = [];
+  const routeByAnchor = {};    // item id -> route shown in that item's card
+  const routeOfItem = {};      // item folded into a route -> that route
+  let routeView = null;        // the route drawn on the map: { route, layer, pins, stops, idx }
   const groups = {};
   allKeys.forEach((k) => { groups[k] = L.layerGroup(); });
 
@@ -325,6 +330,11 @@
     if (it.registro) bits.push("registro " + fmt(it.registro) + " $");
     if (it.precio) bits.push(fmt(it.precio) + " $");
     if (it.edicion) bits.push(EDITION[it.edicion]);
+    const route = routeByAnchor[it.id];
+    if (route) {
+      const [n, total] = routeProgress(route);
+      bits.push(route.pasos.length + " pasos" + (n ? ` (${n}/${total} hechos)` : ""));
+    }
     const where = itemWhere(it);
     bits.push(where || "sin ubicación fija");
     return bits.join(" · ");
@@ -343,11 +353,19 @@
     Promise.all(["data/fotos-vehiculos.json", "data/fotos-armas.json", "data/fotos-coleccionables.json"].map((u) => fetch(u).then((r) => r.json()).catch(() => ({}))))
       .then((maps) => Object.assign({}, ...maps)),
     fetch("data/armas-stats.json").then((r) => r.json()).catch(() => null),
+    fetch("data/rutas.json").then((r) => r.json()).catch(() => ({ rutas: [], fuentes: {} })),
     ...Object.values(TYPES).filter((t) => t.file).map((t) => fetch(t.file).then((r) => r.json()).catch(() => [])),
-  ]).then(([rows, src, photos, wstats, ...lists]) => {
+  ]).then(([rows, src, photos, wstats, rdata, ...lists]) => {
     weaponStats = wstats;
     places = rows;
-    sources = src;
+    sources = Object.assign({}, src, rdata.fuentes || {});
+    routes = rdata.rutas || [];
+    routes.forEach((r) => {
+      routeByAnchor[r.ancla] = r;
+      routeOfItem[r.ancla] = r;
+      (r.incluye || []).forEach((id) => { routeOfItem[id] = r; });
+      r.pasos.forEach((s) => (s.pasos || []).forEach((x) => { x.parent = s; }));
+    });
     const z = map.getZoom();
     rows.forEach((p) => {
       const cat = CATS[p.c] || CATS.otros;
@@ -373,6 +391,8 @@
       }
       if (photos[it.id]) it.foto = photos[it.id];
       itemsById[it.id] = it;
+      // A part folded into another item's route only shows up as a step of that route.
+      if (routeOfItem[it.id] && routeOfItem[it.id].ancla !== it.id) return;
       items.push(it);
       if (it.x == null) return;
       it.r = nearestRegion(it.x, it.y);
@@ -541,7 +561,7 @@
       TYPES[it.tipo].one, it.edicion ? EDITION[it.edicion] : ""].join(" "));
   }
   let listType = "todo";
-  const LIST_TYPES = [["todo", "Todo lo visible"], ["col", "Coleccionables"], ["secreto", "Secretos"], ["vehiculo", "Vehículos"], ["arma", "Armas"], ["escondite", "Escondites"],
+  const LIST_TYPES = [["todo", "Todo lo visible"], ["col", "Coleccionables"], ["secreto", "Secretos"], ["rutas", "Varias partes"], ["vehiculo", "Vehículos"], ["arma", "Armas"], ["escondite", "Escondites"],
     ["caja", "Cajas y puertas"], ["mision", "Misiones"], ["ultimate", "Ultimate"], ["lugares", "Lugares"]];
   function buildListFilters() {
     const box = $("listFilters");
@@ -562,6 +582,7 @@
     const typeOK = (it) => listType === "todo" ? enabled.has(it.tipo)
       : listType === "caja" ? (it.tipo === "caja" || it.tipo === "puerta")
       : listType === "vehiculo" ? (it.tipo === "vehiculo" || it.tipo === "vehzona")
+      : listType === "rutas" ? !!routeByAnchor[it.id]
       : listType === "col" ? (TYPES[it.tipo] && TYPES[it.tipo].grupo === "col") : it.tipo === listType;
     return items.filter((it) => typeOK(it) && itemVisible(it) && (!region || it.r === region) && (!q || itemText(it).includes(q)))
       .sort((a, b) => Object.keys(TYPES).indexOf(a.tipo) - Object.keys(TYPES).indexOf(b.tipo) || a.nombre.localeCompare(b.nombre, "es"));
@@ -850,6 +871,12 @@
       const n = l.filter((it) => done.has(it.id)).length;
       return `<div class="prow"><span class="pname">${esc(label)}</span><span class="pnum">${fmt(n)} / ${fmt(l.length)}</span>${bar(n, l.length)}</div>`;
     }).join("");
+    if (routes.length) {
+      let n = 0, t = 0;
+      routes.forEach((r) => { const [a, b] = routeProgress(r); n += a; t += b; });
+      const full = routes.filter((r) => { const [a, b] = routeProgress(r); return a === b; }).length;
+      sum.innerHTML += `<div class="prow"><span class="pname">Pasos de los secretos de varias partes<span class="pnote">${fmt(full)} de ${fmt(routes.length)} rutas completas</span></span><span class="pnum">${fmt(n)} / ${fmt(t)}</span>${bar(n, t)}</div>`;
+    }
     const box = $("progress");
     box.innerHTML = "";
     // Collectibles that are on the map count from the "Hecho" marks.
@@ -1200,7 +1227,247 @@
       ${specs.length ? `<p class="wspecs">${specs.map((x) => `<span>${esc(x)}</span>`).join("")}</p>` : ""}
       <p class="wnote">${origin}${w.n ? " " + esc(w.n) : ""}</p>`;
   }
+  // ---------- multi-part routes ----------
+  // A step with "grupo" counts through its sub-steps; the others count once.
+  function routeUnits(r) {
+    const out = [];
+    r.pasos.forEach((s) => { if (s.pasos) out.push(...s.pasos); else out.push(s); });
+    return out;
+  }
+  function routeProgress(r) {
+    const u = routeUnits(r);
+    return [u.filter((s) => done.has(s.id)).length, u.length];
+  }
+  // What the route bar walks through: every step and sub-step, in order.
+  function routeStops(r) {
+    const out = [];
+    r.pasos.forEach((s) => { out.push(s); if (s.pasos) out.push(...s.pasos); });
+    return out;
+  }
+  const stopLabel = (s) => s.parent ? s.parent.n + (s.parent.grupo === "fijo" ? "." : "") + s.n : s.n;
+  const PREC_STEP = { punto: "Punto exacto", edificio: "Edificio exacto", aprox: "Posición aproximada", zona: "Posición por zona" };
+  function stepWhere(s) {
+    if (s.x != null) return PREC_STEP[s.prec] || "En el mapa";
+    return s.zona ? s.zona + " · sin punto exacto" : "";
+  }
+  function stepRow(s) {
+    const where = stepWhere(s);
+    const onMap = s.x != null || (s.pasos && s.pasos.some((x) => x.x != null));
+    const num = onMap
+      ? `<button class="step-n" data-go="${esc(s.id)}" title="Ver en el mapa" aria-label="Paso ${esc(stopLabel(s))}: ver en el mapa">${esc(s.n)}</button>`
+      : `<span class="step-n off" aria-hidden="true">${esc(s.n)}</span>`;
+    const subs = s.pasos ? s.pasos.filter((x) => done.has(x.id)).length : 0;
+    return `<li class="step${s.parent ? " sub" : ""}${done.has(s.id) ? " done" : ""}" data-step="${esc(s.id)}">${num}
+      <div class="step-main">
+        <label class="step-title"><input type="checkbox" data-step-done="${esc(s.id)}"${done.has(s.id) ? " checked" : ""}${s.pasos ? " disabled" : ""}>
+          <span>${esc(s.t)}${s.etq ? ` <span class="step-etq" title="Letras de la pared">${esc(s.etq)}</span>` : ""}${s.opcional ? ' <span class="step-tag">opcional</span>' : ""}</span></label>
+        ${where ? `<span class="step-where">${esc(where)}</span>` : ""}
+        ${s.d ? `<p class="step-d">${esc(s.d)}</p>` : ""}
+        ${s.cuando ? `<p class="step-meta"><b>Cuándo</b> ${esc(s.cuando)}</p>` : ""}
+        ${s.opciones ? `<ul class="step-opts">${s.opciones.map((o) => `<li><b>${esc(o.t)}.</b> ${esc(o.d)}</li>`).join("")}</ul>` : ""}
+        ${s.obtienes ? `<p class="step-meta step-get"><b>Consigues</b> ${esc(s.obtienes)}</p>` : ""}
+        ${s.ojo ? `<p class="step-warn">${esc(s.ojo)}</p>` : ""}
+        ${s.pasos ? `<p class="step-meta"><b>${s.grupo === "fijo" ? "En este orden" : "En cualquier orden"}</b> <span data-group-count="${esc(s.id)}">${subs}/${s.pasos.length}</span></p>
+          <ol class="steps substeps">${s.pasos.map(stepRow).join("")}</ol>` : ""}
+      </div></li>`;
+  }
+  function routeHTML(r) {
+    const [n, total] = routeProgress(r);
+    const pinned = routeStops(r).some((s) => s.x != null);
+    const on = !!routeView && routeView.route === r;
+    let lastPart = null;
+    const rows = r.pasos.map((s) => {
+      let head = "";
+      if (s.parte && s.parte !== lastPart) { lastPart = s.parte; head = `<li class="step-part">${esc(s.parte)}</li>`; }
+      return head + stepRow(s);
+    }).join("");
+    const link = (k) => sources[k] ? `<a href="${esc(sources[k].u)}" target="_blank" rel="noopener">${esc(sources[k].n)}</a>` : esc(k);
+    return `<section class="route" aria-label="Ruta paso a paso">
+      <div class="route-head"><h4>Ruta en ${r.pasos.length} pasos</h4><span class="route-count" id="routeCount">${n}/${total}</span></div>
+      <div class="route-bar" aria-hidden="true"><i id="routeFill" style="width:${total ? Math.round(100 * n / total) : 0}%"></i></div>
+      ${r.resumen ? `<p class="para">${esc(r.resumen)}</p>` : ""}
+      ${r.antes && r.antes.length ? `<ul class="route-req">${r.antes.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>` : ""}
+      ${pinned ? `<button class="chip chip-route" id="showRoute" aria-pressed="${on}">${on ? "Quitar la ruta del mapa" : "Ver la ruta en el mapa"}</button>` : ""}
+      <ol class="steps">${rows}</ol>
+      ${r.recompensa ? `<p class="step-meta route-prize"><b>Recompensa</b> ${esc(r.recompensa)}</p>` : ""}
+      ${r.aviso ? `<p class="para warnbox">${esc(r.aviso)}</p>` : ""}
+      ${r.fuentes && r.fuentes.length ? `<p class="src">Ruta según ${r.fuentes.map(link).join(" · ")}</p>` : ""}
+    </section>`;
+  }
+  function bindRoute(r) {
+    const box = $("detail");
+    const sb = $("showRoute");
+    if (sb) sb.addEventListener("click", () => { if (routeView && routeView.route === r) hideRoute(); else showRoute(r); });
+    box.querySelectorAll("[data-go]").forEach((b) => b.addEventListener("click", () => {
+      if (!routeView || routeView.route !== r) showRoute(r, b.dataset.go); else focusStop(b.dataset.go, true);
+    }));
+    box.querySelectorAll("[data-step-done]").forEach((cb) => cb.addEventListener("change", () => toggleStep(r, cb.dataset.stepDone, cb.checked)));
+  }
+  function toggleStep(r, id, on) {
+    if (on) done.add(id); else done.delete(id);
+    // A group is done when all of its sub-steps are; the route's own item, when every step is.
+    r.pasos.forEach((s) => {
+      if (!s.pasos) return;
+      if (s.pasos.every((x) => done.has(x.id))) done.add(s.id); else done.delete(s.id);
+    });
+    const [n, total] = routeProgress(r);
+    if (n === total) done.add(r.ancla); else done.delete(r.ancla);
+    save();
+    refreshRouteMarks(r);
+    renderProgress();
+    if (currentTab === "lista") renderList();
+  }
+  function refreshRouteMarks(r) {
+    const box = $("detail");
+    const q = (attr, id) => box.querySelector(`[${attr}="${CSS.escape(id)}"]`);
+    routeStops(r).forEach((s) => {
+      const li = q("data-step", s.id);
+      if (li) li.classList.toggle("done", done.has(s.id));
+      const cb = q("data-step-done", s.id);
+      if (cb) cb.checked = done.has(s.id);
+      const gc = q("data-group-count", s.id);
+      if (gc) gc.textContent = s.pasos.filter((x) => done.has(x.id)).length + "/" + s.pasos.length;
+    });
+    const [n, total] = routeProgress(r);
+    const c = $("routeCount"); if (c) c.textContent = n + "/" + total;
+    const f = $("routeFill"); if (f) f.style.width = (total ? Math.round(100 * n / total) : 0) + "%";
+    const dd = $("doneDetail"); if (dd) dd.checked = done.has(r.ancla);
+    if (routeView && routeView.route === r) routeView.pins.forEach(([s, m]) => {
+      const el = m.getElement();
+      if (el && el.firstChild) el.firstChild.classList.toggle("done", done.has(s.id));
+    });
+  }
+  // On the map: numbered pins, a dashed line through the ordered steps, the rest of the map dimmed.
+  map.createPane("routeLines").style.zIndex = 640;
+  map.createPane("routePins").style.zIndex = 660;
+  const routeLineRenderer = L.svg({ pane: "routeLines" });
+  const routeLL = (s) => toLatLng(s.x, s.y);
+  function routePadding() {
+    const wide = matchMedia("(min-width: 761px) and (orientation: landscape), (min-width: 1101px)").matches;
+    const det = $("detail");
+    if (wide) return { paddingTopLeft: [$("panel").offsetWidth + 40, 80], paddingBottomRight: [det.hidden ? 50 : det.offsetWidth + 40, 50] };
+    // Phone with a route on: folded sheet (~124 px) plus the shortened card (32 % of the height).
+    const bottom = document.body.classList.contains("route-on") && !det.hidden ? 160 + innerHeight * 0.32 : Math.min(innerHeight * 0.6, $("panel").offsetHeight + 30);
+    return { paddingTopLeft: [30, 90], paddingBottomRight: [30, bottom] };
+  }
+  // Centre a point in the part of the map that the panel and the card leave free.
+  function flyToVisible(ll, z) {
+    const pad = routePadding();
+    const size = map.getSize();
+    const cx = (pad.paddingTopLeft[0] + size.x - pad.paddingBottomRight[0]) / 2;
+    const cy = (pad.paddingTopLeft[1] + size.y - pad.paddingBottomRight[1]) / 2;
+    const target = map.unproject(map.project(ll, z).add([size.x / 2 - cx, size.y / 2 - cy]), z);
+    map.flyTo(target, z, { duration: 0.6 });
+  }
+  function fitStops(stops) {
+    const lls = stops.filter((s) => s.x != null).map((s) => (routeView && routeView.pos[s.id]) || routeLL(s));
+    if (!lls.length) return;
+    if (lls.length === 1) { flyToVisible(lls[0], Math.max(map.getZoom(), 3.5)); return; }
+    map.flyToBounds(L.latLngBounds(lls), Object.assign({ maxZoom: 4, duration: 0.7 }, routePadding()));
+  }
+  const narrow = () => !matchMedia("(min-width: 761px) and (orientation: landscape), (min-width: 1101px)").matches;
+  function showRoute(r, focusId) {
+    hideRoute();
+    const layer = L.layerGroup().addTo(map);
+    // Steps a few metres apart (a door and the safe behind it) are nudged onto a small ring so both pins show.
+    const pos = {};
+    const taken = [];
+    routeStops(r).forEach((s) => {
+      if (s.x == null) return;
+      let x = s.x, y = s.y;
+      const near = taken.filter(([tx, ty]) => Math.hypot(tx - x, ty - y) < 70).length;
+      if (near) { const a = near * 2.1; x += 90 * Math.cos(a); y += 90 * Math.sin(a); }
+      taken.push([s.x, s.y]);
+      pos[s.id] = toLatLng(x, y);
+    });
+    const line = [];
+    r.pasos.forEach((s) => {
+      if (s.x != null) line.push(pos[s.id]);
+      if (s.pasos && s.grupo === "fijo") s.pasos.forEach((x) => { if (x.x != null) line.push(pos[x.id]); });
+    });
+    if (line.length > 1) {
+      L.polyline(line, { renderer: routeLineRenderer, className: "route-line", weight: 3, dashArray: "2 9", lineCap: "round", interactive: false }).addTo(layer);
+      for (let i = 1; i < line.length; i++) {
+        const a = line[i - 1], b = line[i];
+        const dx = b.lng - a.lng, dy = b.lat - a.lat;
+        if (Math.hypot(dx, dy) < 4) continue;   // shorter than ~130 m: no room for an arrow
+        const ang = Math.atan2(-dy, dx) * 180 / Math.PI;
+        L.marker(L.latLng((a.lat + b.lat) / 2, (a.lng + b.lng) / 2), {
+          pane: "routeLines", interactive: false, keyboard: false,
+          icon: L.divIcon({ className: "route-arrow-wrap", html: `<span class="route-arrow" style="transform:rotate(${ang.toFixed(1)}deg)"></span>`, iconSize: [16, 16], iconAnchor: [8, 8] }),
+        }).addTo(layer);
+      }
+    }
+    const pins = [];
+    routeStops(r).forEach((s) => {
+      if (s.x == null) return;
+      const sub = !!s.parent;
+      const cls = ["rpin", sub ? "sub" : "", sub && s.parent.grupo === "libre" ? "free" : "", done.has(s.id) ? "done" : ""].join(" ");
+      const m = L.marker(pos[s.id], {
+        pane: "routePins", keyboard: false, riseOnHover: true,
+        icon: L.divIcon({ className: "rpin-wrap", html: `<span class="${cls}">${esc(s.n)}</span>`, iconSize: sub ? [22, 22] : [30, 30], iconAnchor: sub ? [11, 11] : [15, 15] }),
+      });
+      m.bindTooltip(`${esc(stopLabel(s))} · ${esc(s.t)}`, { className: "pin-tip", direction: "top", offset: [0, sub ? -10 : -14] });
+      m.on("click", () => focusStop(s.id, false));
+      m.addTo(layer);
+      pins.push([s, m]);
+    });
+    // On a phone the bottom sheet folds down while the route is on, so the map has room.
+    const sheet = $("panel").dataset.sheet;
+    if (narrow() && sheet !== "peek") $("panel").dataset.sheet = "peek";
+    routeView = { route: r, layer, pins, pos, stops: routeStops(r), idx: -1, sheet };
+    map.getContainer().classList.add("route-on");
+    document.body.classList.add("route-on");
+    $("routeName").textContent = r.nombre;
+    $("routeStep").textContent = `${r.pasos.length} pasos · ‹ › para recorrerlos`;
+    $("routeBar").hidden = false;
+    const sb = $("showRoute");
+    if (sb) { sb.textContent = "Quitar la ruta del mapa"; sb.setAttribute("aria-pressed", "true"); }
+    if (focusId) focusStop(focusId, true); else fitStops(routeView.stops);
+  }
+  function focusStop(id, fly) {
+    if (!routeView) return;
+    const i = routeView.stops.findIndex((s) => s.id === id);
+    if (i < 0) return;
+    routeView.idx = i;
+    const s = routeView.stops[i];
+    routeView.pins.forEach(([p, m]) => {
+      const el = m.getElement();
+      if (el && el.firstChild) el.firstChild.classList.toggle("active", p === s || p.parent === s);
+    });
+    if (fly) {
+      if (s.x != null) flyToVisible(routeView.pos[s.id], Math.max(map.getZoom(), 3.5));
+      else if (s.pasos) fitStops(s.pasos);
+    }
+    const where = stepWhere(s) || (s.pasos ? "" : "Sin lugar fijo");
+    $("routeStep").textContent = `${routeView.idx + 1}/${routeView.stops.length} · ${stopLabel(s)}. ${s.t}` + (where ? ` · ${where}` : "");
+    const box = $("detail");
+    box.querySelectorAll(".step.active").forEach((li) => li.classList.remove("active"));
+    const li = box.querySelector(`[data-step="${CSS.escape(id)}"]`);
+    if (li) { li.classList.add("active"); li.scrollIntoView({ block: "nearest", behavior: "smooth" }); }
+  }
+  function hideRoute() {
+    if (!routeView) return;
+    map.removeLayer(routeView.layer);
+    if (narrow() && routeView.sheet && $("panel").dataset.sheet === "peek") $("panel").dataset.sheet = routeView.sheet;
+    routeView = null;
+    map.getContainer().classList.remove("route-on");
+    document.body.classList.remove("route-on");
+    $("routeBar").hidden = true;
+    const sb = $("showRoute");
+    if (sb) { sb.textContent = "Ver la ruta en el mapa"; sb.setAttribute("aria-pressed", "false"); }
+    $("detail").querySelectorAll(".step.active").forEach((li) => li.classList.remove("active"));
+  }
+  const stepBy = (d) => { if (routeView) focusStop(routeView.stops[Math.max(0, Math.min(routeView.stops.length - 1, routeView.idx + d))].id, true); };
+  $("routePrev").addEventListener("click", () => stepBy(-1));
+  $("routeNext").addEventListener("click", () => stepBy(1));
+  $("routeClose").addEventListener("click", hideRoute);
+
   function selectItem(it, fly) {
+    const owner = routeOfItem[it.id];
+    if (owner && owner.ancla !== it.id && itemsById[owner.ancla]) return selectItem(itemsById[owner.ancla], fly);
+    const route = routeByAnchor[it.id];
+    if (routeView && routeView.route !== route) hideRoute();
     const t = TYPES[it.tipo];
     if (it.x != null) {
       const ll = toLatLng(it.x, it.y);
@@ -1213,7 +1480,9 @@
     const code = !isCode ? "" : it.codigo
       ? `<div class="codebox"><span class="code-digits big">${esc(it.codigo)}</span><button class="chip" id="copyCode">Copiar</button></div>`
       : `<div class="codebox"><span class="code-digits big none">${it.aleatorio ? "Código aleatorio" : "Sin código fijo"}</span></div>`;
-    const rel = (it.rel || []).map((id) => itemsById[id]).filter(Boolean);
+    // Related items folded into a route point at the route's own item.
+    const rel = [...new Set((it.rel || []).map((id) => (routeOfItem[id] && routeOfItem[id].ancla !== id) ? routeOfItem[id].ancla : id))]
+      .filter((id) => id !== it.id).map((id) => itemsById[id]).filter(Boolean);
     const srcs = (it.fuentes || []).map((k) => sources[k] ? `<a href="${esc(sources[k].u)}" target="_blank" rel="noopener">${esc(sources[k].n)}</a>` : esc(k));
     showDetail(`
       <div class="kicker"><span class="dot dot-glyph" style="--c:${t.color}">${GLYPH[t.glyph]}</span>${esc(it.tipo === "mision" ? (MCAT[it.cat] || t.one) + (it.n ? " · nº " + it.n : "") : it.sub || t.one)}</div>
@@ -1224,7 +1493,8 @@
       ${code}
       <div class="badges"><span class="trust trust-${trust[1]}">${esc(trust[0])}</span>${it.edicion ? `<span class="badge ue">${esc(EDITION[it.edicion])}</span>` : ""}${it.capitulo ? `<span class="badge">Capítulo ${it.capitulo}</span>` : ""}${it.perdible ? '<span class="badge warn">Perdible</span>' : ""}</div>
       ${it.pista ? `<h4>Dónde está la pista</h4><p class="para">${esc(it.pista)}</p>` : ""}
-      ${it.como && !hiddenName(it) ? `<h4>${it.tipo === "secreto" ? "Cómo verlo" : it.tipo === "arma" ? "Cómo conseguirla" : (it.tipo === "vehiculo" || it.tipo === "vehzona") ? "Dónde está y cómo conseguirlo" : it.tipo === "mision" ? "Notas" : "Qué es y dónde"}</h4><p class="para">${esc(it.como)}</p>` : ""}
+      ${route ? routeHTML(route) : ""}
+      ${it.como && !hiddenName(it) && !route ?`<h4>${it.tipo === "secreto" ? "Cómo verlo" : it.tipo === "arma" ? "Cómo conseguirla" : (it.tipo === "vehiculo" || it.tipo === "vehzona") ? "Dónde está y cómo conseguirlo" : it.tipo === "mision" ? "Notas" : "Qué es y dónde"}</h4><p class="para">${esc(it.como)}</p>` : ""}
       ${it.tipo === "arma" ? statsHTML(it) : ""}
       ${it.aviso ? `<p class="para warnbox">${esc(it.aviso)}</p>` : ""}
       ${it.conflicto ? `<p class="para warnbox">${esc(it.conflicto)}</p>` : ""}
@@ -1258,6 +1528,7 @@
     });
     $("detail").querySelectorAll("[data-rel]").forEach((b) => b.addEventListener("click", () => selectItem(itemsById[b.dataset.rel], true)));
     $("doneDetail").addEventListener("change", (e) => toggleDone(it.id, e.target.checked));
+    if (route) bindRoute(route);
     const oi = $("openInt");
     if (oi) oi.addEventListener("click", () => showInterior(interiorByAnchor[it.id]));
     const ph = $("detail").querySelector(".vphoto img");
@@ -1268,6 +1539,7 @@
   }
   function selectText(el) { const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); }
   function closeDetail() {
+    hideRoute();
     currentItem = null;
     $("detail").hidden = true;
     if (selectedRing) { map.removeLayer(selectedRing); selectedRing = null; }
@@ -1500,6 +1772,10 @@
     const h = location.hash.slice(1);
     if (h === "fuentes") openCredits();
     else if (TABS.includes(h)) showTab(h);
+    else if (h.startsWith("ruta-")) {
+      const r = routes.find((x) => x.id === h);
+      if (r && itemsById[r.ancla]) { selectItem(itemsById[r.ancla], false); showRoute(r); }
+    }
   }
   window.addEventListener("hashchange", openFromHash);
 })();

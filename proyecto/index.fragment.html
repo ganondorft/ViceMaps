@@ -379,6 +379,71 @@ button, input, select { font: inherit; color: inherit; }
 .code-digits.big.none { font-size: 15px; }
 .rel { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
 
+/* ---------- routes: multi-part secrets ---------- */
+.route { margin: 4px 0 12px; padding: 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel-2); }
+.route-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+#detail .route-head h4 { margin: 0; }
+.route-count { font: 600 13px/1 var(--f-mono); color: var(--muted); }
+.route-bar { height: 6px; border-radius: 99px; background: var(--line); margin: 8px 0 10px; overflow: hidden; }
+.route-bar i { display: block; height: 100%; background: var(--grad); border-radius: inherit; transition: width .3s; }
+.route-req { list-style: none; margin: 0 0 10px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.route-req li { font-size: 12px; line-height: 1.3; padding: 3px 9px; border-radius: 99px; background: var(--panel); border: 1px solid var(--line); }
+.chip-route { margin: 0 0 8px; }
+.steps { list-style: none; margin: 0; padding: 0; }
+.step { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 10px; padding: 8px 6px; border-radius: 10px; position: relative; }
+.step::before { content: ""; position: absolute; left: 19px; top: 38px; bottom: -6px; width: 2px; background: var(--line); }
+.step:last-child::before { display: none; }
+.step.active { background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.step-n { position: relative; z-index: 1; width: 28px; height: 28px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; font: 700 13px/1 var(--f-mono); color: #fff; background: var(--grad); box-shadow: var(--glow); cursor: pointer; }
+.step-n:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.step-n.off { background: var(--panel); color: var(--muted); border: 1.5px dashed var(--line); box-shadow: none; cursor: default; }
+.step.done > .step-n { opacity: .5; }
+.step-title { display: flex; align-items: flex-start; gap: 8px; font-weight: 600; line-height: 1.3; cursor: pointer; }
+.step-title input { flex: none; width: 16px; height: 16px; margin: 1px 0 0; accent-color: var(--accent); }
+.step.done > .step-main > .step-title > span { color: var(--muted); text-decoration: line-through; text-decoration-color: var(--accent); }
+.step-where { display: block; margin: 2px 0 0 24px; font-size: 12px; color: var(--muted); }
+.step-d, .step-meta, .step-warn, .step-opts { margin: 4px 0 0 24px; font-size: 13.5px; line-height: 1.45; }
+.step-meta b { margin-right: 4px; font-size: 11.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.step-get b { color: var(--accent); }
+.step-warn { padding: 6px 8px; border-radius: 8px; font-size: 12.5px; background: color-mix(in srgb, #f59e0b 14%, transparent); }
+.step-opts { padding-left: 16px; }
+.step-opts li { margin: 3px 0; }
+.step-part { padding: 12px 6px 2px; font-family: var(--f-sign); font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+.step-etq { padding: 2px 5px; border-radius: 4px; font: 700 11px/1 var(--f-mono); letter-spacing: .08em; background: var(--fg); color: var(--panel); }
+.step-tag { padding: 0 6px; border: 1px solid var(--line); border-radius: 99px; font-size: 11px; font-weight: 500; color: var(--muted); }
+.substeps { margin-top: 6px; }
+.step.sub { grid-template-columns: 22px minmax(0, 1fr); gap: 8px; padding: 5px 4px; }
+.step.sub::before { left: 14px; top: 30px; }
+.step.sub .step-n { width: 22px; height: 22px; border-radius: 6px; font-size: 11px; background: var(--accent-3); box-shadow: none; }
+.step.sub .step-n.off { background: var(--panel); }
+.step.sub .step-d { font-size: 13px; }
+.route-prize { margin: 10px 0 8px; }
+.route .src { margin-top: 8px; }
+/* Route drawn on the map: the rest of the map steps back. */
+.route-on .leaflet-marker-pane, .route-on .leaflet-overlay-pane { opacity: .28; transition: opacity .2s; }
+.route-line { stroke: var(--accent); }
+.route-arrow-wrap { pointer-events: none; }
+.route-arrow { position: relative; display: block; width: 16px; height: 16px; }
+.route-arrow::before { content: ""; position: absolute; left: 4px; top: 3px; border-left: 9px solid var(--accent); border-top: 5px solid transparent; border-bottom: 5px solid transparent; }
+.rpin-wrap { background: none; border: 0; }
+.rpin { display: grid; place-items: center; width: 30px; height: 30px; box-sizing: border-box; border: 2px solid #fff; border-radius: 50%; font: 700 13px/1 var(--f-mono); color: #fff; background: var(--grad); box-shadow: 0 2px 6px rgba(0,0,0,.35), 0 0 var(--pin-glow) var(--accent); transition: transform .15s; }
+.rpin.sub { width: 22px; height: 22px; border-radius: 6px; font-size: 11px; background: var(--accent-3); }
+.rpin.sub.free { border-radius: 50%; background: var(--accent-2); }
+.rpin.done { filter: grayscale(.8); opacity: .75; }
+.rpin.active { transform: scale(1.3); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 40%, transparent), 0 2px 8px rgba(0,0,0,.4); }
+#routeBar {
+  position: absolute; z-index: 1002; top: max(12px, env(safe-area-inset-top, 0px)); left: calc(var(--panel-w) + 24px); right: 364px; margin-inline: auto;
+  width: fit-content; max-width: 520px; display: flex; align-items: center; gap: 6px; padding: 6px;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow), var(--glow);
+}
+.rb-text { display: grid; min-width: 0; padding: 0 4px; }
+.rb-text b { font-family: var(--f-sign); font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rb-text span { font-size: 12.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rb-btn { flex: none; width: 36px; height: 36px; display: grid; place-items: center; padding: 0; border: 1px solid var(--line); border-radius: 10px; background: var(--panel-2); color: var(--fg); font-size: 20px; line-height: 1; cursor: pointer; }
+.rb-btn:hover { border-color: var(--accent); }
+.rb-btn:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+body.route-on #interiorChip { display: none; }
+
 /* ---------- map chrome ---------- */
 #coords {
   position: absolute; z-index: 999; left: calc(var(--panel-w) + 24px); bottom: max(12px, env(safe-area-inset-bottom, 0px));
@@ -427,6 +492,9 @@ dialog a { color: var(--accent); }
   #coords { display: none; }
   #interior { top: max(8px, env(safe-area-inset-top, 0px)); left: max(8px, env(safe-area-inset-left, 0px)); right: max(8px, env(safe-area-inset-right, 0px)); width: auto; max-width: none; max-height: calc(100% - 150px); }
   .leaflet-top.leaflet-right { top: env(safe-area-inset-top, 0px); }
+  #routeBar { top: max(8px, env(safe-area-inset-top, 0px)); left: max(8px, env(safe-area-inset-left, 0px)); right: max(8px, env(safe-area-inset-right, 0px)); width: auto; max-width: none; }
+  /* With a route on the map the sheet folds down and the card shrinks to the lower third, leaving the map in between. */
+  body.route-on #panel[data-sheet] ~ #detail { top: auto; bottom: 136px; max-height: 32%; }
 }
 
 /* ---------- gangs ---------- */
@@ -474,6 +542,7 @@ label.chip { display: inline-flex; align-items: center; }
   :root { --panel-w: 340px; }
   .brand p { display: none; }
   #detail { width: 320px; }
+  #routeBar { right: 344px; }
   #interior { width: 380px; }
 }
 @media (min-width: 761px) and (max-width: 1100px) and (orientation: portrait) {
@@ -629,6 +698,12 @@ label.chip { display: inline-flex; align-items: center; }
   </aside>
 
   <article id="detail" hidden aria-live="polite"></article>
+  <div id="routeBar" hidden role="region" aria-label="Ruta en el mapa">
+    <button class="rb-btn" id="routePrev" aria-label="Paso anterior">‹</button>
+    <div class="rb-text"><b id="routeName"></b><span id="routeStep"></span></div>
+    <button class="rb-btn" id="routeNext" aria-label="Paso siguiente">›</button>
+    <button class="rb-btn" id="routeClose" aria-label="Quitar la ruta del mapa">×</button>
+  </div>
   <article id="interior" hidden aria-label="Plano interior"></article>
   <button id="interiorChip" hidden>⌂ Interior disponible: <span></span></button>
   <div id="coords" aria-hidden="true">x —  y —</div>

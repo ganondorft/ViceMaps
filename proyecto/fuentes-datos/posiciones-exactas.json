@@ -97,13 +97,6 @@
 ],
 "gps": "The Truman Show garage"
 },
-"ee-brainwash": {
-"pos": [
-140.0,
-5300.0
-],
-"gps": "President's bunker"
-},
 "ee-lucia-gun": {
 "pos": [
 -1310.0,
@@ -154,20 +147,6 @@
 "gps": "Safe, Waning Sands"
 },
 "puerta-bunker-presidente": {
-"pos": [
-140.0,
-5300.0
-],
-"gps": "President's bunker"
-},
-"puerta-bunker-escotilla": {
-"pos": [
-140.0,
-5300.0
-],
-"gps": "President's bunker"
-},
-"puerta-bunker-lavado": {
 "pos": [
 140.0,
 5300.0
@@ -2042,5 +2021,40 @@
 3679.0
 ],
 "gps": "pin-919006"
+},
+"ee-alien-lab": {
+"pos": [
+-2639.0,
+-4176.0
+],
+"gps": "Alien Easter egg 2: the underground base"
+},
+"puerta-alien-lab": {
+"pos": [
+-2646.0,
+-4168.0
+],
+"gps": "Alien Easter egg 2: the underground base"
+},
+"caja-pelican-outpost": {
+"pos": [
+-3962.0,
+-4088.0
+],
+"gps": "Crab experiment house (code 0072)"
+},
+"ee-vc-portal": {
+"pos": [
+-1586.0,
+-3609.0
+],
+"gps": "Vice City portal: Reactor 2"
+},
+"ee-satan": {
+"pos": [
+-6360.0,
+4370.0
+],
+"gps": "Bravado Circles of Hell Youga (outside the house)"
 }
 }
